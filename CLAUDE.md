@@ -179,7 +179,7 @@ app-common's `docs/ROLLOUT.md`; every app's version is in `python3 -I app-common
   4 to 6 here) and which it says not to rely on for care. So the time between two comes from the person's own box, confirmed by them: never fill it in from a database, and never suggest an amount. Mine, approved with it: the most
   in 24 hours, and the same-ingredient question. Not as drawn: the scanner doesn't put green boxes round the directions.
 - **0.11.0 the backup in the person's own Google Drive** (user, 2027-01-02, in the leader's chat: "Yes, merge it and have the three chats build it"): app-common's `drive/` and its
-  `docs/design/google-drive-backup.png`, after Waypoint 1.24.0. **A draft: the user decides when it's merged**, after switching on the Drive API and the scope in the Firebase project. Only the private
+  `docs/design/google-drive-backup.png`, after Waypoint 1.24.0. Merged for a beta with their yes the same day; the Drive API and the scope are on in the Firebase project. Only the private
   backup moves; the shared list, usernames and `firestore.rules` stay. Medicines are health information: never a name, barcode or note in a Drive file name, property or log. Mine: a tile says that
   products you checked stay in the shared list, as `DrivePart.shared` says "Shared with friends" and wants a size; a folder that Google emptied is filled from the old backup first.
   "Can you make this switch automatic without user input?" (user, same day, in Waypoint's chat): app-common b14ff1d. Signing in on Suggest a change is only for sharing, so it doesn't ask for Drive.
