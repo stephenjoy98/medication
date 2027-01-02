@@ -1382,6 +1382,13 @@ cloud_has() {
     if [ "$n" = "$2" ]; then note "ok: $n $1 in the backup"; else note "FAILED: ${n:-no answer} $1 in the backup, not $2"; FAILED=1; fi
 }
 
+# The id the test's Firebase gives the made-up person the app signs in as (TestFirebase), whose account this makes if there's none yet.
+tester() {
+    curl -s "http://127.0.0.1:9099/identitytoolkit.googleapis.com/v1/accounts:signInWithIdp?key=made-up" -H "Content-Type: application/json" \
+        -d '{"postBody":"providerId=google.com&id_token=%7B%22sub%22%3A%22tester%22%2C%22email%22%3A%22tester%40example.com%22%2C%22email_verified%22%3Atrue%2C%22name%22%3A%22Test%20Person%22%7D","requestUri":"http://localhost","returnSecureToken":true}' \
+        | python3 -I -c 'import json, sys; print(json.load(sys.stdin)["localId"])'
+}
+
 # Suite backup: signing in, backing up, losing everything, restoring, deleting. All in a Firebase of the test's own.
 suite_backup() {
     local code
@@ -1392,7 +1399,7 @@ suite_backup() {
     adb shell am force-stop "$PKG"
     adb shell "run-as $PKG sh -c 'mkdir -p files/pictures; cat /data/local/tmp/picture.jpg > files/pictures/seed1.jpg; touch files/test-firebase'"
     # One package is in the old backup already, so this is somebody from before 0.11.0, who stays there until they move it (suite drive).
-    put_doc users/tester/packages/seed5 '{"j":{"stringValue":"{}"},"u":{"integerValue":"1"},"b":{"integerValue":"0"}}'
+    put_doc "users/$(tester)/packages/seed5" '{"j":{"stringValue":"{}"},"u":{"integerValue":"1"},"b":{"integerValue":"0"}}'
     seed seed1.jpg
     tap desc "Settings"
     expect "Sign in with Google"
@@ -1407,7 +1414,7 @@ suite_backup() {
     cloud_has packages 6
     cloud_has files 1
     # Someone else mustn't get at it.
-    code=$(curl -s -o /dev/null -w '%{http_code}' "$FIRESTORE/documents/users/tester/packages")
+    code=$(curl -s -o /dev/null -w '%{http_code}' "$FIRESTORE/documents/users/$(tester)/packages")
     if [ "$code" = 403 ]; then note "ok: not readable without signing in"; else note "FAILED: the backup answered $code without signing in"; FAILED=1; fi
 
     # Everything on the phone goes; the backup must not follow.
@@ -1534,7 +1541,7 @@ suite_drive() {
     adb shell "run-as $PKG sh -c 'mkdir -p files/pictures; cat /data/local/tmp/picture.jpg > files/pictures/seed1.jpg; touch files/test-firebase'"
     # As a version from before database version 4 wrote it, and not on this phone.
     old='{\"id\":\"old\",\"name\":\"Example Older\",\"ingredients\":[],\"din\":\"\",\"upc\":\"\",\"size\":100,\"left\":40,\"unit\":\"tablets\",\"expiry\":\"2031-05-31\",\"lot\":\"\",\"lowAt\":10,\"notes\":\"\",\"createdAt\":1,\"updatedAt\":3,\"uses\":[{\"amount\":60,\"at\":2}]}'
-    put_doc users/tester/packages/old "{\"j\":{\"stringValue\":\"$old\"},\"u\":{\"integerValue\":\"3\"},\"b\":{\"integerValue\":\"0\"}}"
+    put_doc "users/$(tester)/packages/old" "{\"j\":{\"stringValue\":\"$old\"},\"u\":{\"integerValue\":\"3\"},\"b\":{\"integerValue\":\"0\"}}"
     # What everyone shares isn't part of anybody's backup.
     put_doc products/062600388926 '{"name":{"stringValue":"Maximum Strength Pepcid AC"},"n":{"integerValue":"4"},"s":{"mapValue":{}}}'
     seed seed1.jpg
@@ -1680,7 +1687,7 @@ suite_drive() {
 
     # Somebody on a new phone with an old backup: signing in, and a yes to Google's question, and it moves by itself. Nothing is put on the phone unasked.
     fake_drive forbid > /dev/null
-    put_doc users/tester/packages/old "{\"j\":{\"stringValue\":\"$old\"},\"u\":{\"integerValue\":\"3\"},\"b\":{\"integerValue\":\"0\"}}"
+    put_doc "users/$(tester)/packages/old" "{\"j\":{\"stringValue\":\"$old\"},\"u\":{\"integerValue\":\"3\"},\"b\":{\"integerValue\":\"0\"}}"
     adb shell pm clear "$PKG" > /dev/null
     adb shell pm grant "$PKG" android.permission.POST_NOTIFICATIONS
     adb shell am start -W -n "$PKG/.ui.MainActivity" > /dev/null
