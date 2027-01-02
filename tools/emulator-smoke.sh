@@ -2129,6 +2129,8 @@ suite_camera() {
     adb shell am start -W -n "$PKG/.ui.MainActivity" > /dev/null
     sleep 2
     tap desc "Scan a package"
+    # The empty list has a button called that too, and the scanner takes a moment: the tap would land where the first one was.
+    expect "Point at the barcode on the box"
     tap text "Type it in"
     tap desc "Add a picture"
     tap text "Take a photo"
