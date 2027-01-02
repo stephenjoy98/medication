@@ -72,6 +72,8 @@ fun AccountScreen(onBack: () -> Unit, open: (Page) -> Unit) {
     val seen by Prefs.usernameSeen.collectAsStateWithLifecycle()
     // It may have been made in another app since.
     LaunchedEffect(user?.uid) { if (user != null) Names.api.refresh() }
+    // So that this page says it too when Drive still has to be allowed.
+    LaunchedEffect(user?.uid) { if (user != null) Backup.drive.look() }
     SettingsPage("", onBack, snackbar) {
         AccountPage(
             user != null, user?.displayName, user?.email, user?.photoUrl?.toString(), last, onBackup = { open(Page.Backup) },

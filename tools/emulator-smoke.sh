@@ -1608,6 +1608,9 @@ suite_drive() {
     tap text "Delete"
     tap text "Keep it in My stats"
     tap text "Delete"
+    sleep 1
+    # The list is still where it was scrolled to, past the counts.
+    scrolled 0
     expect "All · 6"
     tap desc "Settings"
     tap text "Test Person"
