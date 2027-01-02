@@ -1,0 +1,1461 @@
+
+===== app =====
+MedicRx 0.11.0 on 14 (API 34)
+Performing Streamed Install
+Success
+Starting: Intent { cmp=io.github.stephenjoy98.medicrx/.ui.MainActivity }
+Status: ok
+LaunchState: COLD
+Activity: io.github.stephenjoy98.medicrx/.ui.MainActivity
+TotalTime: 6295
+WaitTime: 6303
+Complete
+snow: <map><boolean name="on" value="false" /></map>
+tapped desc "Settings" at 722 2221
+tapped text "Reminders" at 284 1063
+ok: "Expiry 60 days before, low stock"
+tapped text "Reminders" at 284 1063
+ok: a tap 0.05 s after Back opened Your data
+ok: "Expiry 60 days before, low stock"
+tapped text "Reminders" at 284 1063
+ok: a tap 0.2 s after Back opened Your data
+ok: "Expiry 60 days before, low stock"
+tapped text "Reminders" at 284 1063
+ok: a tap 0.35 s after Back opened Your data
+ok: "Expiry 60 days before, low stock"
+tapped text "Reminders" at 284 1063
+ok: a tap 0.5 s after Back opened Your data
+ok: "Expiry 60 days before, low stock"
+tapped text "Reminders" at 284 1063
+ok: a tap 0.3 s after a swipe back opened Your data
+ok: "Expiry 60 days before, low stock"
+tapped text "Reminders" at 284 1063
+screenshot 39a-swipe-held
+screenshot 39b-swipe-held-far
+ok: "How long before"
+ok: "How long before"
+tapped text "90 days" at 853 1138
+ok: "Expiry 90 days before, low stock"
+tapped text "Reminders" at 284 1063
+tapped text "60 days" at 541 1138
+ok: "Expiry 60 days before, low stock"
+tapped desc "Settings" at 722 2221
+screenshot 40-settings
+tapped text "Reminders" at 284 1095
+screenshot 41-reminders
+screenshot 42-reminders-lower
+tapped text "Time of day: 09:00" at 361 1668
+screenshot 42b-time-of-day
+tapped text "Cancel" at 710 1848
+ok: "Sound and pop-ups"
+tapped text "Scanning and lookup" at 383 1301
+screenshot 43-lookup
+tapped text "Permissions" at 301 1539
+screenshot 44-permissions
+tapped text "Your data" at 272 1745
+screenshot 45-data
+tapped text "Look and feel" at 310 857
+tapped text "Winter" at 242 1157
+screenshot 46-look
+tapped text "Updates" at 260 1582
+screenshot 47-updates
+tapped text "Check now" at 242 784
+ok: "Made-up feature 1"
+screenshot 47b-update-notes
+ok: "The last line of the notes."
+screenshot 47c-update-notes-end
+tapped text "Download and install" at 329 1525
+screenshot 47d-downloading
+ok: "Couldn't download"
+felt progress 16 times
+felt REJECT 1 times
+tapped text "Check now" at 551 1578
+ok: "Download and install"
+tapped text "About MedicRx" at 327 1849
+screenshot 48-about
+tapped See all at 508 2089
+screenshot 49-features
+tapped text "Changelog" at 305 1863
+screenshot 50-changelog
+screenshot 51-about-bottom
+ok: "A new version is available"
+screenshot 51b-update-sheet
+felt SHEET 1 times
+tapped text "Later" at 294 2232
+screenshot 52-home
+ok: "No medicines yet"
+No crashes
+
+===== backup =====
+MedicRx 0.11.0 on 14 (API 34)
+Performing Streamed Install
+Success
+Starting: Intent { cmp=io.github.stephenjoy98.medicrx/.ui.MainActivity }
+Status: ok
+LaunchState: COLD
+Activity: io.github.stephenjoy98.medicrx/.ui.MainActivity
+TotalTime: 5856
+WaitTime: 5889
+Complete
+seeded 6 packages
+tapped desc "Settings" at 722 2221
+ok: "Sign in with Google"
+screenshot 60-signed-out
+tapped text "Test Person" at 338 624
+screenshot 61-account
+tapped text "Backup" at 251 1363
+tapped text "Back up now" at 248 1493
+ok: "6 packages"
+screenshot 62-backup
+ok: 6 packages in the backup
+ok: 1 files in the backup
+ok: not readable without signing in
+tapped text "Your data" at 272 1745
+screenshot 63-data
+tapped text "Delete everything…" at 361 1041
+ok: "Your backup keeps what it has"
+screenshot 64-delete-everything
+tapped text "Delete" at 887 1427
+ok: "0 packages"
+ok: 6 packages in the backup
+tapped text "Backup" at 251 835
+tapped text "Restore…" at 589 1493
+ok: "Your backup has 6 packages"
+screenshot 65-restore
+tapped text "Restore" at 875 1450
+ok: "Restored 6 packages"
+screenshot 66-restored
+ok: "All · 6"
+screenshot 67-list
+tapped text "Pepcid AC Maximum Strength" at 542 1425
+tapped text "52 of 80 tablets" at 248 1785
+ok: "52"
+screenshot 68-package
+ok: "Used 24"
+screenshot 69-history
+ok: the picture is back as it was
+tapped desc "More" at 1006 212
+tapped text "Delete" at 957 359
+ok: "Keep it in My stats"
+screenshot 69a-delete-keeping
+tapped text "Delete" at 856 1530
+ok: "All · 5"
+tapped desc "Settings" at 722 2221
+tapped text "Test Person" at 338 624
+tapped text "Backup" at 251 1363
+tapped text "Back up now" at 248 1493
+ok: "5 packages"
+ok: 6 packages in the backup
+ok: 1 files in the backup
+tapped text "Your data" at 272 1745
+tapped text "Delete the history of discarded ones…" at 544 1041
+ok: "1 package you discarded"
+screenshot 69b-forget-history
+tapped text "Delete" at 856 1460
+ok: "That history is deleted"
+tapped text "Backup" at 251 835
+tapped text "Back up now" at 248 1493
+ok: 5 packages in the backup
+ok: 0 files in the backup
+tapped text "Delete the backup…" at 368 2080
+ok: "This can't be undone"
+screenshot 70-delete-backup
+tapped text "Delete" at 887 1480
+ok: "Backup deleted"
+ok: 0 packages in the backup
+tapped text "Test Person" at 338 624
+tapped text "Sign out" at 259 1601
+ok: "Not signed in"
+screenshot 71-signed-out
+ok: "Sign in with Google"
+No crashes
+
+===== boxes =====
+MedicRx 0.11.0 on 14 (API 34)
+Performing Streamed Install
+Success
+Starting: Intent { cmp=io.github.stephenjoy98.medicrx/.ui.MainActivity }
+Status: ok
+LaunchState: COLD
+Activity: io.github.stephenjoy98.medicrx/.ui.MainActivity
+TotalTime: 4862
+WaitTime: 4930
+Complete
+seeded 6 packages
+tapped desc "Scan a package" at 954 2221
+--------- beginning of main
+01-02 19:17:58.529  4969  4969 I DebugScan: barcode.png: ScanState(step=BARCODE, gtin=062600388926, privateLabel=false, known=MedPackage(id=seed1, name=Pepcid AC Maximum Strength, ingredients=[Famotidine 20 mg], din=02273357, upc=062600388926, image=null, size=80.0, left=52.0, unit=tablets, expiry=2027-02-05, lot=K23A17, lowAt=10.0, notes=, createdAt=1795547864312, updatedAt=1798917464312, quietSoon=0, quietExpired=0, quietLow=0, codes=, otherNames=, gone=0, apart=0.0, most=0.0, directions=), product=null, listed=null, first=false, codes=[], otherGtins=[], picture=null, lookingUp=false, productNote=null, din=02273357, drug=null, lookingUpDin=false, dinNote=null, expiry=null, expiryText=null, lot=null, lotFromBarcode=false, lotTyped=false, lotAsk=null, expiryAsk=null, laterOfTwo=false, notExpiry=[], notLot=[], size=null, each=null, counted=null, apartAsk=null, mostRead=null, apartDone=false, apart=0.0, most=null, directions=, picked=null, view=null, failed=[], skipped=[], using=false, boxes=1, read=[], aside=false, again=null)
+tapped text "Next: the rest of the box" at 540 2086
+01-02 19:18:53.804  4969  4969 I DebugScan: bottle.png reads: 350 ML | UPSET STOMACH
+01-02 19:18:53.905  4969  4969 I DebugScan: bottle.png: ScanState(step=DATE, gtin=062600388926, privateLabel=false, known=MedPackage(id=seed1, name=Pepcid AC Maximum Strength, ingredients=[Famotidine 20 mg], din=02273357, upc=062600388926, image=null, size=80.0, left=52.0, unit=tablets, expiry=2027-02-05, lot=K23A17, lowAt=10.0, notes=, createdAt=1795547864312, updatedAt=1798917464312, quietSoon=0, quietExpired=0, quietLow=0, codes=, otherNames=, gone=0, apart=0.0, most=0.0, directions=), product=null, listed=null, first=false, codes=[], otherGtins=[], picture=null, lookingUp=false, productNote=null, din=02273357, drug=null, lookingUpDin=false, dinNote=null, expiry=null, expiryText=null, lot=null, lotFromBarcode=false, lotTyped=false, lotAsk=null, expiryAsk=null, laterOfTwo=false, notExpiry=[], notLot=[], size=(350.0, mL), each=null, counted=null, apartAsk=null, mostRead=null, apartDone=false, apart=0.0, most=null, directions=, picked=null, view=InView(shape=0.8, seen={SIZE=Sighting(left=0.31111112, top=0.50622225, right=0.66851854, bottom=0.5595556, problem=null)}), failed=[], skipped=[], using=false, boxes=1, read=[], aside=false, again=null)
+ok: "350 mL"
+01-02 19:19:13.414  4969  4969 I DebugScan: away.png reads: 09/2027 | 5263181940 | LOT 5263181940 | EXP ? | EXP 09/2027
+01-02 19:19:13.416  4969  4969 I DebugScan: away.png: ScanState(step=DATE, gtin=062600388926, privateLabel=false, known=MedPackage(id=seed1, name=Pepcid AC Maximum Strength, ingredients=[Famotidine 20 mg], din=02273357, upc=062600388926, image=null, size=80.0, left=52.0, unit=tablets, expiry=2027-02-05, lot=K23A17, lowAt=10.0, notes=, createdAt=1795547864312, updatedAt=1798917464312, quietSoon=0, quietExpired=0, quietLow=0, codes=, otherNames=, gone=0, apart=0.0, most=0.0, directions=), product=null, listed=null, first=false, codes=[], otherGtins=[], picture=null, lookingUp=false, productNote=null, din=02273357, drug=null, lookingUpDin=false, dinNote=null, expiry=null, expiryText=null, lot=null, lotFromBarcode=false, lotTyped=false, lotAsk=(5263181940, LOT 5263181940), expiryAsk=(2027-09-30, 09/2027), laterOfTwo=false, notExpiry=[], notLot=[], size=(350.0, mL), each=null, counted=null, apartAsk=null, mostRead=null, apartDone=false, apart=0.0, most=null, directions=, picked=null, view=InView(shape=0.8, seen={LOT=Sighting(left=0.57592595, top=0.5565926, right=0.64074075, bottom=0.57585186, problem=null), EXPIRY=Sighting(left=0.79907405, top=0.5528889, right=0.86296296, bottom=0.57140744, problem=null)}), failed=[], skipped=[], using=false, boxes=1, read=[], aside=false, again=null)
+ok: "Is this the expiry date?"
+ok: "text="09/2027""
+screenshot 10h-expiry-question
+tapped text "Yes, that's it" at 825 2233
+ok: "text="5263181940""
+tapped text "Yes, that's it" at 825 2140
+ok: "2027-09-30"
+ok: "Lot 5263181940"
+tapped text "Check it" at 540 2233
+ok: "Read from the box: 09/2027"
+tapped desc "Close" at 74 212
+tapped text "Discard" at 877 1296
+tapped desc "Close" at 84 212
+tapped desc "Scan a package" at 954 2221
+01-02 19:19:13.416  4969  4969 I DebugScan: away.png: ScanState(step=DATE, gtin=062600388926, privateLabel=false, known=MedPackage(id=seed1, name=Pepcid AC Maximum Strength, ingredients=[Famotidine 20 mg], din=02273357, upc=062600388926, image=null, size=80.0, left=52.0, unit=tablets, expiry=2027-02-05, lot=K23A17, lowAt=10.0, notes=, createdAt=1795547864312, updatedAt=1798917464312, quietSoon=0, quietExpired=0, quietLow=0, codes=, otherNames=, gone=0, apart=0.0, most=0.0, directions=), product=null, listed=null, first=false, codes=[], otherGtins=[], picture=null, lookingUp=false, productNote=null, din=02273357, drug=null, lookingUpDin=false, dinNote=null, expiry=null, expiryText=null, lot=null, lotFromBarcode=false, lotTyped=false, lotAsk=(5263181940, LOT 5263181940), expiryAsk=(2027-09-30, 09/2027), laterOfTwo=false, notExpiry=[], notLot=[], size=(350.0, mL), each=null, counted=null, apartAsk=null, mostRead=null, apartDone=false, apart=0.0, most=null, directions=, picked=null, view=InView(shape=0.8, seen={LOT=Sighting(left=0.57592595, top=0.5565926, right=0.64074075, bottom=0.57585186, problem=null), EXPIRY=Sighting(left=0.79907405, top=0.5528889, right=0.86296296, bottom=0.57140744, problem=null)}), failed=[], skipped=[], using=false, boxes=1, read=[], aside=false, again=null)
+01-02 19:19:49.641  4969  4969 I DebugScan: barcode.png: ScanState(step=BARCODE, gtin=062600388926, privateLabel=false, known=MedPackage(id=seed1, name=Pepcid AC Maximum Strength, ingredients=[Famotidine 20 mg], din=02273357, upc=062600388926, image=null, size=80.0, left=52.0, unit=tablets, expiry=2027-02-05, lot=K23A17, lowAt=10.0, notes=, createdAt=1795547864312, updatedAt=1798917464312, quietSoon=0, quietExpired=0, quietLow=0, codes=, otherNames=, gone=0, apart=0.0, most=0.0, directions=), product=null, listed=null, first=false, codes=[], otherGtins=[], picture=null, lookingUp=false, productNote=null, din=02273357, drug=null, lookingUpDin=false, dinNote=null, expiry=null, expiryText=null, lot=null, lotFromBarcode=false, lotTyped=false, lotAsk=null, expiryAsk=null, laterOfTwo=false, notExpiry=[], notLot=[], size=null, each=null, counted=null, apartAsk=null, mostRead=null, apartDone=false, apart=0.0, most=null, directions=, picked=null, view=null, failed=[], skipped=[], using=false, boxes=1, read=[], aside=false, again=null)
+tapped text "Next: the rest of the box" at 540 2086
+01-02 19:20:35.313  4969  4969 I DebugScan: tabs.png reads: 120 EZTABS | 325 MG EACH
+01-02 19:20:35.466  4969  4969 I DebugScan: tabs.png: ScanState(step=DATE, gtin=062600388926, privateLabel=false, known=MedPackage(id=seed1, name=Pepcid AC Maximum Strength, ingredients=[Famotidine 20 mg], din=02273357, upc=062600388926, image=null, size=80.0, left=52.0, unit=tablets, expiry=2027-02-05, lot=K23A17, lowAt=10.0, notes=, createdAt=1795547864312, updatedAt=1798917464312, quietSoon=0, quietExpired=0, quietLow=0, codes=, otherNames=, gone=0, apart=0.0, most=0.0, directions=), product=null, listed=null, first=false, codes=[], otherGtins=[], picture=null, lookingUp=false, productNote=null, din=02273357, drug=null, lookingUpDin=false, dinNote=null, expiry=null, expiryText=null, lot=null, lotFromBarcode=false, lotTyped=false, lotAsk=null, expiryAsk=null, laterOfTwo=false, notExpiry=[], notLot=[], size=(120.0, tablets), each=null, counted=null, apartAsk=null, mostRead=null, apartDone=false, apart=0.0, most=null, directions=, picked=null, view=InView(shape=0.8, seen={SIZE=Sighting(left=0.34166667, top=0.4277037, right=0.8574074, bottom=0.4854815, problem=null)}), failed=[], skipped=[], using=false, boxes=1, read=[], aside=false, again=null)
+ok: "120 tablets"
+tapped desc "Close" at 84 212
+tapped desc "Scan a package" at 954 2221
+01-02 19:20:35.466  4969  4969 I DebugScan: tabs.png: ScanState(step=DATE, gtin=062600388926, privateLabel=false, known=MedPackage(id=seed1, name=Pepcid AC Maximum Strength, ingredients=[Famotidine 20 mg], din=02273357, upc=062600388926, image=null, size=80.0, left=52.0, unit=tablets, expiry=2027-02-05, lot=K23A17, lowAt=10.0, notes=, createdAt=1795547864312, updatedAt=1798917464312, quietSoon=0, quietExpired=0, quietLow=0, codes=, otherNames=, gone=0, apart=0.0, most=0.0, directions=), product=null, listed=null, first=false, codes=[], otherGtins=[], picture=null, lookingUp=false, productNote=null, din=02273357, drug=null, lookingUpDin=false, dinNote=null, expiry=null, expiryText=null, lot=null, lotFromBarcode=false, lotTyped=false, lotAsk=null, expiryAsk=null, laterOfTwo=false, notExpiry=[], notLot=[], size=(120.0, tablets), each=null, counted=null, apartAsk=null, mostRead=null, apartDone=false, apart=0.0, most=null, directions=, picked=null, view=InView(shape=0.8, seen={SIZE=Sighting(left=0.34166667, top=0.4277037, right=0.8574074, bottom=0.4854815, problem=null)}), failed=[], skipped=[], using=false, boxes=1, read=[], aside=false, again=null)
+01-02 19:20:45.613  4969  4969 I DebugScan: barcode.png: ScanState(step=BARCODE, gtin=062600388926, privateLabel=false, known=MedPackage(id=seed1, name=Pepcid AC Maximum Strength, ingredients=[Famotidine 20 mg], din=02273357, upc=062600388926, image=null, size=80.0, left=52.0, unit=tablets, expiry=2027-02-05, lot=K23A17, lowAt=10.0, notes=, createdAt=1795547864312, updatedAt=1798917464312, quietSoon=0, quietExpired=0, quietLow=0, codes=, otherNames=, gone=0, apart=0.0, most=0.0, directions=), product=null, listed=null, first=false, codes=[], otherGtins=[], picture=null, lookingUp=false, productNote=null, din=02273357, drug=null, lookingUpDin=false, dinNote=null, expiry=null, expiryText=null, lot=null, lotFromBarcode=false, lotTyped=false, lotAsk=null, expiryAsk=null, laterOfTwo=false, notExpiry=[], notLot=[], size=null, each=null, counted=null, apartAsk=null, mostRead=null, apartDone=false, apart=0.0, most=null, directions=, picked=null, view=null, failed=[], skipped=[], using=false, boxes=1, read=[], aside=false, again=null)
+tapped text "Next: the rest of the box" at 540 2086
+01-02 19:21:17.163  4969  4969 I DebugScan: comprimes.png reads: COMPRIMÉS | 120 FACILIT | 325 MG CHACUN | 120 FACILIT TABLETS
+01-02 19:21:17.467  4969  4969 I DebugScan: comprimes.png: ScanState(step=DATE, gtin=062600388926, privateLabel=false, known=MedPackage(id=seed1, name=Pepcid AC Maximum Strength, ingredients=[Famotidine 20 mg], din=02273357, upc=062600388926, image=null, size=80.0, left=52.0, unit=tablets, expiry=2027-02-05, lot=K23A17, lowAt=10.0, notes=, createdAt=1795547864312, updatedAt=1798917464312, quietSoon=0, quietExpired=0, quietLow=0, codes=, otherNames=, gone=0, apart=0.0, most=0.0, directions=), product=null, listed=null, first=false, codes=[], otherGtins=[], picture=null, lookingUp=false, productNote=null, din=02273357, drug=null, lookingUpDin=false, dinNote=null, expiry=null, expiryText=null, lot=null, lotFromBarcode=false, lotTyped=false, lotAsk=null, expiryAsk=null, laterOfTwo=false, notExpiry=[], notLot=[], size=(120.0, tablets), each=null, counted=null, apartAsk=null, mostRead=null, apartDone=false, apart=0.0, most=null, directions=, picked=null, view=InView(shape=0.8, seen={}), failed=[], skipped=[], using=false, boxes=1, read=[], aside=false, again=null)
+ok: "120 tablets"
+tapped desc "Close" at 84 212
+tapped desc "Scan a package" at 954 2221
+01-02 19:21:17.467  4969  4969 I DebugScan: comprimes.png: ScanState(step=DATE, gtin=062600388926, privateLabel=false, known=MedPackage(id=seed1, name=Pepcid AC Maximum Strength, ingredients=[Famotidine 20 mg], din=02273357, upc=062600388926, image=null, size=80.0, left=52.0, unit=tablets, expiry=2027-02-05, lot=K23A17, lowAt=10.0, notes=, createdAt=1795547864312, updatedAt=1798917464312, quietSoon=0, quietExpired=0, quietLow=0, codes=, otherNames=, gone=0, apart=0.0, most=0.0, directions=), product=null, listed=null, first=false, codes=[], otherGtins=[], picture=null, lookingUp=false, productNote=null, din=02273357, drug=null, lookingUpDin=false, dinNote=null, expiry=null, expiryText=null, lot=null, lotFromBarcode=false, lotTyped=false, lotAsk=null, expiryAsk=null, laterOfTwo=false, notExpiry=[], notLot=[], size=(120.0, tablets), each=null, counted=null, apartAsk=null, mostRead=null, apartDone=false, apart=0.0, most=null, directions=, picked=null, view=InView(shape=0.8, seen={}), failed=[], skipped=[], using=false, boxes=1, read=[], aside=false, again=null)
+01-02 19:21:28.223  4969  4969 I DebugScan: barcode.png: ScanState(step=BARCODE, gtin=062600388926, privateLabel=false, known=MedPackage(id=seed1, name=Pepcid AC Maximum Strength, ingredients=[Famotidine 20 mg], din=02273357, upc=062600388926, image=null, size=80.0, left=52.0, unit=tablets, expiry=2027-02-05, lot=K23A17, lowAt=10.0, notes=, createdAt=1795547864312, updatedAt=1798917464312, quietSoon=0, quietExpired=0, quietLow=0, codes=, otherNames=, gone=0, apart=0.0, most=0.0, directions=), product=null, listed=null, first=false, codes=[], otherGtins=[], picture=null, lookingUp=false, productNote=null, din=02273357, drug=null, lookingUpDin=false, dinNote=null, expiry=null, expiryText=null, lot=null, lotFromBarcode=false, lotTyped=false, lotAsk=null, expiryAsk=null, laterOfTwo=false, notExpiry=[], notLot=[], size=null, each=null, counted=null, apartAsk=null, mostRead=null, apartDone=false, apart=0.0, most=null, directions=, picked=null, view=null, failed=[], skipped=[], using=false, boxes=1, read=[], aside=false, again=null)
+tapped text "Next: the rest of the box" at 540 2086
+01-02 19:21:57.272  4969  4969 I DebugScan: pink.png reads: 20 | COATED CAPLETS/ COMPRIMÉS | SAFETY SEALED / SCELLE | 20 COATED CAPLETS/ TABLETS
+01-02 19:21:57.274  4969  4969 I DebugScan: pink.png: ScanState(step=DATE, gtin=062600388926, privateLabel=false, known=MedPackage(id=seed1, name=Pepcid AC Maximum Strength, ingredients=[Famotidine 20 mg], din=02273357, upc=062600388926, image=null, size=80.0, left=52.0, unit=tablets, expiry=2027-02-05, lot=K23A17, lowAt=10.0, notes=, createdAt=1795547864312, updatedAt=1798917464312, quietSoon=0, quietExpired=0, quietLow=0, codes=, otherNames=, gone=0, apart=0.0, most=0.0, directions=), product=null, listed=null, first=false, codes=[], otherGtins=[], picture=null, lookingUp=false, productNote=null, din=02273357, drug=null, lookingUpDin=false, dinNote=null, expiry=null, expiryText=null, lot=null, lotFromBarcode=false, lotTyped=false, lotAsk=null, expiryAsk=null, laterOfTwo=false, notExpiry=[], notLot=[], size=(20.0, tablets), each=null, counted=null, apartAsk=null, mostRead=null, apartDone=false, apart=0.0, most=null, directions=, picked=null, view=InView(shape=0.8, seen={SIZE=Sighting(left=0.13240741, top=0.49585187, right=0.33425927, bottom=0.6099259, problem=null)}), failed=[], skipped=[], using=false, boxes=1, read=[], aside=false, again=null)
+ok: "20 tablets"
+tapped desc "Close" at 84 212
+tapped desc "Scan a package" at 954 2221
+01-02 19:21:57.274  4969  4969 I DebugScan: pink.png: ScanState(step=DATE, gtin=062600388926, privateLabel=false, known=MedPackage(id=seed1, name=Pepcid AC Maximum Strength, ingredients=[Famotidine 20 mg], din=02273357, upc=062600388926, image=null, size=80.0, left=52.0, unit=tablets, expiry=2027-02-05, lot=K23A17, lowAt=10.0, notes=, createdAt=1795547864312, updatedAt=1798917464312, quietSoon=0, quietExpired=0, quietLow=0, codes=, otherNames=, gone=0, apart=0.0, most=0.0, directions=), product=null, listed=null, first=false, codes=[], otherGtins=[], picture=null, lookingUp=false, productNote=null, din=02273357, drug=null, lookingUpDin=false, dinNote=null, expiry=null, expiryText=null, lot=null, lotFromBarcode=false, lotTyped=false, lotAsk=null, expiryAsk=null, laterOfTwo=false, notExpiry=[], notLot=[], size=(20.0, tablets), each=null, counted=null, apartAsk=null, mostRead=null, apartDone=false, apart=0.0, most=null, directions=, picked=null, view=InView(shape=0.8, seen={SIZE=Sighting(left=0.13240741, top=0.49585187, right=0.33425927, bottom=0.6099259, problem=null)}), failed=[], skipped=[], using=false, boxes=1, read=[], aside=false, again=null)
+01-02 19:22:07.766  4969  4969 I DebugScan: barcode.png: ScanState(step=BARCODE, gtin=062600388926, privateLabel=false, known=MedPackage(id=seed1, name=Pepcid AC Maximum Strength, ingredients=[Famotidine 20 mg], din=02273357, upc=062600388926, image=null, size=80.0, left=52.0, unit=tablets, expiry=2027-02-05, lot=K23A17, lowAt=10.0, notes=, createdAt=1795547864312, updatedAt=1798917464312, quietSoon=0, quietExpired=0, quietLow=0, codes=, otherNames=, gone=0, apart=0.0, most=0.0, directions=), product=null, listed=null, first=false, codes=[], otherGtins=[], picture=null, lookingUp=false, productNote=null, din=02273357, drug=null, lookingUpDin=false, dinNote=null, expiry=null, expiryText=null, lot=null, lotFromBarcode=false, lotTyped=false, lotAsk=null, expiryAsk=null, laterOfTwo=false, notExpiry=[], notLot=[], size=null, each=null, counted=null, apartAsk=null, mostRead=null, apartDone=false, apart=0.0, most=null, directions=, picked=null, view=null, failed=[], skipped=[], using=false, boxes=1, read=[], aside=false, again=null)
+tapped text "Next: the rest of the box" at 540 2086
+01-02 19:22:33.161  4969  4969 I DebugScan: blurry.png reads: LOT: ? | EXP: ? || LOT: ? | EXP: ?
+01-02 19:22:33.164  4969  4969 I DebugScan: blurry.png: ScanState(step=DATE, gtin=062600388926, privateLabel=false, known=MedPackage(id=seed1, name=Pepcid AC Maximum Strength, ingredients=[Famotidine 20 mg], din=02273357, upc=062600388926, image=null, size=80.0, left=52.0, unit=tablets, expiry=2027-02-05, lot=K23A17, lowAt=10.0, notes=, createdAt=1795547864312, updatedAt=1798917464312, quietSoon=0, quietExpired=0, quietLow=0, codes=, otherNames=, gone=0, apart=0.0, most=0.0, directions=), product=null, listed=null, first=false, codes=[], otherGtins=[], picture=null, lookingUp=false, productNote=null, din=02273357, drug=null, lookingUpDin=false, dinNote=null, expiry=null, expiryText=null, lot=null, lotFromBarcode=false, lotTyped=false, lotAsk=null, expiryAsk=null, laterOfTwo=false, notExpiry=[], notLot=[], size=null, each=null, counted=null, apartAsk=null, mostRead=null, apartDone=false, apart=0.0, most=null, directions=, picked=null, view=InView(shape=0.8, seen={LOT=Sighting(left=0.11481482, top=0.40992594, right=0.24444444, bottom=0.44844446, problem=BLURRY), EXPIRY=Sighting(left=0.11296296, top=0.5217778, right=0.25, bottom=0.5588148, problem=BLURRY)}), failed=[], skipped=[], using=false, boxes=1, read=[], aside=false, again=null)
+ok: "Blurry: hold still"
+screenshot 10k-blurry
+01-02 19:23:21.736  4969  4969 I DebugScan: blurry.png reads: LOT: ? | EXP: ? || LOT: ? | EXP: ?
+01-02 19:23:21.738  4969  4969 I DebugScan: blurry.png: ScanState(step=DATE, gtin=062600388926, privateLabel=false, known=MedPackage(id=seed1, name=Pepcid AC Maximum Strength, ingredients=[Famotidine 20 mg], din=02273357, upc=062600388926, image=null, size=80.0, left=52.0, unit=tablets, expiry=2027-02-05, lot=K23A17, lowAt=10.0, notes=, createdAt=1795547864312, updatedAt=1798917464312, quietSoon=0, quietExpired=0, quietLow=0, codes=, otherNames=, gone=0, apart=0.0, most=0.0, directions=), product=null, listed=null, first=false, codes=[], otherGtins=[], picture=null, lookingUp=false, productNote=null, din=02273357, drug=null, lookingUpDin=false, dinNote=null, expiry=null, expiryText=null, lot=null, lotFromBarcode=false, lotTyped=false, lotAsk=null, expiryAsk=null, laterOfTwo=false, notExpiry=[], notLot=[], size=null, each=null, counted=null, apartAsk=null, mostRead=null, apartDone=false, apart=0.0, most=null, directions=, picked=null, view=InView(shape=0.8, seen={LOT=Sighting(left=0.11481482, top=0.40992594, right=0.24444444, bottom=0.44844446, problem=BLURRY), EXPIRY=Sighting(left=0.11296296, top=0.5217778, right=0.25, bottom=0.5588148, problem=BLURRY)}), failed=[LOT, EXPIRY], skipped=[], using=false, boxes=1, read=[], aside=false, again=null)
+ok: "The lot can't be read"
+ok: "Couldn't read it"
+screenshot 10l-red
+tapped text "Try again" at 328 2107
+ok: not "Couldn't read it"
+tapped text "Skip" at 291 2233
+tapped text "Pick the date" at 328 2233
+ok: "Year"
+tapped desc "Close" at 84 212
+tapped desc "Scan a package" at 954 2221
+01-02 19:23:21.738  4969  4969 I DebugScan: blurry.png: ScanState(step=DATE, gtin=062600388926, privateLabel=false, known=MedPackage(id=seed1, name=Pepcid AC Maximum Strength, ingredients=[Famotidine 20 mg], din=02273357, upc=062600388926, image=null, size=80.0, left=52.0, unit=tablets, expiry=2027-02-05, lot=K23A17, lowAt=10.0, notes=, createdAt=1795547864312, updatedAt=1798917464312, quietSoon=0, quietExpired=0, quietLow=0, codes=, otherNames=, gone=0, apart=0.0, most=0.0, directions=), product=null, listed=null, first=false, codes=[], otherGtins=[], picture=null, lookingUp=false, productNote=null, din=02273357, drug=null, lookingUpDin=false, dinNote=null, expiry=null, expiryText=null, lot=null, lotFromBarcode=false, lotTyped=false, lotAsk=null, expiryAsk=null, laterOfTwo=false, notExpiry=[], notLot=[], size=null, each=null, counted=null, apartAsk=null, mostRead=null, apartDone=false, apart=0.0, most=null, directions=, picked=null, view=InView(shape=0.8, seen={LOT=Sighting(left=0.11481482, top=0.40992594, right=0.24444444, bottom=0.44844446, problem=BLURRY), EXPIRY=Sighting(left=0.11296296, top=0.5217778, right=0.25, bottom=0.5588148, problem=BLURRY)}), failed=[LOT, EXPIRY], skipped=[], using=false, boxes=1, read=[], aside=false, again=null)
+01-02 19:23:49.252  4969  4969 I DebugScan: barcode.png: ScanState(step=BARCODE, gtin=062600388926, privateLabel=false, known=MedPackage(id=seed1, name=Pepcid AC Maximum Strength, ingredients=[Famotidine 20 mg], din=02273357, upc=062600388926, image=null, size=80.0, left=52.0, unit=tablets, expiry=2027-02-05, lot=K23A17, lowAt=10.0, notes=, createdAt=1795547864312, updatedAt=1798917464312, quietSoon=0, quietExpired=0, quietLow=0, codes=, otherNames=, gone=0, apart=0.0, most=0.0, directions=), product=null, listed=null, first=false, codes=[], otherGtins=[], picture=null, lookingUp=false, productNote=null, din=02273357, drug=null, lookingUpDin=false, dinNote=null, expiry=null, expiryText=null, lot=null, lotFromBarcode=false, lotTyped=false, lotAsk=null, expiryAsk=null, laterOfTwo=false, notExpiry=[], notLot=[], size=null, each=null, counted=null, apartAsk=null, mostRead=null, apartDone=false, apart=0.0, most=null, directions=, picked=null, view=null, failed=[], skipped=[], using=false, boxes=1, read=[], aside=false, again=null)
+tapped text "Next: the rest of the box" at 540 2086
+01-02 19:24:43.096  4969  4969 I DebugScan: passed.png reads: DIN 02273357 | EXP: 2020 JA
+01-02 19:24:43.751  4969  4969 I DebugScan: passed.png: ScanState(step=DATE, gtin=062600388926, privateLabel=false, known=MedPackage(id=seed1, name=Pepcid AC Maximum Strength, ingredients=[Famotidine 20 mg], din=02273357, upc=062600388926, image=null, size=80.0, left=52.0, unit=tablets, expiry=2027-02-05, lot=K23A17, lowAt=10.0, notes=, createdAt=1795547864312, updatedAt=1798917464312, quietSoon=0, quietExpired=0, quietLow=0, codes=, otherNames=, gone=0, apart=0.0, most=0.0, directions=), product=null, listed=null, first=false, codes=[], otherGtins=[], picture=null, lookingUp=false, productNote=null, din=02273357, drug=null, lookingUpDin=false, dinNote=null, expiry=null, expiryText=null, lot=null, lotFromBarcode=false, lotTyped=false, lotAsk=null, expiryAsk=(2020-01-31, 2020 JA), laterOfTwo=false, notExpiry=[], notLot=[], size=null, each=null, counted=null, apartAsk=null, mostRead=null, apartDone=false, apart=0.0, most=null, directions=, picked=null, view=InView(shape=0.8, seen={DIN=Sighting(left=0.06851852, top=0.32177776, right=0.4138889, bottom=0.34918517, problem=null), EXPIRY=Sighting(left=0.083333336, top=0.37362963, right=0.43888888, bottom=0.41733336, problem=null)}), failed=[], skipped=[], using=false, boxes=1, read=[], aside=false, again=null)
+ok: "Is this the expiry date?"
+ok: "This date has passed."
+ok: "2020-01-31"
+screenshot 10j-passed
+tapped text "No, it isn't" at 291 2233
+ok: not "Is this the expiry date?"
+tapped desc "Close" at 84 212
+tapped desc "Scan a package" at 954 2221
+01-02 19:24:43.751  4969  4969 I DebugScan: passed.png: ScanState(step=DATE, gtin=062600388926, privateLabel=false, known=MedPackage(id=seed1, name=Pepcid AC Maximum Strength, ingredients=[Famotidine 20 mg], din=02273357, upc=062600388926, image=null, size=80.0, left=52.0, unit=tablets, expiry=2027-02-05, lot=K23A17, lowAt=10.0, notes=, createdAt=1795547864312, updatedAt=1798917464312, quietSoon=0, quietExpired=0, quietLow=0, codes=, otherNames=, gone=0, apart=0.0, most=0.0, directions=), product=null, listed=null, first=false, codes=[], otherGtins=[], picture=null, lookingUp=false, productNote=null, din=02273357, drug=null, lookingUpDin=false, dinNote=null, expiry=null, expiryText=null, lot=null, lotFromBarcode=false, lotTyped=false, lotAsk=null, expiryAsk=(2020-01-31, 2020 JA), laterOfTwo=false, notExpiry=[], notLot=[], size=null, each=null, counted=null, apartAsk=null, mostRead=null, apartDone=false, apart=0.0, most=null, directions=, picked=null, view=InView(shape=0.8, seen={DIN=Sighting(left=0.06851852, top=0.32177776, right=0.4138889, bottom=0.34918517, problem=null), EXPIRY=Sighting(left=0.083333336, top=0.37362963, right=0.43888888, bottom=0.41733336, problem=null)}), failed=[], skipped=[], using=false, boxes=1, read=[], aside=false, again=null)
+01-02 19:25:04.594  4969  4969 I DebugScan: own.png: ScanState(step=BARCODE, gtin=062600388926, privateLabel=false, known=MedPackage(id=seed1, name=Pepcid AC Maximum Strength, ingredients=[Famotidine 20 mg], din=02273357, upc=062600388926, image=null, size=80.0, left=52.0, unit=tablets, expiry=2027-02-05, lot=K23A17, lowAt=10.0, notes=, createdAt=1795547864312, updatedAt=1798917464312, quietSoon=0, quietExpired=0, quietLow=0, codes=, otherNames=, gone=0, apart=0.0, most=0.0, directions=), product=null, listed=null, first=false, codes=[], otherGtins=[], picture=null, lookingUp=false, productNote=null, din=02273357, drug=null, lookingUpDin=false, dinNote=null, expiry=null, expiryText=null, lot=null, lotFromBarcode=false, lotTyped=false, lotAsk=null, expiryAsk=null, laterOfTwo=false, notExpiry=[], notLot=[], size=null, each=null, counted=null, apartAsk=null, mostRead=null, apartDone=false, apart=0.0, most=null, directions=, picked=null, view=null, failed=[], skipped=[], using=false, boxes=1, read=[], aside=false, again=null)
+ok: not "This is a pharmacy label"
+tapped text "Next: the rest of the box" at 540 2086
+01-02 19:25:32.135  4969  4969 I DebugScan: matrices.png reads:  || 
+01-02 19:25:32.136  4969  4969 I DebugScan: matrices.png: ScanState(step=DATE, gtin=062600388926, privateLabel=false, known=MedPackage(id=seed1, name=Pepcid AC Maximum Strength, ingredients=[Famotidine 20 mg], din=02273357, upc=062600388926, image=null, size=80.0, left=52.0, unit=tablets, expiry=2027-02-05, lot=K23A17, lowAt=10.0, notes=, createdAt=1795547864312, updatedAt=1798917464312, quietSoon=0, quietExpired=0, quietLow=0, codes=, otherNames=, gone=0, apart=0.0, most=0.0, directions=), product=null, listed=null, first=false, codes=[], otherGtins=[], picture=null, lookingUp=false, productNote=null, din=02273357, drug=null, lookingUpDin=false, dinNote=null, expiry=2028-09-30, expiryText=null, lot=12K47B, lotFromBarcode=true, lotTyped=false, lotAsk=null, expiryAsk=null, laterOfTwo=false, notExpiry=[], notLot=[], size=null, each=null, counted=null, apartAsk=null, mostRead=null, apartDone=false, apart=0.0, most=null, directions=, picked=null, view=InView(shape=0.8, seen={}), failed=[], skipped=[], using=false, boxes=1, read=[], aside=false, again=null)
+ok: "2028-09-30"
+ok: "Lot 12K47B"
+tapped desc "Close" at 84 212
+tapped desc "Scan a package" at 954 2221
+01-02 19:25:32.136  4969  4969 I DebugScan: matrices.png: ScanState(step=DATE, gtin=062600388926, privateLabel=false, known=MedPackage(id=seed1, name=Pepcid AC Maximum Strength, ingredients=[Famotidine 20 mg], din=02273357, upc=062600388926, image=null, size=80.0, left=52.0, unit=tablets, expiry=2027-02-05, lot=K23A17, lowAt=10.0, notes=, createdAt=1795547864312, updatedAt=1798917464312, quietSoon=0, quietExpired=0, quietLow=0, codes=, otherNames=, gone=0, apart=0.0, most=0.0, directions=), product=null, listed=null, first=false, codes=[], otherGtins=[], picture=null, lookingUp=false, productNote=null, din=02273357, drug=null, lookingUpDin=false, dinNote=null, expiry=2028-09-30, expiryText=null, lot=12K47B, lotFromBarcode=true, lotTyped=false, lotAsk=null, expiryAsk=null, laterOfTwo=false, notExpiry=[], notLot=[], size=null, each=null, counted=null, apartAsk=null, mostRead=null, apartDone=false, apart=0.0, most=null, directions=, picked=null, view=InView(shape=0.8, seen={}), failed=[], skipped=[], using=false, boxes=1, read=[], aside=false, again=null)
+01-02 19:25:43.995  4969  4969 I DebugScan: device.png: ScanState(step=BARCODE, gtin=099999123456, privateLabel=false, known=null, product=null, listed=null, first=false, codes=[], otherGtins=[], picture=null, lookingUp=true, productNote=null, din=null, drug=null, lookingUpDin=false, dinNote=null, expiry=2027-10-31, expiryText=null, lot=MU4471200, lotFromBarcode=true, lotTyped=false, lotAsk=null, expiryAsk=null, laterOfTwo=false, notExpiry=[2026-05-01], notLot=[], size=null, each=null, counted=1, apartAsk=null, mostRead=null, apartDone=false, apart=0.0, most=null, directions=, picked=null, view=null, failed=[], skipped=[], using=false, boxes=1, read=[], aside=false, again=null)
+ok: "UPC 099999123456"
+screenshot 10m-device
+tapped text "Check it" at 540 2086
+ok: "text="2027-10-31""
+ok: "text="MU4471200""
+ok: "text="pieces""
+tapped text "Unit" at 630 1375
+ok: "text="vials""
+screenshot 10n-units
+tapped desc "Close" at 74 212
+tapped text "Discard" at 877 1296
+tapped desc "Close" at 84 212
+tapped desc "Scan a package" at 954 2221
+01-02 19:25:43.995  4969  4969 I DebugScan: device.png: ScanState(step=BARCODE, gtin=099999123456, privateLabel=false, known=null, product=null, listed=null, first=false, codes=[], otherGtins=[], picture=null, lookingUp=true, productNote=null, din=null, drug=null, lookingUpDin=false, dinNote=null, expiry=2027-10-31, expiryText=null, lot=MU4471200, lotFromBarcode=true, lotTyped=false, lotAsk=null, expiryAsk=null, laterOfTwo=false, notExpiry=[2026-05-01], notLot=[], size=null, each=null, counted=1, apartAsk=null, mostRead=null, apartDone=false, apart=0.0, most=null, directions=, picked=null, view=null, failed=[], skipped=[], using=false, boxes=1, read=[], aside=false, again=null)
+01-02 19:26:19.714  4969  4969 I DebugScan: pods.png: ScanState(step=BARCODE, gtin=20399999000127, privateLabel=false, known=null, product=null, listed=null, first=false, codes=[], otherGtins=[], picture=null, lookingUp=true, productNote=null, din=null, drug=null, lookingUpDin=false, dinNote=null, expiry=2028-06-28, expiryText=null, lot=MU1C0628, lotFromBarcode=true, lotTyped=false, lotAsk=null, expiryAsk=null, laterOfTwo=false, notExpiry=[2026-06-28], notLot=[], size=null, each=null, counted=null, apartAsk=null, mostRead=null, apartDone=false, apart=0.0, most=null, directions=, picked=null, view=null, failed=[], skipped=[], using=false, boxes=1, read=[], aside=false, again=null)
+ok: not "This is a pharmacy label"
+tapped text "Next: the rest of the box" at 540 2086
+tapped text "There's no DIN" at 291 2233
+01-02 19:26:44.136  4969  4969 I DebugScan: symbols.png reads: 10 EXAMPLE DASH PODS | LOT MU1C0628 | 2028-06-28 | 2026-06-28 | TWO 2028-06-28
+01-02 19:26:44.138  4969  4969 I DebugScan: symbols.png: ScanState(step=DATE, gtin=20399999000127, privateLabel=false, known=null, product=null, listed=null, first=false, codes=[], otherGtins=[], picture=null, lookingUp=false, productNote=UPCitemdb: it's had too many questions today. You can go on without it., din=null, drug=null, lookingUpDin=false, dinNote=null, expiry=2028-06-28, expiryText=null, lot=MU1C0628, lotFromBarcode=true, lotTyped=false, lotAsk=null, expiryAsk=null, laterOfTwo=false, notExpiry=[2026-06-28], notLot=[], size=(10.0, pods), each=null, counted=null, apartAsk=null, mostRead=null, apartDone=false, apart=0.0, most=null, directions=, picked=null, view=InView(shape=0.8, seen={LOT=Sighting(left=0.085185185, top=0.42992595, right=0.39444444, bottom=0.46474075, problem=null), EXPIRY=Sighting(left=0.17870371, top=0.5165926, right=0.4101852, bottom=0.541037, problem=null), SIZE=Sighting(left=0.08888889, top=0.32103702, right=0.76111114, bottom=0.36103705, problem=null)}), failed=[], skipped=[1], using=false, boxes=1, read=[], aside=false, again=null)
+ok: "2028-06-28"
+ok: "Lot MU1C0628"
+ok: "10 pods"
+ok: not "Is this the expiry date?"
+tapped desc "Close" at 84 212
+tapped desc "Scan a package" at 954 2221
+01-02 19:26:44.138  4969  4969 I DebugScan: symbols.png: ScanState(step=DATE, gtin=20399999000127, privateLabel=false, known=null, product=null, listed=null, first=false, codes=[], otherGtins=[], picture=null, lookingUp=false, productNote=UPCitemdb: it's had too many questions today. You can go on without it., din=null, drug=null, lookingUpDin=false, dinNote=null, expiry=2028-06-28, expiryText=null, lot=MU1C0628, lotFromBarcode=true, lotTyped=false, lotAsk=null, expiryAsk=null, laterOfTwo=false, notExpiry=[2026-06-28], notLot=[], size=(10.0, pods), each=null, counted=null, apartAsk=null, mostRead=null, apartDone=false, apart=0.0, most=null, directions=, picked=null, view=InView(shape=0.8, seen={LOT=Sighting(left=0.085185185, top=0.42992595, right=0.39444444, bottom=0.46474075, problem=null), EXPIRY=Sighting(left=0.17870371, top=0.5165926, right=0.4101852, bottom=0.541037, problem=null), SIZE=Sighting(left=0.08888889, top=0.32103702, right=0.76111114, bottom=0.36103705, problem=null)}), failed=[], skipped=[1], using=false, boxes=1, read=[], aside=false, again=null)
+01-02 19:27:00.384  4969  4969 I DebugScan: pods.png: ScanState(step=BARCODE, gtin=20399999000127, privateLabel=false, known=null, product=null, listed=null, first=false, codes=[], otherGtins=[], picture=null, lookingUp=false, productNote=UPCitemdb: it's had too many questions today. You can go on without it., din=null, drug=null, lookingUpDin=false, dinNote=null, expiry=2028-06-28, expiryText=null, lot=MU1C0628, lotFromBarcode=true, lotTyped=false, lotAsk=null, expiryAsk=null, laterOfTwo=false, notExpiry=[2026-06-28], notLot=[], size=null, each=null, counted=null, apartAsk=null, mostRead=null, apartDone=false, apart=0.0, most=null, directions=, picked=null, view=null, failed=[], skipped=[], using=false, boxes=1, read=[], aside=false, again=null)
+tapped text "Next: the rest of the box" at 540 2086
+tapped text "There's no DIN" at 291 2233
+01-02 19:27:23.666  4969  4969 I DebugScan: pens.png reads: EXAMPLE SOLOPEN | 100 UNITS / UNITÉS / ML | FOR SINGLE PATIENT USE ONLY / | 5 X 3 ML SOLOPEN ® INJECTION PENS / | 5 STYLOS INJECTEURS SOLOPEN ® DE 3 ML
+01-02 19:27:23.668  4969  4969 I DebugScan: pens.png: ScanState(step=DATE, gtin=20399999000127, privateLabel=false, known=null, product=null, listed=null, first=false, codes=[], otherGtins=[], picture=null, lookingUp=false, productNote=UPCitemdb: it's had too many questions today. You can go on without it., din=null, drug=null, lookingUpDin=false, dinNote=null, expiry=2028-06-28, expiryText=null, lot=MU1C0628, lotFromBarcode=true, lotTyped=false, lotAsk=null, expiryAsk=null, laterOfTwo=false, notExpiry=[2026-06-28], notLot=[], size=(5.0, pens), each=3 mL, counted=null, apartAsk=null, mostRead=null, apartDone=false, apart=0.0, most=null, directions=, picked=null, view=InView(shape=0.8, seen={SIZE=Sighting(left=0.06759259, top=0.49585187, right=0.79351854, bottom=0.524, problem=null)}), failed=[], skipped=[1], using=false, boxes=1, read=[], aside=false, again=null)
+ok: "5 pens"
+ok: "3 mL each"
+screenshot 10p-pens
+tapped text "Check it" at 540 2233
+ok: "text="pens""
+ok: "Read from the box: 3 mL each"
+screenshot 10q-pens-form
+ok: "text="3 mL each""
+screenshot 10r-pens-notes
+tapped desc "Close" at 74 212
+tapped text "Discard" at 877 1296
+tapped desc "Close" at 84 212
+tapped desc "Scan a package" at 954 2221
+01-02 19:27:23.668  4969  4969 I DebugScan: pens.png: ScanState(step=DATE, gtin=20399999000127, privateLabel=false, known=null, product=null, listed=null, first=false, codes=[], otherGtins=[], picture=null, lookingUp=false, productNote=UPCitemdb: it's had too many questions today. You can go on without it., din=null, drug=null, lookingUpDin=false, dinNote=null, expiry=2028-06-28, expiryText=null, lot=MU1C0628, lotFromBarcode=true, lotTyped=false, lotAsk=null, expiryAsk=null, laterOfTwo=false, notExpiry=[2026-06-28], notLot=[], size=(5.0, pens), each=3 mL, counted=null, apartAsk=null, mostRead=null, apartDone=false, apart=0.0, most=null, directions=, picked=null, view=InView(shape=0.8, seen={SIZE=Sighting(left=0.06759259, top=0.49585187, right=0.79351854, bottom=0.524, problem=null)}), failed=[], skipped=[1], using=false, boxes=1, read=[], aside=false, again=null)
+01-02 19:27:56.994  4969  4969 I DebugScan: barcode.png: ScanState(step=BARCODE, gtin=062600388926, privateLabel=false, known=MedPackage(id=seed1, name=Pepcid AC Maximum Strength, ingredients=[Famotidine 20 mg], din=02273357, upc=062600388926, image=null, size=80.0, left=52.0, unit=tablets, expiry=2027-02-05, lot=K23A17, lowAt=10.0, notes=, createdAt=1795547864312, updatedAt=1798917464312, quietSoon=0, quietExpired=0, quietLow=0, codes=, otherNames=, gone=0, apart=0.0, most=0.0, directions=), product=null, listed=null, first=false, codes=[], otherGtins=[], picture=null, lookingUp=false, productNote=null, din=02273357, drug=null, lookingUpDin=false, dinNote=null, expiry=null, expiryText=null, lot=null, lotFromBarcode=false, lotTyped=false, lotAsk=null, expiryAsk=null, laterOfTwo=false, notExpiry=[], notLot=[], size=null, each=null, counted=null, apartAsk=null, mostRead=null, apartDone=false, apart=0.0, most=null, directions=, picked=null, view=null, failed=[], skipped=[], using=false, boxes=1, read=[], aside=false, again=null)
+tapped text "Next: the rest of the box" at 540 2086
+01-02 19:28:19.943  4969  4969 I DebugScan: symbols.png reads: 10 EXAMPLE DASH PODS | LOT MU1C0628 | 2028-06-28 | 2026-06-28 | TWO 2028-06-28
+01-02 19:28:19.945  4969  4969 I DebugScan: symbols.png: ScanState(step=DATE, gtin=062600388926, privateLabel=false, known=MedPackage(id=seed1, name=Pepcid AC Maximum Strength, ingredients=[Famotidine 20 mg], din=02273357, upc=062600388926, image=null, size=80.0, left=52.0, unit=tablets, expiry=2027-02-05, lot=K23A17, lowAt=10.0, notes=, createdAt=1795547864312, updatedAt=1798917464312, quietSoon=0, quietExpired=0, quietLow=0, codes=, otherNames=, gone=0, apart=0.0, most=0.0, directions=), product=null, listed=null, first=false, codes=[], otherGtins=[], picture=null, lookingUp=false, productNote=null, din=02273357, drug=null, lookingUpDin=false, dinNote=null, expiry=null, expiryText=null, lot=null, lotFromBarcode=false, lotTyped=false, lotAsk=(MU1C0628, LOT MU1C0628), expiryAsk=(2028-06-28, 2028-06-28), laterOfTwo=true, notExpiry=[], notLot=[], size=(10.0, pods), each=null, counted=null, apartAsk=null, mostRead=null, apartDone=false, apart=0.0, most=null, directions=, picked=null, view=InView(shape=0.8, seen={LOT=Sighting(left=0.085185185, top=0.42992595, right=0.39444444, bottom=0.46474075, problem=null), EXPIRY=Sighting(left=0.17870371, top=0.5165926, right=0.4101852, bottom=0.541037, problem=null), SIZE=Sighting(left=0.08888889, top=0.32103702, right=0.76111114, bottom=0.36103705, problem=null)}), failed=[], skipped=[], using=false, boxes=1, read=[], aside=false, again=null)
+ok: "Is this the expiry date?"
+ok: "the later of two dates"
+ok: "text="2028-06-28""
+screenshot 10o-later-date
+tapped text "Yes, that's it" at 825 2233
+ok: "text="MU1C0628""
+tapped text "Yes, that's it" at 825 2140
+ok: "10 pods"
+tapped desc "Close" at 84 212
+No crashes
+
+===== camera =====
+MedicRx 0.11.0 on 14 (API 34)
+Performing Streamed Install
+Success
+Starting: Intent { cmp=io.github.stephenjoy98.medicrx/.ui.MainActivity }
+Status: ok
+LaunchState: COLD
+Activity: io.github.stephenjoy98.medicrx/.ui.MainActivity
+TotalTime: 5586
+WaitTime: 5603
+Complete
+tapped text "Type it in" at 540 1321
+tapped desc "Add a picture" at 129 622
+tapped text "Take a photo" at 325 1597
+screenshot 119-camera-asked
+tapped text "Don’t allow" at 540 1539
+ok: "The camera is off for MedicRx, in Android's settings"
+screenshot 119b-camera-refused
+tapped desc "Scan a package" at 954 2221
+ok: "Point at the barcode on the box"
+tapped text "Type it in" at 328 2049
+tapped desc "Add a picture" at 129 622
+tapped text "Take a photo" at 325 1597
+screenshot 120-camera-app
+screenshot 121-photo-taken
+tapped desc "Done" at 539 2179
+ok: "Use this picture?"
+screenshot 122-photo-fit
+tapped text "Use it" at 789 2233
+ok: "Change the picture"
+screenshot 123-photo-used
+left in the camera's folder: 0
+tapped desc "Change the picture" at 202 695
+tapped text "Choose from your photos" at 448 1859
+screenshot 124-photo-picker
+ok: "Use this picture?"
+screenshot 125-turned-fit
+tapped text "Use it" at 789 2233
+screenshot 126-turned-used
+ok: the turned photo is kept upright
+No crashes
+
+===== drive =====
+MedicRx 0.11.0 on 14 (API 34)
+Performing Streamed Install
+Success
+Starting: Intent { cmp=io.github.stephenjoy98.medicrx/.ui.MainActivity }
+Status: ok
+LaunchState: COLD
+Activity: io.github.stephenjoy98.medicrx/.ui.MainActivity
+TotalTime: 4795
+WaitTime: 4799
+Complete
+seeded 6 packages
+tapped desc "Settings" at 722 2221
+tapped text "Test Person" at 338 624
+tapped text "Backup" at 251 1363
+ok: "Move to Drive"
+screenshot 140-drive-offer
+tapped text "Back up now" at 248 1493
+ok: 7 packages in the backup
+ok: 0 package in Drive
+tapped text "Move to Drive" at 256 1100
+ok: "It wasn't moved"
+screenshot 141-drive-not-moved
+tapped text "Try again" at 218 1243
+screenshot 142-drive-moving
+ok: "Backing up to your Google Drive"
+ok: 7 package in Drive
+ok: 1 picture in Drive
+ok: 1 moved in Drive
+ok: 7 packages in the backup
+screenshot 143-drive-moved
+ok: no medicine in Drive's names and properties
+ok: "Delete the old backup…"
+ok: "Products you checked"
+screenshot 144-drive-storage
+tapped text "Your data" at 272 1745
+tapped text "Delete everything…" at 361 1041
+tapped text "Delete" at 887 1427
+ok: "0 packages"
+tapped text "Backup" at 251 835
+tapped text "Back up now" at 248 1020
+ok: 7 package in Drive
+tapped text "Restore…" at 589 1020
+ok: "Your backup has 7 packages"
+screenshot 145-drive-restore
+tapped text "Restore" at 875 1450
+ok: "Restored 7 packages"
+ok: the picture is back as it was
+ok: "All · 7"
+tapped text "Example Older" at 390 1940
+ok: "Correct count"
+ok: "Used 60"
+screenshot 146-older-restored
+tapped desc "More" at 1006 212
+tapped text "Delete" at 957 359
+tapped text "Keep it in My stats" at 427 1232
+tapped text "Delete" at 856 1530
+ok: "All · 6"
+tapped desc "Settings" at 722 2221
+tapped text "Test Person" at 338 624
+tapped text "Backup" at 251 1363
+tapped text "Back up now" at 248 1020
+ok: 6 package in Drive
+tapped text "Vitamin D" at 343 1812
+tapped text "I used some" at 740 762
+tapped text "Save" at 788 2233
+ok: "Correct count"
+tapped desc "Settings" at 722 2221
+tapped text "Test Person" at 338 624
+tapped text "Backup" at 251 1363
+tapped text "Back up now" at 248 1020
+ok: "Your Google storage is full"
+screenshot 147-drive-full
+tapped text "Try again" at 610 1100
+ok: not "Your Google storage is full"
+tapped text "Backup" at 251 1363
+ok: "Google Drive isn't allowed any more"
+screenshot 148-drive-not-allowed
+ok: "Stopped: Google Drive isn't allowed any more"
+screenshot 149-account-stopped
+tapped text "Backup" at 251 1363
+tapped text "Allow again" at 238 1100
+ok: 7 package in Drive
+tapped text "Delete the old backup…" at 404 1874
+ok: "older versions only know the old backup"
+screenshot 150-delete-old
+tapped text "Delete" at 887 1533
+ok: 0 packages in the backup
+ok: 0 files in the backup
+ok: 1 products in the backup
+ok: 7 package in Drive
+tapped text "Delete the backup…" at 368 2080
+tapped text "Delete" at 887 1472
+ok: "Your backup is deleted"
+ok: 0  in Drive
+seeded 6 packages
+tapped desc "Settings" at 722 2221
+tapped text "Test Person" at 338 624
+ok: "Allow Google Drive to back up"
+tapped text "Backup" at 251 1363
+ok: "Allow Google Drive"
+screenshot 151-drive-new
+tapped text "Continue" at 215 1039
+ok: "Backed up: 6 packages"
+ok: 6 package in Drive
+ok: 1 moved in Drive
+ok: 0 packages in the backup
+screenshot 152-drive-first
+ok: 1 moved in Drive
+ok: 1 package in Drive
+ok: 1 packages in the backup
+tapped desc "Settings" at 722 2221
+tapped text "Test Person" at 338 624
+tapped text "Backup" at 251 1363
+ok: "Backing up to your Google Drive"
+ok: "1 package"
+screenshot 153-drive-by-itself
+No crashes
+
+===== history =====
+MedicRx 0.11.0 on 14 (API 34)
+Performing Streamed Install
+Success
+Starting: Intent { cmp=io.github.stephenjoy98.medicrx/.ui.MainActivity }
+Status: ok
+LaunchState: COLD
+Activity: io.github.stephenjoy98.medicrx/.ui.MainActivity
+TotalTime: 5844
+WaitTime: 5850
+Complete
+tapped desc "History" at 345 2221
+ok: "Nothing used yet"
+screenshot 150-history-empty
+tapped desc "Medicines" at 157 2221
+tapped desc "Scan a package" at 954 2221
+--------- beginning of main
+01-02 19:18:10.378  4094  4094 I DebugScan: barcode.png: ScanState(step=BARCODE, gtin=062600388926, privateLabel=false, known=null, product=null, listed=null, first=false, codes=[], otherGtins=[], picture=null, lookingUp=false, productNote=UPCitemdb doesn't know this one. The DIN on the box says what it is., din=null, drug=null, lookingUpDin=false, dinNote=null, expiry=null, expiryText=null, lot=null, lotFromBarcode=false, lotTyped=false, lotAsk=null, expiryAsk=null, laterOfTwo=false, notExpiry=[], notLot=[], size=null, each=null, counted=null, apartAsk=null, mostRead=null, apartDone=false, apart=0.0, most=null, directions=, picked=null, view=null, failed=[], skipped=[], using=false, boxes=1, read=[], aside=false, again=null)
+tapped text "Next: the rest of the box" at 540 2086
+01-02 19:18:45.858  4094  4094 I DebugScan: date.png reads: 80 TABLETS | DIN 02273357 | LOT: K23A17 | EXP: 2028 SE
+01-02 19:18:45.870  4094  4094 I DebugScan: date.png: ScanState(step=DATE, gtin=062600388926, privateLabel=false, known=null, product=null, listed=null, first=false, codes=[], otherGtins=[], picture=null, lookingUp=false, productNote=UPCitemdb doesn't know this one. The DIN on the box says what it is., din=02273357, drug=null, lookingUpDin=false, dinNote=Health Canada: it answered with error 503, expiry=2028-09-30, expiryText=2028 SE, lot=null, lotFromBarcode=false, lotTyped=false, lotAsk=(K23A17, LOT: K23A17), expiryAsk=null, laterOfTwo=false, notExpiry=[], notLot=[], size=(80.0, tablets), each=null, counted=null, apartAsk=null, mostRead=null, apartDone=false, apart=0.0, most=null, directions=, picked=null, view=InView(shape=0.8, seen={DIN=Sighting(left=0.06851852, top=0.38770372, right=0.41111112, bottom=0.41585186, problem=null), LOT=Sighting(left=0.08240741, top=0.44251853, right=0.43148148, bottom=0.48103705, problem=null), EXPIRY=Sighting(left=0.085185185, top=0.5077037, right=0.44814816, bottom=0.54325926, problem=null), SIZE=Sighting(left=0.06759259, top=0.32251853, right=0.4027778, bottom=0.35437036, problem=null)}), failed=[], skipped=[], using=false, boxes=1, read=[], aside=false, again=null)
+tapped text "Yes, that's it" at 825 2140
+01-02 19:19:06.338  4094  4094 I DebugScan: directions.png reads: DIRECTIONS | ADULTS: TAKE 1 TO 2 TABLETS | EVERY 4 TO 6 HOURS AS NEEDED. | DO NOT TAKE MORE THAN | 8 TABLETS IN 24 HOURS.
+01-02 19:19:06.341  4094  4094 I DebugScan: directions.png: ScanState(step=DATE, gtin=062600388926, privateLabel=false, known=null, product=null, listed=null, first=false, codes=[], otherGtins=[], picture=null, lookingUp=false, productNote=UPCitemdb doesn't know this one. The DIN on the box says what it is., din=02273357, drug=null, lookingUpDin=false, dinNote=Health Canada: it answered with error 503, expiry=2028-09-30, expiryText=2028 SE, lot=K23A17, lotFromBarcode=false, lotTyped=false, lotAsk=null, expiryAsk=null, laterOfTwo=false, notExpiry=[], notLot=[], size=(80.0, tablets), each=null, counted=null, apartAsk=Apart(from=4, to=6), mostRead=(8.0, tablets), apartDone=false, apart=0.0, most=null, directions=, picked=null, view=InView(shape=0.8, seen={SIZE=Sighting(left=0.06759259, top=0.5254815, right=0.53055555, bottom=0.5491852, problem=null)}), failed=[], skipped=[], using=false, boxes=1, read=[], aside=false, again=null)
+ok: "How far apart?"
+ok: "every 4 to 6 hours"
+ok: "At most 8 tablets in 24 hours"
+screenshot 151-how-far-apart
+tapped text "That's right" at 788 2233
+tapped text "Check it" at 540 2233
+ok: "Check it against the box"
+ok: "6 hours apart, 8 in 24 hours"
+screenshot 152-form
+tapped text "Save" at 931 213
+ok: "At least 6 hours apart"
+ok: "0 in the last 24 hours"
+screenshot 153-package
+tapped text "I used some" at 740 813
+tapped text "Save" at 788 2233
+ok: "1 tablet used"
+ok: "text="79""
+tapped text "I used some" at 740 813
+tapped text "Save" at 788 2233
+ok: "since the last one"
+ok: "6 hours apart from"
+screenshot 154-too-soon
+tapped text "Cancel" at 497 1652
+ok: "text="79""
+tapped text "I used some" at 740 813
+tapped text "Save" at 788 2233
+tapped text "Use anyway" at 808 1652
+ok: "text="78""
+ok: "2 in the last 24 hours"
+tapped text "Show all in History" at 360 2128
+ok: "sooner than 6 hours"
+screenshot 155-one-medicine
+seeded 9 packages
+tapped text "Pain Relief" at 352 2024
+ok: "At least 6 hours apart"
+ok: "checked by you"
+tapped text "I used some" at 740 762
+tapped text "Save" at 788 2233
+ok: "Only 3 h"
+ok: "Night Cold"
+screenshot 156-both-questions
+tapped text "Cancel" at 497 1875
+ok: "checked by you"
+ok: "text="93""
+tapped text "Night Cold" at 351 1723
+ok: "Ask when it's too soon"
+tapped text "I used some" at 740 762
+tapped text "Save" at 788 2233
+ok: "This also has acetaminophen"
+screenshot 157-same-ingredient
+tapped text "Use anyway" at 808 1637
+ok: "5 mL used"
+tapped text "Ask when it's too soon" at 397 1543
+tapped text "Hours apart, at least" at 345 1258
+screenshot 158-set-by-hand
+tapped text "Save" at 869 1314
+ok: "At least 4 hours apart"
+ok: "Set by you"
+tapped desc "History" at 345 2221
+ok: "sooner than 6 hours"
+ok: "which also has acetaminophen"
+screenshot 159-history
+tapped text "5 mL" at 269 763
+ok: "From the package that expires"
+screenshot 160-entry
+tapped text "Correct the time" at 336 1675
+tapped text "Next: the time" at 810 1895
+tapped text "OK" at 886 1848
+ok: "Time corrected"
+tapped text "5 mL" at 269 763
+tapped text "Take it back" at 296 2153
+ok: "Taken back"
+ok: not "text="5 mL""
+tapped text "Undo" at 949 2012
+ok: "text="5 mL""
+screenshot 161-history-dark
+tapped text "Pain Relief" at 326 1810
+screenshot 162-chip-dark
+No crashes
+
+===== medicines =====
+MedicRx 0.11.0 on 14 (API 34)
+Performing Streamed Install
+Success
+Starting: Intent { cmp=io.github.stephenjoy98.medicrx/.ui.MainActivity }
+Status: ok
+LaunchState: COLD
+Activity: io.github.stephenjoy98.medicrx/.ui.MainActivity
+TotalTime: 5623
+WaitTime: 5679
+Complete
+seeded 6 packages
+ok: a card has shown itself
+ok: "Expired"
+screenshot 20-list
+ok: "Swipe a card to use some"
+ok: "text="Use""
+screenshot 20b-swiped-right
+tapped text "Cough Syrup DM" at 684 1801
+ok: not "text="Use""
+ok: not "Swipe a card to use some"
+ok: "text="Use""
+ok: not "text="Use""
+screenshot 20c-swiped-left
+tapped text "Use" at 911 1783
+ok: "How much did you use?"
+screenshot 20d-use
+tapped text "Save" at 788 2233
+ok: "Undo"
+screenshot 20e-used
+ok: "35 of 250 mL"
+screenshot 20f-swiped-expired
+tapped text "Discard" at 912 1070
+ok: "Discard this medication?"
+tapped text "Cancel" at 573 1656
+tapped text "Ibuprofen Extra Strength" at 484 916
+ok: "Discard medication"
+ok: not "I used some"
+screenshot 20g-expired
+tapped text "Discard medication" at 577 2229
+screenshot 20h-discard
+tapped text "Cancel" at 573 1656
+ok: "Correct count"
+tapped text "Low · 2" at 994 635
+screenshot 21-filter-low
+tapped text "All · 6" at 123 635
+tapped text "Search name, ingredient or DIN" at 471 471
+screenshot 22-search
+ok: not "Ibuprofen Extra Strength"
+ok: the keyboard stays away
+screenshot 22a-search-left
+tapped text "famo" at 540 471
+ok: a tap brings the keyboard back
+ok: "text="famotid""
+screenshot 22a2-search-again
+tapped desc "Clear" at 985 471
+tapped text "Soonest expiry first" at 313 767
+ok: "Tap the selected one again to reverse it"
+screenshot 22b-sort
+tapped text "Name" at 571 2059
+ok: "A to Z"
+screenshot 22c-sort-name
+tapped text "Name" at 474 2059
+ok: "Z to A"
+screenshot 22d-sort-name-reversed
+ok: "Name, Z to A"
+ok: "Vitamin D" is above "Pepcid AC Maximum Strength"
+screenshot 22e-list-by-name
+ok: "Name, Z to A"
+tapped text "Name, Z to A" at 257 767
+tapped text "Date added" at 571 2219
+ok: "Newest first"
+ok: not "Tap the selected one again to reverse it"
+ok: "Vitamin D" is above "Cough Syrup DM"
+screenshot 22f-list-newest
+tapped text "Newest first" at 249 767
+tapped text "Expiry date" at 571 1899
+ok: "Soonest expiry first"
+ok: "Ibuprofen Extra Strength" is above "Cough Syrup DM"
+ok: "132 of 160 tablets"
+ok: "2 packages"
+tapped text "Pepcid AC Maximum Strength" at 542 1221
+ok: "Expires first"
+screenshot 22g-group-open
+tapped text "Use" at 911 1591
+ok: "From which one?"
+screenshot 22h-which-one
+tapped text "Cancel" at 291 2233
+ok: not "From which one?"
+tapped text "52 of 80 tablets" at 248 1581
+screenshot 23-package
+tapped text "I used some" at 740 813
+tapped desc "More" at 943 1502
+screenshot 24-use
+tapped text "When" at 140 1758
+ok: "Next: the time"
+screenshot 24b-use-day
+tapped text "Next: the time" at 810 1895
+ok: "At what time?"
+screenshot 24c-use-time
+tapped text "OK" at 886 1848
+ok: "50 left in it after this, 130 in all"
+tapped text "Save" at 788 2233
+tapped text "Undo" at 949 2243
+screenshot 26-undone
+ok: "text="52""
+tapped text "I used some" at 740 813
+tapped text "Save" at 788 2233
+screenshot 25-used
+ok: "text="51""
+ok: "1 tablet used"
+tapped text "Correct count" at 740 939
+screenshot 27-correct
+tapped text "Cancel" at 710 1446
+screenshot 28-package-lower
+tapped desc "Edit" at 880 212
+screenshot 29-edit
+tapped desc "Close" at 74 212
+                android.title=String (4 medicines need a look)
+                android.title=String (Cold and Sinus is running low)
+                android.title=String (Configure AT Translated Set 2 keyboard)
+                android.title=String (Cough Syrup DM expires in 52 days)
+                android.title=String (Ibuprofen Extra Strength has expired)
+                android.title=String (Pepcid AC Maximum Strength expires in 34 days)
+                android.title=String (Serial console enabled)
+screenshot 30-notifications
+ok: "running low"
+tapped desc "Settings" at 722 2221
+tapped text "Look and feel" at 310 857
+tapped text "Dark" at 541 762
+ok: "Dates as 2028-01-31"
+screenshot 31a-settings-localization
+tapped text "Localization" at 298 1983
+screenshot 31b-localization
+tapped text "Date format" at 295 629
+ok: "2028, Jan 31"
+screenshot 31c-date-formats
+tapped text "31 January, 2028" at 378 996
+ok: "31 January, 2028"
+ok: "Dates as 31 January, 2028"
+ok: "Expired 5 December, 2026"
+screenshot 31d-list-long-dates
+tapped desc "Settings" at 722 2221
+tapped text "Localization" at 298 1983
+tapped text "Date format" at 295 629
+tapped text "2028-01-31" at 322 828
+ok: "2028-01-31"
+ok: "Dates as 2028-01-31"
+screenshot 31-list-dark
+tapped text "51 of 80 tablets" at 248 1581
+screenshot 32-package-dark
+tapped text "Correct count" at 740 939
+screenshot 32a-correct-dark
+tapped text "Cancel" at 710 1446
+tapped desc "Edit" at 880 212
+screenshot 32b-edit-dark
+tapped desc "Close" at 74 212
+tapped desc "More" at 1006 212
+tapped text "Delete" at 957 359
+screenshot 33-delete
+tapped text "Delete" at 856 1530
+ok: "All · 5"
+tapped text "Ibuprofen Extra Strength" at 484 916
+tapped text "Discard medication" at 577 2229
+tapped text "Discard" at 846 1656
+ok: "All · 4"
+screenshot 34-discarded
+No crashes
+
+===== names =====
+MedicRx 0.11.0 on 14 (API 34)
+Performing Streamed Install
+Success
+Starting: Intent { cmp=io.github.stephenjoy98.medicrx/.ui.MainActivity }
+Status: ok
+LaunchState: COLD
+Activity: io.github.stephenjoy98.medicrx/.ui.MainActivity
+TotalTime: 5981
+WaitTime: 6012
+Complete
+tapped desc "Settings" at 722 2221
+tapped text "Test Person" at 338 624
+ok: "One name for all apps by @stephenjoy98"
+screenshot 100-account
+tapped text "Create a username" at 363 1064
+ok: "Good to know"
+ok: "Somebody has this one"
+screenshot 101-taken
+ok: "Nobody has this one"
+screenshot 102-free
+tapped text "Create" at 916 213
+ok: "Your username in all the apps"
+screenshot 103-account-with-name
+tapped text "@maplefoxy" at 301 1064
+ok: "What MedicRx starts with"
+ok: "0 products. Take your name off any of them."
+screenshot 104-username
+tapped desc "Scan a package" at 954 2221
+01-02 19:18:22.368  4630  4725 I DebugScan: signed in to the test's Firebase
+01-02 19:19:24.256  4630  4630 I DebugScan: barcode.png: ScanState(step=BARCODE, gtin=062600388926, privateLabel=false, known=null, product=null, listed=io.github.stephenjoy98.medicrx.cloud.Listed@a4594a, first=false, codes=[], otherGtins=[], picture=null, lookingUp=false, productNote=From the MedicRx list. 4 people checked it against their box., din=02273357, drug=null, lookingUpDin=false, dinNote=null, expiry=null, expiryText=null, lot=null, lotFromBarcode=false, lotTyped=false, lotAsk=null, expiryAsk=null, laterOfTwo=false, notExpiry=[], notLot=[], size=null, each=null, counted=null, apartAsk=null, mostRead=null, apartDone=false, apart=0.0, most=null, directions=, picked=null, view=null, failed=[], skipped=[], using=false, boxes=1, read=[], aside=false, again=null)
+ok: "4 people checked it against their box."
+ok: not "@maplefox"
+screenshot 105-among-them
+tapped text "Next: the rest of the box" at 540 2086
+01-02 19:20:01.999  4630  4630 I DebugScan: date.png reads: 80 TABLETS | DIN 02273357 | LOT: K23A17 | EXP: 2028 SE
+01-02 19:20:02.003  4630  4630 I DebugScan: date.png: ScanState(step=DATE, gtin=062600388926, privateLabel=false, known=null, product=null, listed=io.github.stephenjoy98.medicrx.cloud.Listed@a4594a, first=false, codes=[], otherGtins=[], picture=null, lookingUp=false, productNote=From the MedicRx list. 4 people checked it against their box., din=02273357, drug=null, lookingUpDin=false, dinNote=null, expiry=2028-09-30, expiryText=2028 SE, lot=null, lotFromBarcode=false, lotTyped=false, lotAsk=(K23A17, LOT: K23A17), expiryAsk=null, laterOfTwo=false, notExpiry=[], notLot=[], size=(80.0, tablets), each=null, counted=null, apartAsk=null, mostRead=null, apartDone=false, apart=0.0, most=null, directions=, picked=null, view=InView(shape=0.8, seen={DIN=Sighting(left=0.06851852, top=0.38770372, right=0.41111112, bottom=0.41585186, problem=null), LOT=Sighting(left=0.08240741, top=0.44251853, right=0.43148148, bottom=0.48103705, problem=null), EXPIRY=Sighting(left=0.085185185, top=0.5077037, right=0.44814816, bottom=0.54325926, problem=null), SIZE=Sighting(left=0.06759259, top=0.32251853, right=0.4027778, bottom=0.35437036, problem=null)}), failed=[], skipped=[], using=false, boxes=1, read=[], aside=false, again=null)
+tapped text "Yes, that's it" at 825 2140
+tapped text "Check it" at 540 2233
+ok: "MedicRx list"
+ok: "Nobody sees that it was you."
+screenshot 106-anonymous
+tapped text "@maplefoxy" at 774 2024
+ok: "MedicRx doesn't show @maplefoxy when someone scans it"
+screenshot 107-named
+tapped text "Save" at 931 213
+ok: "Expires 2028-09-30"
+ok: 062600388926 has "maplefoxy"
+ok: products/062600388926 has "integerValue": "5"
+tapped desc "Scan a package" at 954 2221
+01-02 19:20:02.003  4630  4630 I DebugScan: date.png: ScanState(step=DATE, gtin=062600388926, privateLabel=false, known=null, product=null, listed=io.github.stephenjoy98.medicrx.cloud.Listed@a4594a, first=false, codes=[], otherGtins=[], picture=null, lookingUp=false, productNote=From the MedicRx list. 4 people checked it against their box., din=02273357, drug=null, lookingUpDin=false, dinNote=null, expiry=2028-09-30, expiryText=2028 SE, lot=null, lotFromBarcode=false, lotTyped=false, lotAsk=(K23A17, LOT: K23A17), expiryAsk=null, laterOfTwo=false, notExpiry=[], notLot=[], size=(80.0, tablets), each=null, counted=null, apartAsk=null, mostRead=null, apartDone=false, apart=0.0, most=null, directions=, picked=null, view=InView(shape=0.8, seen={DIN=Sighting(left=0.06851852, top=0.38770372, right=0.41111112, bottom=0.41585186, problem=null), LOT=Sighting(left=0.08240741, top=0.44251853, right=0.43148148, bottom=0.48103705, problem=null), EXPIRY=Sighting(left=0.085185185, top=0.5077037, right=0.44814816, bottom=0.54325926, problem=null), SIZE=Sighting(left=0.06759259, top=0.32251853, right=0.4027778, bottom=0.35437036, problem=null)}), failed=[], skipped=[], using=false, boxes=1, read=[], aside=false, again=null)
+01-02 19:20:34.523  4630  4630 I DebugScan: barcode.png: ScanState(step=BARCODE, gtin=062600388926, privateLabel=false, known=MedPackage(id=407706bf-70fa-4521-b169-1f58e07707ba, name=Maximum Strength Pepcid AC, ingredients=[Famotidine 20 mg], din=02273357, upc=062600388926, image=null, size=80.0, left=80.0, unit=tablets, expiry=2028-09-30, lot=K23A17, lowAt=10.0, notes=, createdAt=1798917625982, updatedAt=1798917625982, quietSoon=0, quietExpired=0, quietLow=0, codes=, otherNames=, gone=0, apart=0.0, most=0.0, directions=), product=null, listed=null, first=false, codes=[], otherGtins=[], picture=null, lookingUp=false, productNote=null, din=02273357, drug=null, lookingUpDin=false, dinNote=null, expiry=null, expiryText=null, lot=null, lotFromBarcode=false, lotTyped=false, lotAsk=null, expiryAsk=null, laterOfTwo=false, notExpiry=[], notLot=[], size=null, each=null, counted=null, apartAsk=null, mostRead=null, apartDone=false, apart=0.0, most=null, directions=, picked=null, view=null, failed=[], skipped=[], using=false, boxes=1, read=[], aside=false, again=null)
+ok: "You have one of these already."
+tapped text "Next: the rest of the box" at 540 2086
+01-02 19:21:02.800  4630  4630 I DebugScan: date.png reads: 80 TABLETS | DIN 02273357 | LOT: K23A17 | EXP: 2028 SE
+01-02 19:21:02.803  4630  4630 I DebugScan: date.png: ScanState(step=DATE, gtin=062600388926, privateLabel=false, known=MedPackage(id=407706bf-70fa-4521-b169-1f58e07707ba, name=Maximum Strength Pepcid AC, ingredients=[Famotidine 20 mg], din=02273357, upc=062600388926, image=null, size=80.0, left=80.0, unit=tablets, expiry=2028-09-30, lot=K23A17, lowAt=10.0, notes=, createdAt=1798917625982, updatedAt=1798917625982, quietSoon=0, quietExpired=0, quietLow=0, codes=, otherNames=, gone=0, apart=0.0, most=0.0, directions=), product=null, listed=null, first=false, codes=[], otherGtins=[], picture=null, lookingUp=false, productNote=null, din=02273357, drug=null, lookingUpDin=false, dinNote=null, expiry=2028-09-30, expiryText=2028 SE, lot=null, lotFromBarcode=false, lotTyped=false, lotAsk=(K23A17, LOT: K23A17), expiryAsk=null, laterOfTwo=false, notExpiry=[], notLot=[], size=(80.0, tablets), each=null, counted=null, apartAsk=null, mostRead=null, apartDone=false, apart=0.0, most=null, directions=, picked=null, view=InView(shape=0.8, seen={DIN=Sighting(left=0.06851852, top=0.38770372, right=0.41111112, bottom=0.41585186, problem=null), LOT=Sighting(left=0.08240741, top=0.44251853, right=0.43148148, bottom=0.48103705, problem=null), EXPIRY=Sighting(left=0.085185185, top=0.5077037, right=0.44814816, bottom=0.54325926, problem=null), SIZE=Sighting(left=0.06759259, top=0.32251853, right=0.4027778, bottom=0.35437036, problem=null)}), failed=[], skipped=[], using=false, boxes=1, read=[], aside=false, again=null)
+tapped text "Yes, that's it" at 825 2140
+tapped text "Check it" at 540 2233
+ok: "New package"
+ok: "Nobody sees that it was you."
+tapped text "Save" at 931 213
+ok: "Expires 2028-09-30"
+ok: 062600388926 has ["maplefox"]
+tapped desc "Settings" at 722 2221
+tapped text "Test Person" at 338 624
+tapped text "@maplefoxy" at 301 1064
+ok: "1 product. Take your name off any of them."
+tapped text "Shared as @maplefoxy" at 404 1330
+ok: "Barcode 062600388926"
+screenshot 108-shared-as
+tapped desc "Take your name off Maximum Strength Pepcid AC" at 964 660
+ok: "Nothing has your name on it"
+ok: 062600388926 has ["maplefox"]
+screenshot 109-none
+tapped text "Change it" at 271 1661
+ok: "Nobody else can take @maplefoxy for 30 days"
+screenshot 110-change
+ok: "Nobody has this one"
+tapped text "Change" at 907 213
+ok: "Shared as @maplefoxy2"
+tapped text "Delete it" at 258 1867
+ok: "Delete @maplefoxy2?"
+screenshot 111-delete
+tapped text "Delete" at 887 1450
+ok: "One name for all apps by @stephenjoy98"
+screenshot 112-deleted
+tapped desc "Scan a package" at 954 2221
+01-02 19:21:02.803  4630  4630 I DebugScan: date.png: ScanState(step=DATE, gtin=062600388926, privateLabel=false, known=MedPackage(id=407706bf-70fa-4521-b169-1f58e07707ba, name=Maximum Strength Pepcid AC, ingredients=[Famotidine 20 mg], din=02273357, upc=062600388926, image=null, size=80.0, left=80.0, unit=tablets, expiry=2028-09-30, lot=K23A17, lowAt=10.0, notes=, createdAt=1798917625982, updatedAt=1798917625982, quietSoon=0, quietExpired=0, quietLow=0, codes=, otherNames=, gone=0, apart=0.0, most=0.0, directions=), product=null, listed=null, first=false, codes=[], otherGtins=[], picture=null, lookingUp=false, productNote=null, din=02273357, drug=null, lookingUpDin=false, dinNote=null, expiry=2028-09-30, expiryText=2028 SE, lot=null, lotFromBarcode=false, lotTyped=false, lotAsk=(K23A17, LOT: K23A17), expiryAsk=null, laterOfTwo=false, notExpiry=[], notLot=[], size=(80.0, tablets), each=null, counted=null, apartAsk=null, mostRead=null, apartDone=false, apart=0.0, most=null, directions=, picked=null, view=InView(shape=0.8, seen={DIN=Sighting(left=0.06851852, top=0.38770372, right=0.41111112, bottom=0.41585186, problem=null), LOT=Sighting(left=0.08240741, top=0.44251853, right=0.43148148, bottom=0.48103705, problem=null), EXPIRY=Sighting(left=0.085185185, top=0.5077037, right=0.44814816, bottom=0.54325926, problem=null), SIZE=Sighting(left=0.06759259, top=0.32251853, right=0.4027778, bottom=0.35437036, problem=null)}), failed=[], skipped=[], using=false, boxes=1, read=[], aside=false, again=null)
+01-02 19:22:23.911  8695  8695 I DebugScan: barcode.png: ScanState(step=BARCODE, gtin=062600388926, privateLabel=false, known=null, product=null, listed=io.github.stephenjoy98.medicrx.cloud.Listed@838273, first=false, codes=[], otherGtins=[], picture=null, lookingUp=false, productNote=From the MedicRx list. 5 people checked it against their box., din=02273357, drug=null, lookingUpDin=false, dinNote=null, expiry=null, expiryText=null, lot=null, lotFromBarcode=false, lotTyped=false, lotAsk=null, expiryAsk=null, laterOfTwo=false, notExpiry=[], notLot=[], size=null, each=null, counted=null, apartAsk=null, mostRead=null, apartDone=false, apart=0.0, most=null, directions=, picked=null, view=null, failed=[], skipped=[], using=false, boxes=1, read=[], aside=false, again=null)
+ok: "5 people checked it against their box."
+ok: not "@maplefox"
+screenshot 113-signed-out
+No crashes
+
+===== scan =====
+MedicRx 0.11.0 on 14 (API 34)
+Performing Streamed Install
+Success
+Starting: Intent { cmp=io.github.stephenjoy98.medicrx/.ui.MainActivity }
+Status: ok
+LaunchState: COLD
+Activity: io.github.stephenjoy98.medicrx/.ui.MainActivity
+TotalTime: 6311
+WaitTime: 6324
+Complete
+screenshot 01-empty
+tapped desc "Scan a package" at 954 2221
+screenshot 02-scan
+--------- beginning of main
+01-02 19:18:04.154  4136  4136 I DebugScan: barcode.png: ScanState(step=BARCODE, gtin=062600388926, privateLabel=false, known=null, product=null, listed=null, first=false, codes=[], otherGtins=[], picture=null, lookingUp=false, productNote=UPCitemdb doesn't know this one. The DIN on the box says what it is., din=null, drug=null, lookingUpDin=false, dinNote=null, expiry=null, expiryText=null, lot=null, lotFromBarcode=false, lotTyped=false, lotAsk=null, expiryAsk=null, laterOfTwo=false, notExpiry=[], notLot=[], size=null, each=null, counted=null, apartAsk=null, mostRead=null, apartDone=false, apart=0.0, most=null, directions=, picked=null, view=null, failed=[], skipped=[], using=false, boxes=1, read=[], aside=false, again=null)
+ok: "UPC 062600388926"
+screenshot 03-barcode-read
+tapped text "Next: the rest of the box" at 540 2086
+ok: "1 of 3 · DIN"
+ok: "8 digits, on the front"
+ok: not "Next to LOT, L or BATCH"
+screenshot 03b-looking-for
+01-02 19:18:59.829  4136  4136 I DebugScan: date.png reads: 80 TABLETS | DIN 02273357 | LOT: K23A17 | EXP: 2028 SE
+01-02 19:18:59.833  4136  4136 I DebugScan: date.png: ScanState(step=DATE, gtin=062600388926, privateLabel=false, known=null, product=null, listed=null, first=false, codes=[], otherGtins=[], picture=null, lookingUp=false, productNote=UPCitemdb doesn't know this one. The DIN on the box says what it is., din=02273357, drug=null, lookingUpDin=false, dinNote=Health Canada: it answered with error 503, expiry=2028-09-30, expiryText=2028 SE, lot=null, lotFromBarcode=false, lotTyped=false, lotAsk=(K23A17, LOT: K23A17), expiryAsk=null, laterOfTwo=false, notExpiry=[], notLot=[], size=(80.0, tablets), each=null, counted=null, apartAsk=null, mostRead=null, apartDone=false, apart=0.0, most=null, directions=, picked=null, view=InView(shape=0.8, seen={DIN=Sighting(left=0.06851852, top=0.38770372, right=0.41111112, bottom=0.41585186, problem=null), LOT=Sighting(left=0.08240741, top=0.44251853, right=0.43148148, bottom=0.48103705, problem=null), EXPIRY=Sighting(left=0.085185185, top=0.5077037, right=0.44814816, bottom=0.54325926, problem=null), SIZE=Sighting(left=0.06759259, top=0.32251853, right=0.4027778, bottom=0.35437036, problem=null)}), failed=[], skipped=[], using=false, boxes=1, read=[], aside=false, again=null)
+ok: "Is this the lot number?"
+ok: "text="K23A17""
+screenshot 03c-lot-question
+tapped text "Yes, that's it" at 825 2140
+screenshot 04-date-read
+ok: "2028-09-30"
+ok: "Lot K23A17"
+ok: "DIN 02273357"
+ok: "80 tablets"
+tapped text "Check it" at 540 2233
+screenshot 05-check
+ok: "Check it against the box"
+ok: "Read from the box: 2028 SE"
+ok: "Famotidine"
+ok: "20 mg"
+screenshot 06-check-lower
+ok: "text="80""
+tapped text "Save" at 931 213
+screenshot 07-package
+ok: "Expires 2028-09-30"
+tapped desc "Scan a package" at 954 2221
+01-02 19:18:59.833  4136  4136 I DebugScan: date.png: ScanState(step=DATE, gtin=062600388926, privateLabel=false, known=null, product=null, listed=null, first=false, codes=[], otherGtins=[], picture=null, lookingUp=false, productNote=UPCitemdb doesn't know this one. The DIN on the box says what it is., din=02273357, drug=null, lookingUpDin=false, dinNote=Health Canada: it answered with error 503, expiry=2028-09-30, expiryText=2028 SE, lot=null, lotFromBarcode=false, lotTyped=false, lotAsk=(K23A17, LOT: K23A17), expiryAsk=null, laterOfTwo=false, notExpiry=[], notLot=[], size=(80.0, tablets), each=null, counted=null, apartAsk=null, mostRead=null, apartDone=false, apart=0.0, most=null, directions=, picked=null, view=InView(shape=0.8, seen={DIN=Sighting(left=0.06851852, top=0.38770372, right=0.41111112, bottom=0.41585186, problem=null), LOT=Sighting(left=0.08240741, top=0.44251853, right=0.43148148, bottom=0.48103705, problem=null), EXPIRY=Sighting(left=0.085185185, top=0.5077037, right=0.44814816, bottom=0.54325926, problem=null), SIZE=Sighting(left=0.06759259, top=0.32251853, right=0.4027778, bottom=0.35437036, problem=null)}), failed=[], skipped=[], using=false, boxes=1, read=[], aside=false, again=null)
+01-02 19:19:59.201  4136  4136 I DebugScan: barcode.png: ScanState(step=BARCODE, gtin=062600388926, privateLabel=false, known=MedPackage(id=2344f064-0337-45e9-9bee-319c3054792d, name=Maximum Strength Pepcid AC, ingredients=[Famotidine 20 mg], din=02273357, upc=062600388926, image=null, size=80.0, left=80.0, unit=tablets, expiry=2028-09-30, lot=K23A17, lowAt=10.0, notes=, createdAt=1798917587394, updatedAt=1798917587394, quietSoon=0, quietExpired=0, quietLow=0, codes=, otherNames=, gone=0, apart=0.0, most=0.0, directions=), product=null, listed=null, first=false, codes=[], otherGtins=[], picture=null, lookingUp=false, productNote=null, din=02273357, drug=null, lookingUpDin=false, dinNote=null, expiry=null, expiryText=null, lot=null, lotFromBarcode=false, lotTyped=false, lotAsk=null, expiryAsk=null, laterOfTwo=false, notExpiry=[], notLot=[], size=null, each=null, counted=null, apartAsk=null, mostRead=null, apartDone=false, apart=0.0, most=null, directions=, picked=null, view=null, failed=[], skipped=[], using=false, boxes=1, read=[], aside=false, again=null)
+ok: "You have one of these already"
+screenshot 08-known
+tapped text "Next: the rest of the box" at 540 2086
+01-02 19:20:38.555  4136  4136 I DebugScan: unsure.png reads: (L) B4471 | EXP: 03/04/2028 || (L) 1471 | EXP: 03/04/2028 | 1471 | 03/04/2028
+01-02 19:20:38.559  4136  4136 I DebugScan: unsure.png: ScanState(step=DATE, gtin=062600388926, privateLabel=false, known=MedPackage(id=2344f064-0337-45e9-9bee-319c3054792d, name=Maximum Strength Pepcid AC, ingredients=[Famotidine 20 mg], din=02273357, upc=062600388926, image=null, size=80.0, left=80.0, unit=tablets, expiry=2028-09-30, lot=K23A17, lowAt=10.0, notes=, createdAt=1798917587394, updatedAt=1798917587394, quietSoon=0, quietExpired=0, quietLow=0, codes=, otherNames=, gone=0, apart=0.0, most=0.0, directions=), product=null, listed=null, first=false, codes=[], otherGtins=[], picture=null, lookingUp=false, productNote=null, din=02273357, drug=null, lookingUpDin=false, dinNote=null, expiry=null, expiryText=null, lot=null, lotFromBarcode=false, lotTyped=false, lotAsk=(B4471, (L) B4471), expiryAsk=null, laterOfTwo=false, notExpiry=[], notLot=[], size=null, each=null, counted=null, apartAsk=null, mostRead=null, apartDone=false, apart=0.0, most=null, directions=, picked=null, view=InView(shape=0.8, seen={LOT=Sighting(left=0.08148148, top=0.31955555, right=0.34444445, bottom=0.35807407, problem=null), EXPIRY=Sighting(left=0.08796296, top=0.3854815, right=0.5407407, bottom=0.4254815, problem=null)}), failed=[], skipped=[], using=false, boxes=1, read=[], aside=false, again=null)
+ok: "It goes with (L) on the box"
+ok: "text="B4471""
+tapped text "Yes, that's it" at 825 2140
+ok: "Lot B4471"
+ok: not "2028"
+screenshot 09-unsure
+ok: "2 of 3 · Lot and expiry"
+tapped text "Type it in" at 789 2233
+ok: "never filled in with a guess"
+ok: "1 box needs a look"
+tapped text "Save" at 931 213
+ok: "1 box needs a look"
+screenshot 10-needs-date
+tapped desc "Close" at 74 212
+tapped text "Discard" at 877 1296
+01-02 19:22:01.877  4136  4136 I DebugScan: unsure.png reads: (L) B4471 | EXP: 03/04/2028 || (L) 471 | EXP: 03/04/2028 | 471 | 03/04/2028
+01-02 19:22:01.882  4136  4136 I DebugScan: unsure.png: ScanState(step=DATE, gtin=062600388926, privateLabel=false, known=MedPackage(id=2344f064-0337-45e9-9bee-319c3054792d, name=Maximum Strength Pepcid AC, ingredients=[Famotidine 20 mg], din=02273357, upc=062600388926, image=null, size=80.0, left=80.0, unit=tablets, expiry=2028-09-30, lot=K23A17, lowAt=10.0, notes=, createdAt=1798917587394, updatedAt=1798917587394, quietSoon=0, quietExpired=0, quietLow=0, codes=, otherNames=, gone=0, apart=0.0, most=0.0, directions=), product=null, listed=null, first=false, codes=[], otherGtins=[], picture=null, lookingUp=false, productNote=null, din=02273357, drug=null, lookingUpDin=false, dinNote=null, expiry=null, expiryText=null, lot=B4471, lotFromBarcode=false, lotTyped=false, lotAsk=null, expiryAsk=null, laterOfTwo=false, notExpiry=[], notLot=[], size=null, each=null, counted=null, apartAsk=null, mostRead=null, apartDone=false, apart=0.0, most=null, directions=, picked=null, view=InView(shape=0.8, seen={LOT=Sighting(left=0.08148148, top=0.31955555, right=0.34444445, bottom=0.35807407, problem=null), EXPIRY=Sighting(left=0.08796296, top=0.3854815, right=0.5407407, bottom=0.4254815, problem=null)}), failed=[EXPIRY], skipped=[], using=false, boxes=1, read=[], aside=false, again=null)
+ok: "The expiry date can't be read"
+tapped text "Pick the date" at 826 2107
+screenshot 10b-pick-year
+tapped text "2028" at 541 1080
+screenshot 10c-pick-month
+tapped text "Sep" at 836 1364
+ok: "2028-09-15"
+ok: "2028-10-15"
+screenshot 10d-pick-day
+tapped text "No day on the box" at 577 1653
+ok: "text="31""
+screenshot 10d2-last-day
+tapped text "OK" at 899 1845
+ok: "2028-10-31"
+ok: "That's everything"
+tapped text "Check it" at 540 2233
+ok: "2028-10-31"
+ok: "the last day of the month"
+screenshot 10e-no-day
+tapped desc "Close" at 74 212
+tapped text "Discard" at 877 1296
+tapped desc "Close" at 84 212
+tapped desc "Scan a package" at 954 2221
+01-02 19:22:01.882  4136  4136 I DebugScan: unsure.png: ScanState(step=DATE, gtin=062600388926, privateLabel=false, known=MedPackage(id=2344f064-0337-45e9-9bee-319c3054792d, name=Maximum Strength Pepcid AC, ingredients=[Famotidine 20 mg], din=02273357, upc=062600388926, image=null, size=80.0, left=80.0, unit=tablets, expiry=2028-09-30, lot=K23A17, lowAt=10.0, notes=, createdAt=1798917587394, updatedAt=1798917587394, quietSoon=0, quietExpired=0, quietLow=0, codes=, otherNames=, gone=0, apart=0.0, most=0.0, directions=), product=null, listed=null, first=false, codes=[], otherGtins=[], picture=null, lookingUp=false, productNote=null, din=02273357, drug=null, lookingUpDin=false, dinNote=null, expiry=null, expiryText=null, lot=B4471, lotFromBarcode=false, lotTyped=false, lotAsk=null, expiryAsk=null, laterOfTwo=false, notExpiry=[], notLot=[], size=null, each=null, counted=null, apartAsk=null, mostRead=null, apartDone=false, apart=0.0, most=null, directions=, picked=null, view=InView(shape=0.8, seen={LOT=Sighting(left=0.08148148, top=0.31955555, right=0.34444445, bottom=0.35807407, problem=null), EXPIRY=Sighting(left=0.08796296, top=0.3854815, right=0.5407407, bottom=0.4254815, problem=null)}), failed=[EXPIRY], skipped=[], using=false, boxes=1, read=[], aside=false, again=null)
+01-02 19:22:55.825  4136  4136 I DebugScan: pharmacy.png: ScanState(step=BARCODE, gtin=null, privateLabel=true, known=null, product=null, listed=null, first=false, codes=[], otherGtins=[], picture=null, lookingUp=false, productNote=null, din=null, drug=null, lookingUpDin=false, dinNote=null, expiry=null, expiryText=null, lot=null, lotFromBarcode=false, lotTyped=false, lotAsk=null, expiryAsk=null, laterOfTwo=false, notExpiry=[], notLot=[], size=null, each=null, counted=null, apartAsk=null, mostRead=null, apartDone=false, apart=0.0, most=null, directions=, picked=null, view=null, failed=[], skipped=[], using=false, boxes=1, read=[], aside=false, again=null)
+ok: "This is a pharmacy label"
+ok: not "1234567"
+ok: the pharmacy's number isn't in the log
+screenshot 11-pharmacy
+tapped text "Type it all in" at 291 2107
+screenshot 12-type-in
+tapped text "Add an ingredient" at 351 925
+tapped text "Ingredient" at 245 1115
+tapped text "Strength" at 229 901
+screenshot 13-ingredient
+tapped text "Add" at 899 1101
+ok: "Ingredients · 1"
+ok: "200 mg"
+ok: "3 boxes need a look"
+screenshot 14-ingredient-added
+tapped text "Name" at 376 605
+tapped desc "Add a picture" at 129 622
+screenshot 15-picture
+tapped text "Use an icon" at 314 2164
+tapped text "Insulin pen" at 669 1221
+tapped desc "Green" at 731 1742
+screenshot 16-icon
+tapped desc "Your own colour" at 985 1879
+ok: "Colour code"
+screenshot 17-own-colour
+ok: not "#2E9E5B"
+felt STEP 5 times
+screenshot 18-own-colour-dragged
+tapped text "Use it" at 924 213
+screenshot 19-icon-used
+tapped desc "Change the picture" at 202 695
+tapped text "Find on Google Images" at 425 1648
+screenshot 19a-google
+tapped desc "Back" at 74 212
+tapped desc "Change the picture" at 202 695
+screenshot 19b-picture-sheet
+tapped text "Find on Google Images" at 425 1648
+screenshot 19c-found
+ok: "Use this picture?"
+screenshot 19d-fit
+screenshot 19d2-off-centre
+screenshot 19d3-pulled-in
+felt DROP 1 times
+tapped text "Use it" at 789 2233
+screenshot 19e-found-used
+ok: "New package"
+tapped desc "Change the picture" at 202 695
+tapped text "Remove the picture" at 387 2220
+ok: "Add a picture"
+tapped desc "Close" at 74 212
+tapped text "Discard" at 877 1296
+No crashes
+
+===== several =====
+MedicRx 0.11.0 on 14 (API 34)
+Performing Streamed Install
+Success
+Starting: Intent { cmp=io.github.stephenjoy98.medicrx/.ui.MainActivity }
+Status: ok
+LaunchState: COLD
+Activity: io.github.stephenjoy98.medicrx/.ui.MainActivity
+TotalTime: 5176
+WaitTime: 5192
+Complete
+seeded 6 packages
+tapped desc "Scan a package" at 954 2221
+--------- beginning of main
+01-02 19:18:19.948  5016  5016 I DebugScan: barcode.png: ScanState(step=BARCODE, gtin=062600388926, privateLabel=false, known=MedPackage(id=seed1, name=Pepcid AC Maximum Strength, ingredients=[Famotidine 20 mg], din=02273357, upc=062600388926, image=null, size=80.0, left=52.0, unit=tablets, expiry=2027-02-05, lot=K23A17, lowAt=10.0, notes=, createdAt=1795547885466, updatedAt=1798917485466, quietSoon=0, quietExpired=0, quietLow=0, codes=, otherNames=, gone=0, apart=0.0, most=0.0, directions=), product=null, listed=null, first=false, codes=[], otherGtins=[], picture=null, lookingUp=false, productNote=null, din=02273357, drug=null, lookingUpDin=false, dinNote=null, expiry=null, expiryText=null, lot=null, lotFromBarcode=false, lotTyped=false, lotAsk=null, expiryAsk=null, laterOfTwo=false, notExpiry=[], notLot=[], size=null, each=null, counted=null, apartAsk=null, mostRead=null, apartDone=false, apart=0.0, most=null, directions=, picked=null, view=null, failed=[], skipped=[], using=false, boxes=1, read=[], aside=false, again=null)
+ok: "How many boxes?"
+tapped desc "One box more" at 938 1678
+tapped desc "One box more" at 938 1617
+screenshot 11a-how-many
+tapped text "Next: the first box" at 540 2086
+ok: "3 boxes"
+ok: "Box 1 of 3"
+01-02 19:18:58.025  5016  5016 I DebugScan: date.png reads: 80 TABLETS | DIN 02273357 | LOT: K23A17 | EXP: 2028 SE
+01-02 19:18:58.028  5016  5016 I DebugScan: date.png: ScanState(step=DATE, gtin=062600388926, privateLabel=false, known=MedPackage(id=seed1, name=Pepcid AC Maximum Strength, ingredients=[Famotidine 20 mg], din=02273357, upc=062600388926, image=null, size=80.0, left=52.0, unit=tablets, expiry=2027-02-05, lot=K23A17, lowAt=10.0, notes=, createdAt=1795547885466, updatedAt=1798917485466, quietSoon=0, quietExpired=0, quietLow=0, codes=, otherNames=, gone=0, apart=0.0, most=0.0, directions=), product=null, listed=null, first=false, codes=[], otherGtins=[], picture=null, lookingUp=false, productNote=null, din=02273357, drug=null, lookingUpDin=false, dinNote=null, expiry=2028-09-30, expiryText=2028 SE, lot=null, lotFromBarcode=false, lotTyped=false, lotAsk=(K23A17, LOT: K23A17), expiryAsk=null, laterOfTwo=false, notExpiry=[], notLot=[], size=(80.0, tablets), each=null, counted=null, apartAsk=null, mostRead=null, apartDone=false, apart=0.0, most=null, directions=, picked=null, view=InView(shape=0.8, seen={DIN=Sighting(left=0.06851852, top=0.38770372, right=0.41111112, bottom=0.41585186, problem=null), LOT=Sighting(left=0.08240741, top=0.44251853, right=0.43148148, bottom=0.48103705, problem=null), EXPIRY=Sighting(left=0.085185185, top=0.5077037, right=0.44814816, bottom=0.54325926, problem=null), SIZE=Sighting(left=0.06759259, top=0.32251853, right=0.4027778, bottom=0.35437036, problem=null)}), failed=[], skipped=[], using=false, boxes=3, read=[], aside=false, again=null)
+tapped text "Yes, that's it" at 825 2140
+ok: "Box 2 of 3"
+ok: "Put it aside, take the next one"
+screenshot 11b-box-2
+01-02 19:19:46.109  5016  5016 I DebugScan: barcode.png reads: PEPCID AC
+01-02 19:19:46.110  5016  5016 I DebugScan: barcode.png: ScanState(step=DATE, gtin=062600388926, privateLabel=false, known=MedPackage(id=seed1, name=Pepcid AC Maximum Strength, ingredients=[Famotidine 20 mg], din=02273357, upc=062600388926, image=null, size=80.0, left=52.0, unit=tablets, expiry=2027-02-05, lot=K23A17, lowAt=10.0, notes=, createdAt=1795547885466, updatedAt=1798917485466, quietSoon=0, quietExpired=0, quietLow=0, codes=, otherNames=, gone=0, apart=0.0, most=0.0, directions=), product=null, listed=null, first=false, codes=[], otherGtins=[], picture=null, lookingUp=false, productNote=null, din=02273357, drug=null, lookingUpDin=false, dinNote=null, expiry=null, expiryText=null, lot=null, lotFromBarcode=false, lotTyped=false, lotAsk=null, expiryAsk=null, laterOfTwo=false, notExpiry=[], notLot=[], size=(80.0, tablets), each=null, counted=null, apartAsk=null, mostRead=null, apartDone=false, apart=0.0, most=null, directions=, picked=null, view=InView(shape=0.8, seen={}), failed=[], skipped=[], using=false, boxes=3, read=[EachBox(expiry=2028-09-30, lot=K23A17, printed=2028 SE, left=null)], aside=false, again=null)
+01-02 19:20:06.059  5016  5016 I DebugScan: date.png reads: 80 TABLETS | DIN 02273357 | LOT: K23A17 | EXP: 2028 SE
+01-02 19:20:06.061  5016  5016 I DebugScan: date.png: ScanState(step=DATE, gtin=062600388926, privateLabel=false, known=MedPackage(id=seed1, name=Pepcid AC Maximum Strength, ingredients=[Famotidine 20 mg], din=02273357, upc=062600388926, image=null, size=80.0, left=52.0, unit=tablets, expiry=2027-02-05, lot=K23A17, lowAt=10.0, notes=, createdAt=1795547885466, updatedAt=1798917485466, quietSoon=0, quietExpired=0, quietLow=0, codes=, otherNames=, gone=0, apart=0.0, most=0.0, directions=), product=null, listed=null, first=false, codes=[], otherGtins=[], picture=null, lookingUp=false, productNote=null, din=02273357, drug=null, lookingUpDin=false, dinNote=null, expiry=2028-09-30, expiryText=2028 SE, lot=K23A17, lotFromBarcode=false, lotTyped=false, lotAsk=null, expiryAsk=null, laterOfTwo=false, notExpiry=[], notLot=[], size=(80.0, tablets), each=null, counted=null, apartAsk=null, mostRead=null, apartDone=false, apart=0.0, most=null, directions=, picked=null, view=InView(shape=0.8, seen={DIN=Sighting(left=0.06851852, top=0.38770372, right=0.41111112, bottom=0.41585186, problem=null), LOT=Sighting(left=0.08240741, top=0.44251853, right=0.43148148, bottom=0.48103705, problem=null), EXPIRY=Sighting(left=0.085185185, top=0.5077037, right=0.44814816, bottom=0.54325926, problem=null), SIZE=Sighting(left=0.06759259, top=0.32251853, right=0.4027778, bottom=0.35437036, problem=null)}), failed=[], skipped=[], using=false, boxes=3, read=[EachBox(expiry=2028-09-30, lot=K23A17, printed=2028 SE, left=null)], aside=false, again=0)
+ok: "Is this another box?"
+ok: not "Is this the lot number?"
+screenshot 11c-again
+tapped text "It's box 1 again" at 291 1661
+ok: "Box 2 of 3"
+01-02 19:20:55.030  5016  5016 I DebugScan: barcode.png reads: PEPCID AC
+01-02 19:20:55.031  5016  5016 I DebugScan: barcode.png: ScanState(step=DATE, gtin=062600388926, privateLabel=false, known=MedPackage(id=seed1, name=Pepcid AC Maximum Strength, ingredients=[Famotidine 20 mg], din=02273357, upc=062600388926, image=null, size=80.0, left=52.0, unit=tablets, expiry=2027-02-05, lot=K23A17, lowAt=10.0, notes=, createdAt=1795547885466, updatedAt=1798917485466, quietSoon=0, quietExpired=0, quietLow=0, codes=, otherNames=, gone=0, apart=0.0, most=0.0, directions=), product=null, listed=null, first=false, codes=[], otherGtins=[], picture=null, lookingUp=false, productNote=null, din=02273357, drug=null, lookingUpDin=false, dinNote=null, expiry=null, expiryText=null, lot=null, lotFromBarcode=false, lotTyped=false, lotAsk=null, expiryAsk=null, laterOfTwo=false, notExpiry=[], notLot=[], size=(80.0, tablets), each=null, counted=null, apartAsk=null, mostRead=null, apartDone=false, apart=0.0, most=null, directions=, picked=null, view=InView(shape=0.8, seen={}), failed=[], skipped=[], using=false, boxes=3, read=[EachBox(expiry=2028-09-30, lot=K23A17, printed=2028 SE, left=null)], aside=false, again=null)
+01-02 19:21:16.040  5016  5016 I DebugScan: date.png reads: 80 TABLETS | DIN 02273357 | LOT: K23A17 | EXP: 2028 SE
+01-02 19:21:16.042  5016  5016 I DebugScan: date.png: ScanState(step=DATE, gtin=062600388926, privateLabel=false, known=MedPackage(id=seed1, name=Pepcid AC Maximum Strength, ingredients=[Famotidine 20 mg], din=02273357, upc=062600388926, image=null, size=80.0, left=52.0, unit=tablets, expiry=2027-02-05, lot=K23A17, lowAt=10.0, notes=, createdAt=1795547885466, updatedAt=1798917485466, quietSoon=0, quietExpired=0, quietLow=0, codes=, otherNames=, gone=0, apart=0.0, most=0.0, directions=), product=null, listed=null, first=false, codes=[], otherGtins=[], picture=null, lookingUp=false, productNote=null, din=02273357, drug=null, lookingUpDin=false, dinNote=null, expiry=2028-09-30, expiryText=2028 SE, lot=K23A17, lotFromBarcode=false, lotTyped=false, lotAsk=null, expiryAsk=null, laterOfTwo=false, notExpiry=[], notLot=[], size=(80.0, tablets), each=null, counted=null, apartAsk=null, mostRead=null, apartDone=false, apart=0.0, most=null, directions=, picked=null, view=InView(shape=0.8, seen={DIN=Sighting(left=0.06851852, top=0.38770372, right=0.41111112, bottom=0.41585186, problem=null), LOT=Sighting(left=0.08240741, top=0.44251853, right=0.43148148, bottom=0.48103705, problem=null), EXPIRY=Sighting(left=0.085185185, top=0.5077037, right=0.44814816, bottom=0.54325926, problem=null), SIZE=Sighting(left=0.06759259, top=0.32251853, right=0.4027778, bottom=0.35437036, problem=null)}), failed=[], skipped=[], using=false, boxes=3, read=[EachBox(expiry=2028-09-30, lot=K23A17, printed=2028 SE, left=null)], aside=false, again=0)
+tapped text "Yes, it's box 2" at 788 1661
+ok: "Box 3 of 3"
+01-02 19:21:58.949  5016  5016 I DebugScan: barcode.png reads: PEPCID AC
+01-02 19:21:58.950  5016  5016 I DebugScan: barcode.png: ScanState(step=DATE, gtin=062600388926, privateLabel=false, known=MedPackage(id=seed1, name=Pepcid AC Maximum Strength, ingredients=[Famotidine 20 mg], din=02273357, upc=062600388926, image=null, size=80.0, left=52.0, unit=tablets, expiry=2027-02-05, lot=K23A17, lowAt=10.0, notes=, createdAt=1795547885466, updatedAt=1798917485466, quietSoon=0, quietExpired=0, quietLow=0, codes=, otherNames=, gone=0, apart=0.0, most=0.0, directions=), product=null, listed=null, first=false, codes=[], otherGtins=[], picture=null, lookingUp=false, productNote=null, din=02273357, drug=null, lookingUpDin=false, dinNote=null, expiry=null, expiryText=null, lot=null, lotFromBarcode=false, lotTyped=false, lotAsk=null, expiryAsk=null, laterOfTwo=false, notExpiry=[], notLot=[], size=(80.0, tablets), each=null, counted=null, apartAsk=null, mostRead=null, apartDone=false, apart=0.0, most=null, directions=, picked=null, view=InView(shape=0.8, seen={}), failed=[], skipped=[], using=false, boxes=3, read=[EachBox(expiry=2028-09-30, lot=K23A17, printed=2028 SE, left=null), EachBox(expiry=2028-09-30, lot=K23A17, printed=2028 SE, left=null)], aside=false, again=null)
+01-02 19:22:19.891  5016  5016 I DebugScan: sooner.png reads: 80 TABLETS | DIN 02273357 | LOT: A1204 | EXP: 2028 JL
+01-02 19:22:19.894  5016  5016 I DebugScan: sooner.png: ScanState(step=DATE, gtin=062600388926, privateLabel=false, known=MedPackage(id=seed1, name=Pepcid AC Maximum Strength, ingredients=[Famotidine 20 mg], din=02273357, upc=062600388926, image=null, size=80.0, left=52.0, unit=tablets, expiry=2027-02-05, lot=K23A17, lowAt=10.0, notes=, createdAt=1795547885466, updatedAt=1798917485466, quietSoon=0, quietExpired=0, quietLow=0, codes=, otherNames=, gone=0, apart=0.0, most=0.0, directions=), product=null, listed=null, first=false, codes=[], otherGtins=[], picture=null, lookingUp=false, productNote=null, din=02273357, drug=null, lookingUpDin=false, dinNote=null, expiry=2028-07-31, expiryText=2028 JL, lot=null, lotFromBarcode=false, lotTyped=false, lotAsk=(A1204, LOT A1204), expiryAsk=null, laterOfTwo=false, notExpiry=[], notLot=[], size=(80.0, tablets), each=null, counted=null, apartAsk=null, mostRead=null, apartDone=false, apart=0.0, most=null, directions=, picked=null, view=InView(shape=0.8, seen={DIN=Sighting(left=0.06851852, top=0.38770372, right=0.41111112, bottom=0.41585186, problem=null), LOT=Sighting(left=0.083333336, top=0.4417778, right=0.3935185, bottom=0.4802963, problem=null), EXPIRY=Sighting(left=0.08981481, top=0.50622225, right=0.43055555, bottom=0.54844445, problem=null), SIZE=Sighting(left=0.06851852, top=0.32251853, right=0.4027778, bottom=0.35437036, problem=null)}), failed=[], skipped=[], using=false, boxes=3, read=[EachBox(expiry=2028-09-30, lot=K23A17, printed=2028 SE, left=null), EachBox(expiry=2028-09-30, lot=K23A17, printed=2028 SE, left=null)], aside=false, again=null)
+ok: "text="A1204""
+tapped text "Yes, that's it" at 825 2140
+ok: "3 boxes read"
+ok: "Sooner"
+screenshot 11d-all-read
+tapped text "Check them" at 540 2233
+ok: "3 new packages"
+ok: "Each box"
+screenshot 11e-check-all
+tapped desc "Correct box 2" at 979 1944
+ok: "Leave this box out"
+screenshot 11f-correct-box
+tapped text "Cancel" at 653 1682
+tapped text "Save all" at 906 213
+ok: "5 packages"
+ok: "372 of 400 tablets"
+tapped text "Pepcid AC Maximum Strength" at 542 1425
+ok: "Expires 2028-07-31 · Lot A1204"
+screenshot 11g-one-card
+tapped desc "Scan a package" at 954 2221
+tapped text "Use" at 818 2222
+ok: "Scan what you used"
+screenshot 12a-use
+01-02 19:22:19.894  5016  5016 I DebugScan: sooner.png: ScanState(step=DATE, gtin=062600388926, privateLabel=false, known=MedPackage(id=seed1, name=Pepcid AC Maximum Strength, ingredients=[Famotidine 20 mg], din=02273357, upc=062600388926, image=null, size=80.0, left=52.0, unit=tablets, expiry=2027-02-05, lot=K23A17, lowAt=10.0, notes=, createdAt=1795547885466, updatedAt=1798917485466, quietSoon=0, quietExpired=0, quietLow=0, codes=, otherNames=, gone=0, apart=0.0, most=0.0, directions=), product=null, listed=null, first=false, codes=[], otherGtins=[], picture=null, lookingUp=false, productNote=null, din=02273357, drug=null, lookingUpDin=false, dinNote=null, expiry=2028-07-31, expiryText=2028 JL, lot=null, lotFromBarcode=false, lotTyped=false, lotAsk=(A1204, LOT A1204), expiryAsk=null, laterOfTwo=false, notExpiry=[], notLot=[], size=(80.0, tablets), each=null, counted=null, apartAsk=null, mostRead=null, apartDone=false, apart=0.0, most=null, directions=, picked=null, view=InView(shape=0.8, seen={DIN=Sighting(left=0.06851852, top=0.38770372, right=0.41111112, bottom=0.41585186, problem=null), LOT=Sighting(left=0.083333336, top=0.4417778, right=0.3935185, bottom=0.4802963, problem=null), EXPIRY=Sighting(left=0.08981481, top=0.50622225, right=0.43055555, bottom=0.54844445, problem=null), SIZE=Sighting(left=0.06851852, top=0.32251853, right=0.4027778, bottom=0.35437036, problem=null)}), failed=[], skipped=[], using=false, boxes=3, read=[EachBox(expiry=2028-09-30, lot=K23A17, printed=2028 SE, left=null), EachBox(expiry=2028-09-30, lot=K23A17, printed=2028 SE, left=null)], aside=false, again=null)
+01-02 19:23:15.154  5016  5016 I DebugScan: barcode.png: ScanState(step=BARCODE, gtin=062600388926, privateLabel=false, known=null, product=null, listed=null, first=false, codes=[], otherGtins=[], picture=null, lookingUp=false, productNote=null, din=null, drug=null, lookingUpDin=false, dinNote=null, expiry=null, expiryText=null, lot=null, lotFromBarcode=false, lotTyped=false, lotAsk=null, expiryAsk=null, laterOfTwo=false, notExpiry=[], notLot=[], size=null, each=null, counted=null, apartAsk=null, mostRead=null, apartDone=false, apart=0.0, most=null, directions=, picked=null, view=null, failed=[], skipped=[], using=true, boxes=1, read=[], aside=false, again=null)
+ok: "372 left in 5 packages"
+ok: "From which one?"
+screenshot 12b-found
+tapped text "Save" at 788 2233
+ok: "1 tablet of Pepcid AC Maximum Strength used"
+ok: "371 of 400 tablets"
+screenshot 12c-used
+tapped text "Undo" at 949 1985
+ok: "372 of 400 tablets"
+tapped desc "Scan a package" at 954 2221
+ok: "Looking for a barcode"
+tapped text "Use" at 818 2222
+01-02 19:23:15.154  5016  5016 I DebugScan: barcode.png: ScanState(step=BARCODE, gtin=062600388926, privateLabel=false, known=null, product=null, listed=null, first=false, codes=[], otherGtins=[], picture=null, lookingUp=false, productNote=null, din=null, drug=null, lookingUpDin=false, dinNote=null, expiry=null, expiryText=null, lot=null, lotFromBarcode=false, lotTyped=false, lotAsk=null, expiryAsk=null, laterOfTwo=false, notExpiry=[], notLot=[], size=null, each=null, counted=null, apartAsk=null, mostRead=null, apartDone=false, apart=0.0, most=null, directions=, picked=null, view=null, failed=[], skipped=[], using=true, boxes=1, read=[], aside=false, again=null)
+01-02 19:23:41.524  5016  5016 I DebugScan: device.png: ScanState(step=BARCODE, gtin=099999123456, privateLabel=false, known=null, product=null, listed=null, first=false, codes=[], otherGtins=[], picture=null, lookingUp=false, productNote=null, din=null, drug=null, lookingUpDin=false, dinNote=null, expiry=2027-10-31, expiryText=null, lot=MU4471200, lotFromBarcode=false, lotTyped=false, lotAsk=null, expiryAsk=null, laterOfTwo=false, notExpiry=[], notLot=[], size=null, each=null, counted=null, apartAsk=null, mostRead=null, apartDone=false, apart=0.0, most=null, directions=, picked=null, view=null, failed=[], skipped=[], using=true, boxes=1, read=[], aside=false, again=null)
+ok: "This one isn't in your list"
+screenshot 12d-not-in-list
+tapped text "Pick from the list" at 291 2107
+screenshot 12e-pick
+tapped text "Vitamin D" at 338 2175
+ok: "71 of 100 tablets left"
+screenshot 12f-one
+tapped desc "Close" at 84 212
+tapped desc "Scan a package" at 954 2221
+tapped text "Use" at 818 2222
+01-02 19:23:41.524  5016  5016 I DebugScan: device.png: ScanState(step=BARCODE, gtin=099999123456, privateLabel=false, known=null, product=null, listed=null, first=false, codes=[], otherGtins=[], picture=null, lookingUp=false, productNote=null, din=null, drug=null, lookingUpDin=false, dinNote=null, expiry=2027-10-31, expiryText=null, lot=MU4471200, lotFromBarcode=false, lotTyped=false, lotAsk=null, expiryAsk=null, laterOfTwo=false, notExpiry=[], notLot=[], size=null, each=null, counted=null, apartAsk=null, mostRead=null, apartDone=false, apart=0.0, most=null, directions=, picked=null, view=null, failed=[], skipped=[], using=true, boxes=1, read=[], aside=false, again=null)
+01-02 19:24:03.835  5016  5016 I DebugScan: device.png: ScanState(step=BARCODE, gtin=099999123456, privateLabel=false, known=null, product=null, listed=null, first=false, codes=[], otherGtins=[], picture=null, lookingUp=false, productNote=null, din=null, drug=null, lookingUpDin=false, dinNote=null, expiry=2027-10-31, expiryText=null, lot=MU4471200, lotFromBarcode=false, lotTyped=false, lotAsk=null, expiryAsk=null, laterOfTwo=false, notExpiry=[], notLot=[], size=null, each=null, counted=null, apartAsk=null, mostRead=null, apartDone=false, apart=0.0, most=null, directions=, picked=null, view=null, failed=[], skipped=[], using=true, boxes=1, read=[], aside=false, again=null)
+ok: "Found in your list"
+ok: "71 of 100 tablets left"
+tapped text "Save" at 788 2233
+ok: "1 tablet of Vitamin D used"
+ok: "70 of 100 tablets"
+No crashes
+
+===== shared =====
+MedicRx 0.11.0 on 14 (API 34)
+Performing Streamed Install
+Success
+Starting: Intent { cmp=io.github.stephenjoy98.medicrx/.ui.MainActivity }
+Status: ok
+LaunchState: COLD
+Activity: io.github.stephenjoy98.medicrx/.ui.MainActivity
+TotalTime: 5460
+WaitTime: 5550
+Complete
+tapped desc "Scan a package" at 954 2221
+--------- beginning of main
+01-02 19:18:37.249  4830  4830 I DebugScan: barcode.png: ScanState(step=BARCODE, gtin=062600388926, privateLabel=false, known=null, product=null, listed=io.github.stephenjoy98.medicrx.cloud.Listed@6ec5971, first=false, codes=[], otherGtins=[], picture=null, lookingUp=false, productNote=From the MedicRx list. 4 people checked it against their box., din=02273357, drug=null, lookingUpDin=false, dinNote=null, expiry=null, expiryText=null, lot=null, lotFromBarcode=false, lotTyped=false, lotAsk=null, expiryAsk=null, laterOfTwo=false, notExpiry=[], notLot=[], size=null, each=null, counted=null, apartAsk=null, mostRead=null, apartDone=false, apart=0.0, most=null, directions=, picked=null, view=null, failed=[], skipped=[], using=false, boxes=1, read=[], aside=false, again=null)
+ok: "4 people checked it against their box"
+ok: "Famotidine 20 mg · 80 tablets"
+screenshot 80-from-the-list
+tapped desc "Close" at 84 212
+tapped desc "Scan a package" at 954 2221
+01-02 19:18:51.074  4830  4900 I DebugScan: signed in to the test's Firebase
+01-02 19:18:58.234  4830  4830 I DebugScan: barcode.png: ScanState(step=BARCODE, gtin=062600388926, privateLabel=false, known=null, product=null, listed=io.github.stephenjoy98.medicrx.cloud.Listed@6ec5971, first=false, codes=[], otherGtins=[], picture=null, lookingUp=false, productNote=From the MedicRx list. 4 people checked it against their box., din=02273357, drug=null, lookingUpDin=false, dinNote=null, expiry=null, expiryText=null, lot=null, lotFromBarcode=false, lotTyped=false, lotAsk=null, expiryAsk=null, laterOfTwo=false, notExpiry=[], notLot=[], size=null, each=null, counted=null, apartAsk=null, mostRead=null, apartDone=false, apart=0.0, most=null, directions=, picked=null, view=null, failed=[], skipped=[], using=false, boxes=1, read=[], aside=false, again=null)
+tapped text "Next: the rest of the box" at 540 2086
+01-02 19:19:30.006  4830  4830 I DebugScan: date.png reads: 80 TABLETS | DIN 02273357 | LOT: K23A17 | EXP: 2028 SE
+01-02 19:19:30.011  4830  4830 I DebugScan: date.png: ScanState(step=DATE, gtin=062600388926, privateLabel=false, known=null, product=null, listed=io.github.stephenjoy98.medicrx.cloud.Listed@6ec5971, first=false, codes=[], otherGtins=[], picture=null, lookingUp=false, productNote=From the MedicRx list. 4 people checked it against their box., din=02273357, drug=null, lookingUpDin=false, dinNote=null, expiry=2028-09-30, expiryText=2028 SE, lot=null, lotFromBarcode=false, lotTyped=false, lotAsk=(K23A17, LOT: K23A17), expiryAsk=null, laterOfTwo=false, notExpiry=[], notLot=[], size=(80.0, tablets), each=null, counted=null, apartAsk=null, mostRead=null, apartDone=false, apart=0.0, most=null, directions=, picked=null, view=InView(shape=0.8, seen={DIN=Sighting(left=0.06851852, top=0.38770372, right=0.41111112, bottom=0.41585186, problem=null), LOT=Sighting(left=0.08240741, top=0.44251853, right=0.43148148, bottom=0.48103705, problem=null), EXPIRY=Sighting(left=0.085185185, top=0.5077037, right=0.44814816, bottom=0.54325926, problem=null), SIZE=Sighting(left=0.06759259, top=0.32251853, right=0.4027778, bottom=0.35437036, problem=null)}), failed=[], skipped=[], using=false, boxes=1, read=[], aside=false, again=null)
+tapped text "Yes, that's it" at 825 2140
+tapped text "Check it" at 540 2233
+ok: "MedicRx list"
+screenshot 81-check
+tapped text "Help others who scan this" at 432 2001
+ok: not "Your change to"
+tapped text "Help others who scan this" at 432 2001
+screenshot 82-help
+tapped text "Maximum Strength Pepcid AC" at 662 624
+ok: "You changed this"
+screenshot 83-corrected
+ok: "Your change to the name is suggested to others"
+screenshot 84-suggested
+tapped text "Save" at 931 213
+ok: "Expires 2028-09-30"
+ok: products/062600388926/ideas has Maximum Strength Pepcid AC New
+ok: products/062600388926 has "stringValue": "Maximum Strength Pepcid AC"
+ok: products/062600388926 has "integerValue": "4"
+ok: no lot, date or person in the list
+ok: nobody can list the products
+tapped text "Suggest a change" at 353 2067
+ok: "What changed?"
+ok: "New name: Maximum Strength Pepcid AC Plus"
+screenshot 85-suggest
+ok: "1 person says so, you too"
+tapped text "Mine too" at 871 1637
+screenshot 86-agreed
+ok: products/062600388926 has "stringValue": "Maximum Strength Pepcid AC Plus"
+tapped text "Maximum Strength Pepcid AC New" at 591 1120
+ok: "Now called Maximum Strength Pepcid AC Plus"
+screenshot 87-now-called
+tapped text "Use the new one" at 776 898
+ok: "Also called Maximum Strength Pepcid AC New"
+ok: not "Now called"
+screenshot 88-renamed
+tapped text "Suggest a change" at 353 2120
+tapped text "It has a new name" at 356 1077
+tapped text "New name" at 409 900
+screenshot 89-new-name
+tapped text "The barcode is the same" at 419 1560
+ok: "The new barcode"
+screenshot 90-new-barcode
+tapped text "The barcode is the same" at 419 1821
+tapped text "Send" at 929 213
+ok: "Suggested. The list takes it"
+screenshot 91-sent
+ok: products/062600388926/ideas has Pepcid Now
+tapped text "A detail is wrong" at 342 1756
+screenshot 92-detail
+tapped desc "Close" at 74 212
+ok: "Pepcid Now"
+tapped desc "Scan a package" at 954 2221
+01-02 19:19:30.011  4830  4830 I DebugScan: date.png: ScanState(step=DATE, gtin=062600388926, privateLabel=false, known=null, product=null, listed=io.github.stephenjoy98.medicrx.cloud.Listed@6ec5971, first=false, codes=[], otherGtins=[], picture=null, lookingUp=false, productNote=From the MedicRx list. 4 people checked it against their box., din=02273357, drug=null, lookingUpDin=false, dinNote=null, expiry=2028-09-30, expiryText=2028 SE, lot=null, lotFromBarcode=false, lotTyped=false, lotAsk=(K23A17, LOT: K23A17), expiryAsk=null, laterOfTwo=false, notExpiry=[], notLot=[], size=(80.0, tablets), each=null, counted=null, apartAsk=null, mostRead=null, apartDone=false, apart=0.0, most=null, directions=, picked=null, view=InView(shape=0.8, seen={DIN=Sighting(left=0.06851852, top=0.38770372, right=0.41111112, bottom=0.41585186, problem=null), LOT=Sighting(left=0.08240741, top=0.44251853, right=0.43148148, bottom=0.48103705, problem=null), EXPIRY=Sighting(left=0.085185185, top=0.5077037, right=0.44814816, bottom=0.54325926, problem=null), SIZE=Sighting(left=0.06759259, top=0.32251853, right=0.4027778, bottom=0.35437036, problem=null)}), failed=[], skipped=[], using=false, boxes=1, read=[], aside=false, again=null)
+01-02 19:22:03.330  4830  4830 I DebugScan: first.png: ScanState(step=BARCODE, gtin=099999123456, privateLabel=false, known=null, product=ProductInfo(title=Golden State Warriors 2017 NBA Finals Champions Team Celebration Canvas - No Size, size=null, unit=null, images=[https://fansedge.frgimages.com/FFImage/thumb.aspx?i=/productImages/_2834000/ff_2834718_full.jpg, https://i5.walmartimages.com/asr/81a20783-c528-4ec0-965d-4e0a85458119_2.5a147020ab875b6f79366ef48f14d21c.jpeg?odnHeight=450&odnWidth=450&odnBg=ffffff]), listed=null, first=true, codes=[], otherGtins=[], picture=null, lookingUp=false, productNote=null, din=null, drug=null, lookingUpDin=false, dinNote=null, expiry=null, expiryText=null, lot=null, lotFromBarcode=false, lotTyped=false, lotAsk=null, expiryAsk=null, laterOfTwo=false, notExpiry=[], notLot=[], size=null, each=null, counted=null, apartAsk=null, mostRead=null, apartDone=false, apart=0.0, most=null, directions=, picked=null, view=null, failed=[], skipped=[], using=false, boxes=1, read=[], aside=false, again=null)
+ok: "You're the first to scan this one."
+screenshot 93-first
+tapped text "Scan the other codes" at 577 2086
+01-02 19:22:03.330  4830  4830 I DebugScan: first.png: ScanState(step=BARCODE, gtin=099999123456, privateLabel=false, known=null, product=ProductInfo(title=Golden State Warriors 2017 NBA Finals Champions Team Celebration Canvas - No Size, size=null, unit=null, images=[https://fansedge.frgimages.com/FFImage/thumb.aspx?i=/productImages/_2834000/ff_2834718_full.jpg, https://i5.walmartimages.com/asr/81a20783-c528-4ec0-965d-4e0a85458119_2.5a147020ab875b6f79366ef48f14d21c.jpeg?odnHeight=450&odnWidth=450&odnBg=ffffff]), listed=null, first=true, codes=[], otherGtins=[], picture=null, lookingUp=false, productNote=null, din=null, drug=null, lookingUpDin=false, dinNote=null, expiry=null, expiryText=null, lot=null, lotFromBarcode=false, lotTyped=false, lotAsk=null, expiryAsk=null, laterOfTwo=false, notExpiry=[], notLot=[], size=null, each=null, counted=null, apartAsk=null, mostRead=null, apartDone=false, apart=0.0, most=null, directions=, picked=null, view=null, failed=[], skipped=[], using=false, boxes=1, read=[], aside=false, again=null)
+01-02 19:22:15.568  4830  4830 I DebugScan: codes.png: ScanState(step=CODES, gtin=099999123456, privateLabel=false, known=null, product=ProductInfo(title=Golden State Warriors 2017 NBA Finals Champions Team Celebration Canvas - No Size, size=null, unit=null, images=[https://fansedge.frgimages.com/FFImage/thumb.aspx?i=/productImages/_2834000/ff_2834718_full.jpg, https://i5.walmartimages.com/asr/81a20783-c528-4ec0-965d-4e0a85458119_2.5a147020ab875b6f79366ef48f14d21c.jpeg?odnHeight=450&odnWidth=450&odnBg=ffffff]), listed=null, first=true, codes=[BoxCode(key=main, title=Barcode 099999123456, held=Which product it is, useful=true, ask=null, taken=false), BoxCode(key=099999123456DATA_MATRIXExpiry 2028-09-30 · Lot K23A17, title=Data Matrix, held=Expiry 2028-09-30 · Lot K23A17, useful=true, ask=null, taken=false), BoxCode(key=10099999123453ITF, title=Carton barcode, held=The same product, so it's found by this one too, useful=true, ask=null, taken=false), BoxCode(key=site:example.ca, title=QR code: a website, held=example.ca · not opened, nothing to use in it, useful=false, ask=null, taken=false)], otherGtins=[10099999123453], picture=null, lookingUp=false, productNote=null, din=null, drug=null, lookingUpDin=false, dinNote=null, expiry=2028-09-30, expiryText=null, lot=K23A17, lotFromBarcode=true, lotTyped=false, lotAsk=null, expiryAsk=null, laterOfTwo=false, notExpiry=[], notLot=[], size=null, each=null, counted=null, apartAsk=null, mostRead=null, apartDone=false, apart=0.0, most=null, directions=, picked=null, view=null, failed=[], skipped=[], using=false, boxes=1, read=[], aside=false, again=null)
+ok: "4 codes found"
+ok: "Expiry 2028-09-30 · Lot K23A17"
+ok: "example.ca · not opened"
+ok: "found by this one too"
+screenshot 94-codes
+tapped text "Done" at 789 2233
+ok: "2028-09-30"
+tapped text "There's no DIN" at 291 2233
+ok: "3 of 3 · Quantity"
+tapped text "Skip" at 291 2233
+tapped text "Check it" at 540 2233
+tapped text "Name" at 366 530
+tapped text "In the package" at 216 1438
+tapped text "Save" at 931 213
+ok: "Expires 2028-09-30"
+ok: products/099999123456 has Cold and sinus
+ok: products/10099999123453 has 40 tablets
+tapped text "Search name, ingredient or DIN" at 471 471
+ok: "Pepcid Now"
+screenshot 95-found-by-old-name
+tapped desc "Clear" at 985 471
+tapped desc "Settings" at 722 2221
+tapped text "Scanning and lookup" at 383 1301
+ok: "Help others who scan the same"
+screenshot 96-settings
+screenshot 97-settings-lower
+No crashes
+
+===== stamps =====
+MedicRx 0.11.0 on 14 (API 34)
+Performing Streamed Install
+Success
+Starting: Intent { cmp=io.github.stephenjoy98.medicrx/.ui.MainActivity }
+Status: ok
+LaunchState: COLD
+Activity: io.github.stephenjoy98.medicrx/.ui.MainActivity
+TotalTime: 7292
+WaitTime: 7411
+Complete
+seeded 6 packages
+tapped desc "Scan a package" at 954 2221
+--------- beginning of main
+01-02 19:17:45.703  4905  4905 I DebugScan: barcode.png: ScanState(step=BARCODE, gtin=062600388926, privateLabel=false, known=MedPackage(id=seed1, name=Pepcid AC Maximum Strength, ingredients=[Famotidine 20 mg], din=02273357, upc=062600388926, image=null, size=80.0, left=52.0, unit=tablets, expiry=2027-02-05, lot=K23A17, lowAt=10.0, notes=, createdAt=1795547845110, updatedAt=1798917445110, quietSoon=0, quietExpired=0, quietLow=0, codes=, otherNames=, gone=0, apart=0.0, most=0.0, directions=), product=null, listed=null, first=false, codes=[], otherGtins=[], picture=null, lookingUp=false, productNote=null, din=02273357, drug=null, lookingUpDin=false, dinNote=null, expiry=null, expiryText=null, lot=null, lotFromBarcode=false, lotTyped=false, lotAsk=null, expiryAsk=null, laterOfTwo=false, notExpiry=[], notLot=[], size=null, each=null, counted=null, apartAsk=null, mostRead=null, apartDone=false, apart=0.0, most=null, directions=, picked=null, view=null, failed=[], skipped=[], using=false, boxes=1, read=[], aside=false, again=null)
+tapped text "Next: the rest of the box" at 540 2086
+01-02 19:18:25.267  4905  4905 I DebugScan: stamped.png reads: LOT: ? | EXP: ? || LOT: ? | EXP: ?
+01-02 19:18:25.271  4905  4905 I DebugScan: stamped.png: ScanState(step=DATE, gtin=062600388926, privateLabel=false, known=MedPackage(id=seed1, name=Pepcid AC Maximum Strength, ingredients=[Famotidine 20 mg], din=02273357, upc=062600388926, image=null, size=80.0, left=52.0, unit=tablets, expiry=2027-02-05, lot=K23A17, lowAt=10.0, notes=, createdAt=1795547845110, updatedAt=1798917445110, quietSoon=0, quietExpired=0, quietLow=0, codes=, otherNames=, gone=0, apart=0.0, most=0.0, directions=), product=null, listed=null, first=false, codes=[], otherGtins=[], picture=null, lookingUp=false, productNote=null, din=02273357, drug=null, lookingUpDin=false, dinNote=null, expiry=2028-01-31, expiryText=2028-JA, lot=null, lotFromBarcode=false, lotTyped=false, lotAsk=(497090, LOT: 497090), expiryAsk=null, laterOfTwo=false, notExpiry=[], notLot=[], size=null, each=null, counted=null, apartAsk=null, mostRead=null, apartDone=false, apart=0.0, most=null, directions=, picked=null, view=InView(shape=0.8, seen={LOT=Sighting(left=0.15185185, top=0.4617778, right=0.21574074, bottom=0.48103705, problem=null), EXPIRY=Sighting(left=0.15092592, top=0.5388148, right=0.21944444, bottom=0.5580741, problem=null)}), failed=[], skipped=[], using=false, boxes=1, read=[], aside=false, again=null)
+ok: "Is this the lot number?"
+ok: "text="497090""
+tapped text "Yes, that's it" at 825 2140
+ok: "2028-01-31"
+ok: "Lot 497090"
+01-02 19:19:04.507  4905  4905 I DebugScan: count.png reads: SLEEP WELL TONIGHT | 20 | COATED CAPLETS / COMPRIMÉS ENROBÉS | SAFETY SEALED / INDICATEUR D'EFFRACTION | 20 COATED CAPLETS / TABLETS ENROBÉS
+01-02 19:19:04.510  4905  4905 I DebugScan: count.png: ScanState(step=DATE, gtin=062600388926, privateLabel=false, known=MedPackage(id=seed1, name=Pepcid AC Maximum Strength, ingredients=[Famotidine 20 mg], din=02273357, upc=062600388926, image=null, size=80.0, left=52.0, unit=tablets, expiry=2027-02-05, lot=K23A17, lowAt=10.0, notes=, createdAt=1795547845110, updatedAt=1798917445110, quietSoon=0, quietExpired=0, quietLow=0, codes=, otherNames=, gone=0, apart=0.0, most=0.0, directions=), product=null, listed=null, first=false, codes=[], otherGtins=[], picture=null, lookingUp=false, productNote=null, din=02273357, drug=null, lookingUpDin=false, dinNote=null, expiry=2028-01-31, expiryText=2028-JA, lot=497090, lotFromBarcode=false, lotTyped=false, lotAsk=null, expiryAsk=null, laterOfTwo=false, notExpiry=[], notLot=[], size=(20.0, tablets), each=null, counted=null, apartAsk=null, mostRead=null, apartDone=false, apart=0.0, most=null, directions=, picked=null, view=InView(shape=0.8, seen={SIZE=Sighting(left=0.09259259, top=0.5328889, right=0.24074075, bottom=0.60548145, problem=null)}), failed=[], skipped=[], using=false, boxes=1, read=[], aside=false, again=null)
+ok: "20 tablets"
+screenshot 10f-stamped
+tapped desc "Close" at 84 212
+tapped desc "Scan a package" at 954 2221
+01-02 19:19:04.510  4905  4905 I DebugScan: count.png: ScanState(step=DATE, gtin=062600388926, privateLabel=false, known=MedPackage(id=seed1, name=Pepcid AC Maximum Strength, ingredients=[Famotidine 20 mg], din=02273357, upc=062600388926, image=null, size=80.0, left=52.0, unit=tablets, expiry=2027-02-05, lot=K23A17, lowAt=10.0, notes=, createdAt=1795547845110, updatedAt=1798917445110, quietSoon=0, quietExpired=0, quietLow=0, codes=, otherNames=, gone=0, apart=0.0, most=0.0, directions=), product=null, listed=null, first=false, codes=[], otherGtins=[], picture=null, lookingUp=false, productNote=null, din=02273357, drug=null, lookingUpDin=false, dinNote=null, expiry=2028-01-31, expiryText=2028-JA, lot=497090, lotFromBarcode=false, lotTyped=false, lotAsk=null, expiryAsk=null, laterOfTwo=false, notExpiry=[], notLot=[], size=(20.0, tablets), each=null, counted=null, apartAsk=null, mostRead=null, apartDone=false, apart=0.0, most=null, directions=, picked=null, view=InView(shape=0.8, seen={SIZE=Sighting(left=0.09259259, top=0.5328889, right=0.24074075, bottom=0.60548145, problem=null)}), failed=[], skipped=[], using=false, boxes=1, read=[], aside=false, again=null)
+01-02 19:19:21.864  4905  4905 I DebugScan: barcode.png: ScanState(step=BARCODE, gtin=062600388926, privateLabel=false, known=MedPackage(id=seed1, name=Pepcid AC Maximum Strength, ingredients=[Famotidine 20 mg], din=02273357, upc=062600388926, image=null, size=80.0, left=52.0, unit=tablets, expiry=2027-02-05, lot=K23A17, lowAt=10.0, notes=, createdAt=1795547845110, updatedAt=1798917445110, quietSoon=0, quietExpired=0, quietLow=0, codes=, otherNames=, gone=0, apart=0.0, most=0.0, directions=), product=null, listed=null, first=false, codes=[], otherGtins=[], picture=null, lookingUp=false, productNote=null, din=02273357, drug=null, lookingUpDin=false, dinNote=null, expiry=null, expiryText=null, lot=null, lotFromBarcode=false, lotTyped=false, lotAsk=null, expiryAsk=null, laterOfTwo=false, notExpiry=[], notLot=[], size=null, each=null, counted=null, apartAsk=null, mostRead=null, apartDone=false, apart=0.0, most=null, directions=, picked=null, view=null, failed=[], skipped=[], using=false, boxes=1, read=[], aside=false, again=null)
+tapped text "Next: the rest of the box" at 540 2086
+01-02 19:19:47.898  4905  4905 I DebugScan: pressed.png reads: LOT 10527K | EXP 2028-05 | 1052 7K | 2028-05 || LOT 10527K | EXP 2028-05 | 1052 7K | 2028-05
+01-02 19:19:47.903  4905  4905 I DebugScan: pressed.png: ScanState(step=DATE, gtin=062600388926, privateLabel=false, known=MedPackage(id=seed1, name=Pepcid AC Maximum Strength, ingredients=[Famotidine 20 mg], din=02273357, upc=062600388926, image=null, size=80.0, left=52.0, unit=tablets, expiry=2027-02-05, lot=K23A17, lowAt=10.0, notes=, createdAt=1795547845110, updatedAt=1798917445110, quietSoon=0, quietExpired=0, quietLow=0, codes=, otherNames=, gone=0, apart=0.0, most=0.0, directions=), product=null, listed=null, first=false, codes=[], otherGtins=[], picture=null, lookingUp=false, productNote=null, din=02273357, drug=null, lookingUpDin=false, dinNote=null, expiry=2028-05-31, expiryText=2028-05, lot=null, lotFromBarcode=false, lotTyped=false, lotAsk=(10527K, LOT 10527K), expiryAsk=null, laterOfTwo=false, notExpiry=[], notLot=[], size=null, each=null, counted=null, apartAsk=null, mostRead=null, apartDone=false, apart=0.0, most=null, directions=, picked=null, view=InView(shape=0.8, seen={LOT=Sighting(left=0.14814815, top=0.45733336, right=0.66018516, bottom=0.524, problem=null), EXPIRY=Sighting(left=0.1537037, top=0.52844447, right=0.6990741, bottom=0.5884445, problem=null)}), failed=[], skipped=[], using=false, boxes=1, read=[], aside=false, again=null)
+ok: "text="10527K""
+screenshot 10i-pressed
+tapped text "Yes, that's it" at 825 2140
+ok: "2028-05-31"
+tapped desc "Close" at 84 212
+tapped desc "Scan a package" at 954 2221
+01-02 19:19:47.903  4905  4905 I DebugScan: pressed.png: ScanState(step=DATE, gtin=062600388926, privateLabel=false, known=MedPackage(id=seed1, name=Pepcid AC Maximum Strength, ingredients=[Famotidine 20 mg], din=02273357, upc=062600388926, image=null, size=80.0, left=52.0, unit=tablets, expiry=2027-02-05, lot=K23A17, lowAt=10.0, notes=, createdAt=1795547845110, updatedAt=1798917445110, quietSoon=0, quietExpired=0, quietLow=0, codes=, otherNames=, gone=0, apart=0.0, most=0.0, directions=), product=null, listed=null, first=false, codes=[], otherGtins=[], picture=null, lookingUp=false, productNote=null, din=02273357, drug=null, lookingUpDin=false, dinNote=null, expiry=2028-05-31, expiryText=2028-05, lot=null, lotFromBarcode=false, lotTyped=false, lotAsk=(10527K, LOT 10527K), expiryAsk=null, laterOfTwo=false, notExpiry=[], notLot=[], size=null, each=null, counted=null, apartAsk=null, mostRead=null, apartDone=false, apart=0.0, most=null, directions=, picked=null, view=InView(shape=0.8, seen={LOT=Sighting(left=0.14814815, top=0.45733336, right=0.66018516, bottom=0.524, problem=null), EXPIRY=Sighting(left=0.1537037, top=0.52844447, right=0.6990741, bottom=0.5884445, problem=null)}), failed=[], skipped=[], using=false, boxes=1, read=[], aside=false, again=null)
+01-02 19:20:05.873  4905  4905 I DebugScan: barcode.png: ScanState(step=BARCODE, gtin=062600388926, privateLabel=false, known=MedPackage(id=seed1, name=Pepcid AC Maximum Strength, ingredients=[Famotidine 20 mg], din=02273357, upc=062600388926, image=null, size=80.0, left=52.0, unit=tablets, expiry=2027-02-05, lot=K23A17, lowAt=10.0, notes=, createdAt=1795547845110, updatedAt=1798917445110, quietSoon=0, quietExpired=0, quietLow=0, codes=, otherNames=, gone=0, apart=0.0, most=0.0, directions=), product=null, listed=null, first=false, codes=[], otherGtins=[], picture=null, lookingUp=false, productNote=null, din=02273357, drug=null, lookingUpDin=false, dinNote=null, expiry=null, expiryText=null, lot=null, lotFromBarcode=false, lotTyped=false, lotAsk=null, expiryAsk=null, laterOfTwo=false, notExpiry=[], notLot=[], size=null, each=null, counted=null, apartAsk=null, mostRead=null, apartDone=false, apart=0.0, most=null, directions=, picked=null, view=null, failed=[], skipped=[], using=false, boxes=1, read=[], aside=false, again=null)
+tapped text "Next: the rest of the box" at 540 2086
+01-02 19:20:35.635  4905  4905 I DebugScan: wide.png reads: LOT: 49POSO | EXP: ? | 49POSO || LOT: ? | EXP: ?
+01-02 19:20:35.639  4905  4905 I DebugScan: wide.png: ScanState(step=DATE, gtin=062600388926, privateLabel=false, known=MedPackage(id=seed1, name=Pepcid AC Maximum Strength, ingredients=[Famotidine 20 mg], din=02273357, upc=062600388926, image=null, size=80.0, left=52.0, unit=tablets, expiry=2027-02-05, lot=K23A17, lowAt=10.0, notes=, createdAt=1795547845110, updatedAt=1798917445110, quietSoon=0, quietExpired=0, quietLow=0, codes=, otherNames=, gone=0, apart=0.0, most=0.0, directions=), product=null, listed=null, first=false, codes=[], otherGtins=[], picture=null, lookingUp=false, productNote=null, din=02273357, drug=null, lookingUpDin=false, dinNote=null, expiry=2028-01-31, expiryText=2028-JA, lot=null, lotFromBarcode=false, lotTyped=false, lotAsk=(497090, LOT 497090), expiryAsk=null, laterOfTwo=false, notExpiry=[], notLot=[], size=null, each=null, counted=null, apartAsk=null, mostRead=null, apartDone=false, apart=0.0, most=null, directions=, picked=null, view=InView(shape=0.8, seen={LOT=Sighting(left=0.1537037, top=0.44770372, right=0.62314814, bottom=0.49881482, problem=null), EXPIRY=Sighting(left=0.15185185, top=0.5091852, right=0.22037037, bottom=0.5314074, problem=null)}), failed=[], skipped=[], using=false, boxes=1, read=[], aside=false, again=null)
+ok: "text="497090""
+tapped text "Yes, that's it" at 825 2140
+ok: "2028-01-31"
+tapped desc "Close" at 84 212
+tapped desc "Scan a package" at 954 2221
+01-02 19:20:35.639  4905  4905 I DebugScan: wide.png: ScanState(step=DATE, gtin=062600388926, privateLabel=false, known=MedPackage(id=seed1, name=Pepcid AC Maximum Strength, ingredients=[Famotidine 20 mg], din=02273357, upc=062600388926, image=null, size=80.0, left=52.0, unit=tablets, expiry=2027-02-05, lot=K23A17, lowAt=10.0, notes=, createdAt=1795547845110, updatedAt=1798917445110, quietSoon=0, quietExpired=0, quietLow=0, codes=, otherNames=, gone=0, apart=0.0, most=0.0, directions=), product=null, listed=null, first=false, codes=[], otherGtins=[], picture=null, lookingUp=false, productNote=null, din=02273357, drug=null, lookingUpDin=false, dinNote=null, expiry=2028-01-31, expiryText=2028-JA, lot=null, lotFromBarcode=false, lotTyped=false, lotAsk=(497090, LOT 497090), expiryAsk=null, laterOfTwo=false, notExpiry=[], notLot=[], size=null, each=null, counted=null, apartAsk=null, mostRead=null, apartDone=false, apart=0.0, most=null, directions=, picked=null, view=InView(shape=0.8, seen={LOT=Sighting(left=0.1537037, top=0.44770372, right=0.62314814, bottom=0.49881482, problem=null), EXPIRY=Sighting(left=0.15185185, top=0.5091852, right=0.22037037, bottom=0.5314074, problem=null)}), failed=[], skipped=[], using=false, boxes=1, read=[], aside=false, again=null)
+01-02 19:20:51.484  4905  4905 I DebugScan: barcode.png: ScanState(step=BARCODE, gtin=062600388926, privateLabel=false, known=MedPackage(id=seed1, name=Pepcid AC Maximum Strength, ingredients=[Famotidine 20 mg], din=02273357, upc=062600388926, image=null, size=80.0, left=52.0, unit=tablets, expiry=2027-02-05, lot=K23A17, lowAt=10.0, notes=, createdAt=1795547845110, updatedAt=1798917445110, quietSoon=0, quietExpired=0, quietLow=0, codes=, otherNames=, gone=0, apart=0.0, most=0.0, directions=), product=null, listed=null, first=false, codes=[], otherGtins=[], picture=null, lookingUp=false, productNote=null, din=02273357, drug=null, lookingUpDin=false, dinNote=null, expiry=null, expiryText=null, lot=null, lotFromBarcode=false, lotTyped=false, lotAsk=null, expiryAsk=null, laterOfTwo=false, notExpiry=[], notLot=[], size=null, each=null, counted=null, apartAsk=null, mostRead=null, apartDone=false, apart=0.0, most=null, directions=, picked=null, view=null, failed=[], skipped=[], using=false, boxes=1, read=[], aside=false, again=null)
+tapped text "Next: the rest of the box" at 540 2086
+01-02 19:21:20.735  4905  4905 I DebugScan: october.png reads: LOT: ? | EXP: ? || LOT: ? | EXP: ?
+01-02 19:21:20.738  4905  4905 I DebugScan: october.png: ScanState(step=DATE, gtin=062600388926, privateLabel=false, known=MedPackage(id=seed1, name=Pepcid AC Maximum Strength, ingredients=[Famotidine 20 mg], din=02273357, upc=062600388926, image=null, size=80.0, left=52.0, unit=tablets, expiry=2027-02-05, lot=K23A17, lowAt=10.0, notes=, createdAt=1795547845110, updatedAt=1798917445110, quietSoon=0, quietExpired=0, quietLow=0, codes=, otherNames=, gone=0, apart=0.0, most=0.0, directions=), product=null, listed=null, first=false, codes=[], otherGtins=[], picture=null, lookingUp=false, productNote=null, din=02273357, drug=null, lookingUpDin=false, dinNote=null, expiry=2027-10-31, expiryText=2027-OC, lot=null, lotFromBarcode=false, lotTyped=false, lotAsk=(K93095, LOT K93095), expiryAsk=null, laterOfTwo=false, notExpiry=[], notLot=[], size=null, each=null, counted=null, apartAsk=null, mostRead=null, apartDone=false, apart=0.0, most=null, directions=, picked=null, view=InView(shape=0.8, seen={LOT=Sighting(left=0.1537037, top=0.4528889, right=0.23703703, bottom=0.48103705, problem=null), EXPIRY=Sighting(left=0.15092592, top=0.5277037, right=0.23796296, bottom=0.5551111, problem=null)}), failed=[], skipped=[], using=false, boxes=1, read=[], aside=false, again=null)
+ok: "text="K93095""
+tapped text "Yes, that's it" at 825 2140
+ok: "2027-10-31"
+tapped desc "Close" at 84 212
+tapped desc "Scan a package" at 954 2221
+01-02 19:21:20.738  4905  4905 I DebugScan: october.png: ScanState(step=DATE, gtin=062600388926, privateLabel=false, known=MedPackage(id=seed1, name=Pepcid AC Maximum Strength, ingredients=[Famotidine 20 mg], din=02273357, upc=062600388926, image=null, size=80.0, left=52.0, unit=tablets, expiry=2027-02-05, lot=K23A17, lowAt=10.0, notes=, createdAt=1795547845110, updatedAt=1798917445110, quietSoon=0, quietExpired=0, quietLow=0, codes=, otherNames=, gone=0, apart=0.0, most=0.0, directions=), product=null, listed=null, first=false, codes=[], otherGtins=[], picture=null, lookingUp=false, productNote=null, din=02273357, drug=null, lookingUpDin=false, dinNote=null, expiry=2027-10-31, expiryText=2027-OC, lot=null, lotFromBarcode=false, lotTyped=false, lotAsk=(K93095, LOT K93095), expiryAsk=null, laterOfTwo=false, notExpiry=[], notLot=[], size=null, each=null, counted=null, apartAsk=null, mostRead=null, apartDone=false, apart=0.0, most=null, directions=, picked=null, view=InView(shape=0.8, seen={LOT=Sighting(left=0.1537037, top=0.4528889, right=0.23703703, bottom=0.48103705, problem=null), EXPIRY=Sighting(left=0.15092592, top=0.5277037, right=0.23796296, bottom=0.5551111, problem=null)}), failed=[], skipped=[], using=false, boxes=1, read=[], aside=false, again=null)
+01-02 19:21:36.459  4905  4905 I DebugScan: barcode.png: ScanState(step=BARCODE, gtin=062600388926, privateLabel=false, known=MedPackage(id=seed1, name=Pepcid AC Maximum Strength, ingredients=[Famotidine 20 mg], din=02273357, upc=062600388926, image=null, size=80.0, left=52.0, unit=tablets, expiry=2027-02-05, lot=K23A17, lowAt=10.0, notes=, createdAt=1795547845110, updatedAt=1798917445110, quietSoon=0, quietExpired=0, quietLow=0, codes=, otherNames=, gone=0, apart=0.0, most=0.0, directions=), product=null, listed=null, first=false, codes=[], otherGtins=[], picture=null, lookingUp=false, productNote=null, din=02273357, drug=null, lookingUpDin=false, dinNote=null, expiry=null, expiryText=null, lot=null, lotFromBarcode=false, lotTyped=false, lotAsk=null, expiryAsk=null, laterOfTwo=false, notExpiry=[], notLot=[], size=null, each=null, counted=null, apartAsk=null, mostRead=null, apartDone=false, apart=0.0, most=null, directions=, picked=null, view=null, failed=[], skipped=[], using=false, boxes=1, read=[], aside=false, again=null)
+tapped text "Next: the rest of the box" at 540 2086
+01-02 19:22:15.277  4905  4905 I DebugScan: askew.png reads: LOT: ? | EXP: ? || LOT: 497090 | EXP: 2028 -JA | 497090 | 2028 -JA
+01-02 19:22:15.282  4905  4905 I DebugScan: askew.png: ScanState(step=DATE, gtin=062600388926, privateLabel=false, known=MedPackage(id=seed1, name=Pepcid AC Maximum Strength, ingredients=[Famotidine 20 mg], din=02273357, upc=062600388926, image=null, size=80.0, left=52.0, unit=tablets, expiry=2027-02-05, lot=K23A17, lowAt=10.0, notes=, createdAt=1795547845110, updatedAt=1798917445110, quietSoon=0, quietExpired=0, quietLow=0, codes=, otherNames=, gone=0, apart=0.0, most=0.0, directions=), product=null, listed=null, first=false, codes=[], otherGtins=[], picture=null, lookingUp=false, productNote=null, din=02273357, drug=null, lookingUpDin=false, dinNote=null, expiry=2028-01-31, expiryText=2028-JA, lot=null, lotFromBarcode=false, lotTyped=false, lotAsk=(497090, LOT: 497090), expiryAsk=null, laterOfTwo=false, notExpiry=[], notLot=[], size=null, each=null, counted=null, apartAsk=null, mostRead=null, apartDone=false, apart=0.0, most=null, directions=, picked=null, view=InView(shape=0.8, seen={LOT=Sighting(left=0.15277778, top=0.45437038, right=0.2175926, bottom=0.47511113, problem=null), EXPIRY=Sighting(left=0.14814815, top=0.5277037, right=0.2175926, bottom=0.5528889, problem=null)}), failed=[], skipped=[], using=false, boxes=1, read=[], aside=false, again=null)
+ok: "text="497090""
+tapped text "497090" at 540 1923
+ok: "Type it as it is on the box."
+screenshot 10g-lot-edit
+tapped text "Cancel" at 291 1413
+ok: "Is this the lot number?"
+tapped text "497090" at 540 1923
+screenshot 10g2-lot-typed
+tapped text "Use this" at 826 1413
+ok: "Lot 497090A7"
+ok: "You typed it in"
+ok: "2028-01-31"
+screenshot 10g3-lot-used
+tapped desc "Close" at 84 212
+No crashes
+
+===== stats =====
+MedicRx 0.11.0 on 14 (API 34)
+Performing Streamed Install
+Success
+Starting: Intent { cmp=io.github.stephenjoy98.medicrx/.ui.MainActivity }
+Status: ok
+LaunchState: COLD
+Activity: io.github.stephenjoy98.medicrx/.ui.MainActivity
+TotalTime: 5470
+WaitTime: 5541
+Complete
+tapped desc "My stats" at 533 2221
+ok: "Nothing used yet"
+screenshot 130-stats-empty
+seeded 12 packages
+tapped desc "My stats" at 533 2221
+ok: "counted with MedicRx for"
+ok: "pods used"
+ok: "1 every 3.1 days"
+ok: "From 7 lots"
+screenshot 131-overview
+tapped text "Timeline" at 411 449
+ok: "A block is one that you used"
+ok: "Day 3"
+ok: "in use"
+ok: "Nothing noted"
+screenshot 132-timeline
+tapped text "2.8 d" at 226 1186
+ok: "Example Pod"
+ok: "Lot A1204"
+screenshot 133-block
+tapped text "Correct the time" at 336 2153
+tapped text "Next: the time" at 810 1895
+ok: "At what time?"
+tapped text "OK" at 886 1848
+ok: "Time corrected"
+screenshot 134-corrected
+tapped text "Month" at 901 597
+tapped text "Week" at 834 743
+screenshot 135-week
+tapped text "Week" at 910 597
+tapped text "Year" at 825 1121
+screenshot 136-year
+tapped text "Year" at 918 597
+tapped text "Month" at 842 869
+tapped text "How long" at 669 449
+ok: "From starting one to starting the next"
+ok: "days each"
+screenshot 137-how-long
+tapped text "Lots" at 890 449
+ok: "Lot A1204"
+ok: "Lot D7720"
+screenshot 138-lots
+tapped desc "Medicines" at 157 2221
+tapped text "Expired · 2" at 434 635
+tapped text "Example Sensor" at 406 1425
+tapped text "Discard medication" at 577 2229
+ok: "Keep it in My stats"
+screenshot 139-discard-keeping
+tapped text "Discard" at 846 1656
+ok: "Expired · 1"
+tapped desc "My stats" at 533 2221
+tapped text "Lots" at 890 449
+ok: "Lot D7720"
+screenshot 140-lot-kept
+tapped desc "Medicines" at 157 2221
+tapped text "All · 11" at 134 635
+tapped text "Example Vial" at 375 1572
+tapped desc "More" at 1006 212
+tapped text "Delete" at 957 359
+tapped text "Keep it in My stats" at 427 1232
+ok: "and its history"
+screenshot 141-delete-all-of-it
+tapped text "Delete" at 856 1530
+tapped desc "My stats" at 533 2221
+tapped text "Lots" at 890 449
+ok: "Lot D7720"
+ok: not "Lot B3318"
+screenshot 142-lots-dark
+tapped text "Timeline" at 411 449
+screenshot 143-timeline-dark
+tapped text "Overview" at 154 449
+screenshot 144-overview-dark
+tapped text "How long" at 669 449
+screenshot 145-how-long-dark
+No crashes
+
+===== together =====
+MedicRx 0.11.0 on 14 (API 34)
+Performing Streamed Install
+Success
+Starting: Intent { cmp=io.github.stephenjoy98.medicrx/.ui.MainActivity }
+Status: ok
+LaunchState: COLD
+Activity: io.github.stephenjoy98.medicrx/.ui.MainActivity
+TotalTime: 6201
+WaitTime: 6302
+Complete
+tapped desc "Settings" at 722 2221
+tapped text "Localization" at 298 1983
+ok: "Same in all my apps"
+ok: "No other app here shares yet"
+screenshot 110-alone
+installed the second app
+ok: "Twin has nothing chosen"
+ok: "With MedicRx"
+ok: "With Twin"
+screenshot 111-with-twin
+tapped text "Date format" at 295 629
+tapped text "31 January, 2028" at 378 996
+ok: "Twin has d MMMM, yyyy"
+screenshot 112-twin-took-it
+ok: "Twin has yyyy, MMM dd"
+ok: "2028, Jan 31"
+screenshot 113-medicrx-took-it
+ok: "Twin has rubbish"
+ok: "2028, Jan 31"
+tapped text "Same in all my apps" at 376 835
+ok: "Only in MedicRx"
+screenshot 114-off
+ok: "Switched off in the others"
+ok: "2028, Jan 31"
+tapped text "Date format" at 295 629
+tapped text "31 Jan, 2028" at 336 1407
+ok: "Twin has MMM dd, yyyy"
+tapped text "Same in all my apps" at 376 835
+ok: "Jan 31, 2028"
+ok: "With Twin"
+ok: "Only in Twin"
+ok: "Switched off in the others"
+removed the second app
+ok: "Dates as Jan 31, 2028"
+ok: "Twin has MMM dd, yyyy"
+screenshot 115-installed-later
+installed the last release, 0.10.0
+tapped desc "Settings" at 722 2221
+tapped text "Localization" at 298 1983
+tapped text "Date format" at 295 629
+tapped text "2028, January 31" at 379 1133
+tapped text "Same in all my apps" at 376 835
+ok: "Only in MedicRx"
+screenshot 116-last-release
+updated to 0.11.0
+screenshot 117-whats-new
+tapped text "Got it" at 786 2211
+tapped desc "Settings" at 722 2221
+tapped text "Localization" at 298 1983
+ok: "2028, January 31"
+ok: "Only in MedicRx"
+ok: not "NEW"
+screenshot 118-after-the-update
+No crashes
