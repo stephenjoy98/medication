@@ -179,7 +179,9 @@ object Backup {
                     val from = FirestoreStore().also { old = it }
                     drive.use(writing = true) { folder ->
                         val to = DriveStore(OnePerson(folder))
-                        copied = BackupSync.copy(from, to, Prefs.pendingDeletes, picturesNow(app)) { progress(it * 0.9f) }
+                        // Another phone of theirs may have finished a move meanwhile: then it's a backup, not leftovers.
+                        val leftovers = folder.files().none { it.name == DriveBackup.MOVED }
+                        copied = BackupSync.copy(from, to, Prefs.pendingDeletes, picturesNow(app), leftovers) { progress(it * 0.9f) }
                         // Their text as it is now: somebody may take a tablet while this goes on, and the check compares.
                         mine = mine().map { m -> m.text().let { text -> Mine(m.pack, { text }, m.picture) } }
                         BackupSync.send(to, mine, emptySet(), Prefs.backupPictures.value, picturesNow(app))

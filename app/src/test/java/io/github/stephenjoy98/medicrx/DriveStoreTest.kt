@@ -195,6 +195,36 @@ class DriveStoreTest {
         assertEquals(6, folder.all.size)
     }
 
+    @Test fun `what was deleted or changed after a move that failed doesn't come back with the next`() = runBlocking {
+        val old = Old()
+        old.add(pack("a", 5, "a-1.jpg")); old.pictures["a-1.jpg"] = photo
+        old.add(pack("b", 5)); old.add(pack("c", 5))
+        folder.stopAfter = 3 // c isn't there yet.
+        wrong { move(old) }
+        // Backups went on in the old place meanwhile.
+        old.packages.remove("a"); old.add(pack("b", 8))
+        folder.stopAfter = Int.MAX_VALUE
+        val copied = BackupSync.copy(old, DriveStore(folder), emptySet(), true, leftovers = true)
+        BackupSync.check(old, DriveStore(folder), copied, emptyList())
+        assertEquals(mapOf("b" to 8L, "c" to 5L), held().mapValues { it.value.updatedAt })
+        assertEquals(listOf("package-b.json", "package-c.json"), folder.names)
+    }
+
+    @Test fun `what another phone has moved meanwhile stays`() = runBlocking {
+        send(mine(pack("theirs", 5)))
+        val old = Old()
+        old.add(pack("a", 5))
+        move(old)
+        assertEquals(setOf("a", "theirs"), held().keys)
+    }
+
+    @Test fun `in an empty folder everything is written again`() = runBlocking {
+        val all = arrayOf(mine(pack("a", 5, "a-1.jpg")), mine(pack("b", 5)))
+        send(*all)
+        folder.all.clear() // Deleted, by them or by Google, or somebody else's Drive.
+        assertEquals(2 to 1, send(*all).run { packages to pictures })
+    }
+
     @Test fun `it never takes away a picture that's in Drive already`() = runBlocking {
         send(mine(pack("a", 5, "a-1.jpg")))
         val old = Old()

@@ -89,11 +89,13 @@ object BackupSync {
 
     /**
      * Copies everything [from] the old backup that [to] doesn't have as new, leaving out [deleted]; [from] isn't touched. What an earlier copy that was cut off
-     * has done isn't done again. [picturesNow] false (the phone isn't on Wi-Fi, and pictures wait for that) makes it fail if there are any to copy: without them the move wouldn't be whole.
+     * has done isn't done again. [leftovers]: what [to] holds is only from such a copy, as no move was ever finished. The old backup went on since, so what was deleted from it goes
+     * from [to] too, or it would come back. [picturesNow] false (the phone isn't on Wi-Fi, and pictures wait for that) makes it fail if there are any to copy: without them the move wouldn't be whole.
      */
-    suspend fun copy(from: BackupStore, to: BackupStore, deleted: Set<String>, picturesNow: Boolean, progress: (Float) -> Unit = {}): Copied {
+    suspend fun copy(from: BackupStore, to: BackupStore, deleted: Set<String>, picturesNow: Boolean, leftovers: Boolean = false, progress: (Float) -> Unit = {}): Copied {
         val all = from.held().filterKeys { it !in deleted }
         val there = to.held()
+        if (leftovers) for (id in there.keys - all.keys) to.delete(id)
         val pictures = mutableMapOf<String, Pair<String, String>>()
         all.entries.forEachIndexed { i, (id, h) ->
             val has = there[id]
