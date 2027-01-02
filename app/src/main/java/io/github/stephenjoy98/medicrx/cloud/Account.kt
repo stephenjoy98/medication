@@ -33,8 +33,12 @@ object Account {
             .setLocalCacheSettings(MemoryCacheSettings.newBuilder().build())
             .build()
         _user.value = FirebaseGate.auth.currentUser
+        // Where this account's backup is: app-common's DriveBackup keeps it per account.
+        Backup.init(context)
+        Backup.drive.account(FirebaseGate.auth.currentUser?.uid)
         FirebaseGate.auth.addAuthStateListener {
             _user.value = it.currentUser
+            Backup.drive.account(it.currentUser?.uid)
             if (it.currentUser != null) Names.signedIn() else Names.forget()
         }
     }

@@ -15,7 +15,7 @@ Material Round icons from app-common, M3 Expressive springs, haptics, the settin
   reminder; no model names in commits or code.
 - Package `io.github.stephenjoy98.medicrx`, single `app` module, APK `medicrx-X.Y.Z.apk`. Toolchain as the other apps, plus KSP
   2.2.21-2.0.5, Room 2.8.4, CameraX 1.5.3, ML Kit bundled models.
-- Version only in `gradle.properties` → `appVersion` (currently **0.10.0**), with a CHANGELOG entry.
+- Version only in `gradle.properties` → `appVersion` (currently **0.11.0**), with a CHANGELOG entry.
 - Signing: `app/signing/dev.keystore` (pkcs12, alias `dev`, password `medicrxdev`), debug and release. SHA-1
   `26:D9:78:36:7C:75:E9:C9:4B:F2:AA:84:60:A1:4E:C8:3C:B1:08:C0`, SHA-256
   `BF:F9:0F:94:73:6C:67:CE:EA:B1:A1:B4:E7:06:E4:A9:CB:F6:0F:02:CD:D8:99:6F:8C:56:90:01:23:F3:8B:A0`.
@@ -178,6 +178,11 @@ app-common's `docs/ROLLOUT.md`; every app's version is in `python3 -I app-common
   `history-mockup.png` (`mock_history.py`), **approved** the same day. Health Canada's database has no dosing at all; openFDA has US labels as text, which differ from Canadian boxes (Tylenol: every 6 hours there,
   4 to 6 here) and which it says not to rely on for care. So the time between two comes from the person's own box, confirmed by them: never fill it in from a database, and never suggest an amount. Mine, approved with it: the most
   in 24 hours, and the same-ingredient question. Not as drawn: the scanner doesn't put green boxes round the directions.
+- **0.11.0 the backup in the person's own Google Drive** (user, 2027-01-02, in the leader's chat: "Yes, merge it and have the three chats build it"): app-common's `drive/` and its
+  `docs/design/google-drive-backup.png`, after Waypoint 1.24.0. Merged for a beta with their yes the same day; the Drive API and the scope are on in the Firebase project. Only the private
+  backup moves; the shared list, usernames and `firestore.rules` stay. Medicines are health information: never a name, barcode or note in a Drive file name, property or log. Mine: a tile says that
+  products you checked stay in the shared list, as `DrivePart.shared` says "Shared with friends" and wants a size; a folder that Google emptied is filled from the old backup first.
+  "Can you make this switch automatic without user input?" (user, same day, in Waypoint's chat): app-common b14ff1d. Signing in on Suggest a change is only for sharing, so it doesn't ask for Drive.
 
 ## Gotchas
 
@@ -187,7 +192,7 @@ app-common's `docs/ROLLOUT.md`; every app's version is in `python3 -I app-common
 ## Working here
 
 - Android SDK in `/opt/android-sdk` (cmdline-tools, platform 36, build-tools 35 and 36); `local.properties` has `sdk.dir`.
-- No emulator locally: CI's suites (scan, boxes, several, stamps, medicines, stats, history, app, backup, shared, together, names, camera) put pictures on `ci-screenshots`; look at them before saying it works.
+- No emulator locally: CI's suites (scan, boxes, several, stamps, medicines, stats, history, app, backup, drive, shared, together, names, camera) put pictures on `ci-screenshots`; look at them before saying it works.
   `camera` has the only emulator with a camera. Boxes to "scan" are in `tools/smoke` (made by `make_boxes.py`); `seed.py` fills the database: keep it in step with the schema.
 - Chat updates start with a bar of 20 blocks in backticks (not 16, as older notes in other apps say), with times in the user's own
   time zone (user, 2026-12-28): app-common's CLAUDE.md, `TZ=America/Vancouver python3 -I app-common/tools/ci_progress.py`.

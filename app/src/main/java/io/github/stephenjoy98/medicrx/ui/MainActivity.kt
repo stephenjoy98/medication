@@ -156,6 +156,7 @@ class MainActivity : ComponentActivity() {
             MedicRxTheme {
                 Surface(color = MaterialTheme.colorScheme.background, modifier = Modifier.fillMaxSize()) {
                     App(requested.value) { requested.value = null }
+                    AskDrive()
                     // The winter theme's snow falls in front of everything (app-common; off outside December to February).
                     io.github.stephenjoy98.common.winter.Snowfall()
                 }

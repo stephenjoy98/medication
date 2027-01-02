@@ -13,7 +13,8 @@ app/src/main/java/io/github/stephenjoy98/medicrx/
 │                   Kind (the drawn icons), PackageJson (a package as text, for the backup),
 │                   Group (packages of one product), Stats (what My stats shows, worked out from the uses),
 │                   Spacing (what's too soon)
-├── cloud/          FirebaseGate (is it set up?), Account (Google sign-in), Backup (Firestore), SyncWorker (by itself),
+├── cloud/          FirebaseGate (is it set up?), Account (Google sign-in), Backup (backing up, restoring, moving), BackupStore (a place for it, and
+│                   what goes where), DriveStore and FirestoreStore (the two places), DriveAccess (Google's permission), SyncWorker (by itself),
 │                   SharedList (the products everyone shares), ShareWorker (sends to it), Names (the username)
 ├── remind/         Reminders (what's due, notifications), ReminderWorker, LaterReceiver
 ├── data/           Prefs (settings)
@@ -142,17 +143,32 @@ either one's own rule reaches. The marks in History are worked out from the time
 
 ## Backup
 
-Optional: only in a build with `app/google-services.json`, and only once signed in. Firestore, all under `users/{uid}`, which
-`firestore.rules` opens to that person alone:
+Optional: only in a build with `app/google-services.json`, and only once signed in. Since 0.11.0 it's in the person's own Google Drive; app-common's `DriveBackup` knows where
+somebody's is (`find()`): `DRIVE`, `OLD` (Firestore, from before, and it goes on there until they move it), or `NOWHERE` (new, and Drive isn't allowed yet: nothing is backed up). What goes
+where is decided by `BackupSync`, which only knows `BackupStore`s, so `DriveStoreTest` tries it all in memory.
+
+**Drive** (`DriveStore`), the app's hidden folder, scope `drive.appdata` only:
+
+- `package-<id>.json`: the package with its history (`PackageJson`), with the properties `u` when it last changed, `p` its picture, `g` "1" for a discarded one.
+- `picture-<name>`, with the property `r`, its package. Drive's own MD5 is compared instead of reading pictures back.
+- `moved` is app-common's. That and any name it doesn't know are left alone. Two files of one name can happen: the newest counts, the others go when it's next written.
+- **Names and properties never say anything about a medicine**: they're random ids and times. Nothing of it is logged either.
+
+**The move** (`Backup.move`) starts from the Backup page, after a yes to Google's question right after signing in (`AskDrive`; not when signing in only to share), or by itself after a
+backup to Firestore when Google lets the app in already (`mayMoveQuietly`): everything in Firestore that Drive doesn't have as new, then what's newer on the phone, then all of it read back and compared. Only then does `DriveBackup` switch
+over. Firestore isn't touched; "Delete the old backup…" (`deleteOld`) empties `packages` and `files`, never the shared list. It can be cut off and started again: without the `moved` marker, what's in Drive is only left over, and what was deleted from Firestore since goes there too. Without Wi-Fi it stops if
+pictures have to wait for that. If Google has deleted the folder (access taken away) and the old backup is still there, the next backup puts that back first, as the phone may have less.
+
+**Firestore** (`FirestoreStore`), all under `users/{uid}`, which `firestore.rules` opens to that person alone:
 
 - `packages/{id}`: `j` the package with its history (`PackageJson`), `u` when it last changed, `p` the picture the backup has, `b` its size, `g` true for one that's discarded and only
   kept for My stats. Versions before 0.9.0 don't know `gone` and would restore those as packages.
 - `files/{picture}__{n}`: pictures in parts of up to 900 KB, since a document can be 1 MiB at most and Cloud Storage isn't free.
 
-`Backup.backUp` reads `packages` and sends what's newer here; a picture goes before its package, and an old one is removed last.
+`Backup.backUp` reads what there is and sends what's newer here; a picture goes before its package, and an old one is removed last.
 Packages deleted here are remembered (`Prefs.pendingDeletes`) and deleted there next time. It's a backup, not a sync: what's
 newer in the cloud only comes here by restoring, and `Meds.deleteAll` doesn't touch the cloud. `SyncWorker` runs at the chosen frequency, 20 s
-after a change, and when the app opens. Reading is always from the server, as Firestore's cache may be empty without a connection.
+after a change, and when the app opens, and doesn't try again when Drive is full or not allowed (`DriveProblem`). Reading is always from the server, as Firestore's cache may be empty without a connection.
 
 ## The shared list
 
@@ -211,8 +227,8 @@ also updates from the last release, to see that the choices stay.
 ## Tests
 
 `./gradlew testDebugUnitTest` covers barcodes, print, the services' answers, marks and reminders. CI
-(`.github/workflows/android.yml`, app-common's `docs/CI.md`) runs thirteen smoke test suites on emulators (scan, boxes, several, stamps, medicines, stats, history, app, backup, shared, together, names, camera) and
+(`.github/workflows/android.yml`, app-common's `docs/CI.md`) runs fourteen smoke test suites on emulators (scan, boxes, several, stamps, medicines, stats, history, app, backup, drive, shared, together, names, camera) and
 puts their pictures on the `ci-screenshots` branch. The smoke test asks UPCitemdb about one ordinary
-product, and `tools/fake_health_canada.py` in place of Health Canada, Google Images and GitHub's releases, whose first answer there is an error on purpose. It also stands in for the usernames service (`TestFirebase` sets the address), so no test writes to the real one. The backup, shared and names suites use
+product, and `tools/fake_health_canada.py` in place of Health Canada, Google Images and GitHub's releases, whose first answer there is an error on purpose. It also stands in for the usernames service (`TestFirebase` sets the address), so no test writes to the real one. The suite `drive` has `tools/fake_drive.py` in place of Google Drive, which can be full, slow, broken or not allowed. The backup, drive, shared and names suites use
 Firebase's local emulators with the real `firestore.rules`, never the real project, and the others leave the shared list out (`no_list`): sign-in with a real Google account can only be tried by hand.
 `tools/check_firebase.py` checks in CI that the secret fits this app, without printing any of it.

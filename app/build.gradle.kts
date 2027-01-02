@@ -138,6 +138,8 @@ dependencies {
     implementation("com.google.firebase:firebase-firestore")
     implementation("androidx.credentials:credentials:1.5.0")
     implementation("androidx.credentials:credentials-play-services-auth:1.5.0")
+    // The token for the app's own folder in the person's Google Drive (setAccount and clearToken need 21.4.0).
+    implementation("com.google.android.gms:play-services-auth:21.4.0")
     implementation("com.google.android.libraries.identity.googleid:googleid:1.1.1")
 
     // Firestore brings Guava, but only for running; CameraX's code needs a class of it to compile, so it's named here.

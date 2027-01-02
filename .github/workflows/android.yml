@@ -171,7 +171,7 @@ jobs:
 
   # Installs the debug APK on an Android emulator, taps through the main screens and saves screenshots, a
   # screen recording and the logs (tools/emulator-smoke.sh). The smoke test is cut into suites that run at the same
-  # time, each on its own emulator: scan, medicines, app, backup, shared, together, names, camera.
+  # time, each on its own emulator: scan, medicines, app, backup, drive, shared, together, names, camera.
   # Runs on work branches (every pull request's head) only: a merge to main brings the same code the pull request
   # already ran, so main just builds and publishes.
   emulator:
@@ -182,7 +182,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        suite: [scan, boxes, several, stamps, medicines, stats, history, app, backup, shared, together, names, camera]
+        suite: [scan, boxes, several, stamps, medicines, stats, history, app, backup, drive, shared, together, names, camera]
     name: emulator (${{ matrix.suite }})
     steps:
       - uses: actions/checkout@v5
@@ -253,7 +253,7 @@ jobs:
 
       # A Firebase of its own for the backup and the shared list, with the real firestore.rules and nothing of the real project.
       - name: Start the Firebase emulators
-        if: matrix.suite == 'backup' || matrix.suite == 'shared' || matrix.suite == 'names'
+        if: matrix.suite == 'backup' || matrix.suite == 'drive' || matrix.suite == 'shared' || matrix.suite == 'names'
         run: |
           export JAVA_HOME="$JAVA_HOME_21_X64" PATH="$JAVA_HOME_21_X64/bin:$PATH"
           nohup npx --yes firebase-tools@14 emulators:start --only auth,firestore --project demo-medicrx > firebase.log 2>&1 &

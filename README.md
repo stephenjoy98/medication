@@ -38,8 +38,8 @@ It counts packages. It doesn't say what to take, how much or when: for that, rea
   lock screen unless you allow them.
 - **Discard** what has expired with one red button, after it asks. What you used of it can stay in My stats.
 - **A picture for each package**: a photo, one found on Google Images, or one of 12 drawn icons in any colour.
-- **Backup** (optional): sign in with Google and your packages, history and pictures are backed up, by hand or by
-  themselves, and can be restored on a new phone.
+- **Backup** (optional): sign in with Google and your packages, history and pictures are backed up to a folder in your own Google Drive that only
+  MedicRx can open, by hand or by themselves, and can be restored on a new phone. Google asks you once, right after you sign in; a backup from before 0.11.0 then moves there by itself.
 - **Type it in** without the camera, with notes.
 - **Dates your way**: 2028-01-31, or one of five others in Settings → Localization. My other apps on the same phone take over your choice, as
   soon as they can do this too; one switch turns that off.
@@ -66,9 +66,11 @@ Your medicines stay on your phone. These are the only things that leave it:
 - **Your username, if you make one**, and the barcode numbers of the products you put it on. They're kept by my own
   [usernames service](https://github.com/stephenjoy98/app-common/tree/main/server), with your Google account's id scrambled, never your email or real name. MedicRx doesn't show names
   to people who scan a product, and the service no longer tells anyone who asks it (0.5.0 did show them). Whoever runs the service can see in its database which products a username is on. While you're signed in, the app asks the service if you have a username.
-- **Your backup, only if you sign in**: your packages with their history, notes and pictures, kept in this app's Google Firebase
-  project under your account. Its [rules](firestore.rules) let nobody else's account read it. It isn't end-to-end encrypted, so whoever runs the
-  project could technically see it. Signed out, nothing is backed up.
+- **Your backup, only if you sign in and allow it**: your packages with their history, notes and pictures, kept in your own Google Drive, in a hidden folder
+  that only MedicRx can open. It asks Google for that folder alone and can't see your other files; the room it takes is yours. Names of medicines and barcodes are only ever
+  inside the files, not in their names. Google can technically read what's in your Drive; I can't. Signed out, nothing is backed up.
+- **A backup from before 0.11.0** is in this app's Google Firebase project under your account, until you move it to Drive and delete the old one on the Backup page. Its
+  [rules](firestore.rules) let nobody else's account read it. It isn't end-to-end encrypted, so whoever runs the project could technically see it.
 - Any app on the phone can read which date format you chose, unless "Same in all my apps" is off. It stays on the phone.
 - Checks for updates, and the list of my other apps, from GitHub.
 
@@ -94,7 +96,8 @@ JDK 17 and the Android SDK (platform 36). No API keys are needed.
 Sign-in, backup and the shared list need a Firebase project of your own; without one the app builds and says so on the Backup page. Add an
 Android app `io.github.stephenjoy98.medicrx` with your signing key's SHA-1, turn on Authentication → Google, create a Firestore
 database, publish [`firestore.rules`](firestore.rules), and save the downloaded `google-services.json` in `app/` (git ignores
-it) or, for CI, as the repository secret `GOOGLE_SERVICES_JSON`.
+it) or, for CI, as the repository secret `GOOGLE_SERVICES_JSON`. For backups, also switch on the Google Drive API in the same Google Cloud project and
+add the scope `https://www.googleapis.com/auth/drive.appdata` to its consent screen.
 
 - [How it fits together](docs/ARCHITECTURE.md)
 - [Contributing](CONTRIBUTING.md)

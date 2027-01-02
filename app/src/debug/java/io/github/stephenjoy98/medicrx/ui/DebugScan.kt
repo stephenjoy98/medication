@@ -33,7 +33,7 @@ import io.github.stephenjoy98.medicrx.scan.ScanStep
  * `--es releases <url>` looks for updates there instead of on GitHub, and
  * `--ez no_list true` leaves the shared product list out, and
  * `--es bench <folder>` reads every picture in that folder and logs what would be shown (tools/bench; `--ez without_stamps true`: with the text reader alone), and
- * `--ez sign_in true` signs in to the test's own Firebase (see [TestFirebase]).
+ * `--ez sign_in true` signs in to the test's own Firebase (see [TestFirebase]), with `--ez ask_drive true` as on the app's own pages: Google's question comes next.
  */
 object DebugScan {
     /** Reads [all] one after the other, up to six times each, and logs what the app would show and how long each picture took. */
@@ -61,7 +61,7 @@ object DebugScan {
     fun handle(context: Context, intent: Intent) {
         val app = context.applicationContext
         if (intent.getBooleanExtra("remind", false)) CoroutineScope(Dispatchers.IO).launch { Reminders.checkAll(app) }
-        if (intent.getBooleanExtra("sign_in", false)) CoroutineScope(Dispatchers.IO).launch { runCatching { TestFirebase.signIn() }.onFailure { Log.w("DebugScan", "sign-in: $it") } }
+        if (intent.getBooleanExtra("sign_in", false)) CoroutineScope(Dispatchers.IO).launch { runCatching { TestFirebase.signIn(intent.getBooleanExtra("ask_drive", false)) }.onFailure { Log.w("DebugScan", "sign-in: $it") } }
         if (intent.getBooleanExtra("no_list", false)) SharedList.off = true
         intent.getStringExtra("drug_api")?.let { HealthCanada.api = it }
         intent.getStringExtra("image_search")?.let { ImageSearch.api = it }

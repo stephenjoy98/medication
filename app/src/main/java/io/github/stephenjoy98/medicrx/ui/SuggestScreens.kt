@@ -176,7 +176,7 @@ fun SuggestScreen(id: String, onBack: () -> Unit, open: (Page) -> Unit) {
             Row(Modifier.padding(18.dp), verticalAlignment = Alignment.CenterVertically) { Product(p, listed, if (answer is Answer.Failed) "The MedicRx list can't be reached now" else null) }
         }
         if (!signedIn) {
-            SettingsGroup("Sign in first") { tile { MedicRxSignIn(snackbar) } }
+            SettingsGroup("Sign in first") { tile { MedicRxSignIn(snackbar, toShare = true) } }
             Text("So each person counts once. Your name isn't shown.", style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant, modifier = Modifier.padding(horizontal = 28.dp, vertical = 12.dp))
         } else {
             SettingsGroup("What changed?") {

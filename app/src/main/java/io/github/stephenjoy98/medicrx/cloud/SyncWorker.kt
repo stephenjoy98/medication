@@ -11,6 +11,7 @@ import androidx.work.PeriodicWorkRequestBuilder
 import androidx.work.WorkManager
 import androidx.work.WorkerParameters
 import androidx.work.workDataOf
+import io.github.stephenjoy98.common.drive.DriveProblem
 import io.github.stephenjoy98.medicrx.data.Prefs
 import kotlinx.coroutines.CancellationException
 import java.util.concurrent.TimeUnit
@@ -25,9 +26,14 @@ class SyncWorker(context: Context, params: WorkerParameters) : CoroutineWorker(c
         return try {
             val dueAfter = inputData.getLong(KEY_DUE_AFTER, Prefs.backupEveryHours.value * 3_600_000L * 9 / 10)
             if (System.currentTimeMillis() - Prefs.lastBackup.value >= dueAfter) Backup.backUp(applicationContext)
+            // It may have started the move.
+            Backup.drive.awaitMove()
             Result.success()
         } catch (e: CancellationException) {
             throw e
+        } catch (e: DriveProblem) {
+            // Storage full, Drive not allowed or not set up: trying again doesn't mend it. The Backup page says why.
+            Result.success()
         } catch (e: Exception) {
             if (runAttemptCount < 3) Result.retry() else Result.failure()
         }
