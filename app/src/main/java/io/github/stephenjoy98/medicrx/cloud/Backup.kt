@@ -76,7 +76,7 @@ object Backup {
 
     /** Whether pictures may be sent now (the "Only on Wi-Fi" setting). */
     private fun picturesNow(context: Context): Boolean =
-        !(Prefs.backupWifiOnly.value && context.getSystemService(ConnectivityManager::class.java).isActiveNetworkMetered)
+        !(Prefs.backupPictures.value && Prefs.backupWifiOnly.value && context.getSystemService(ConnectivityManager::class.java).isActiveNetworkMetered)
 
     private suspend fun mine(): List<Mine> = Meds.dao.listAll().map { p ->
         Mine(p, { PackageJson.write(p, Meds.dao.usesOf(p.id)) }) { Meds.picture(p)?.takeIf { it.exists() }?.readBytes() }
@@ -86,7 +86,20 @@ object Backup {
         BackupSync.send(to, mine(), deleted, Prefs.backupPictures.value, picturesNow(context))
 
     /** Sends what changed since the last time, and removes what was deleted here. */
-    suspend fun backUp(context: Context): Summary = run {
+    suspend fun backUp(context: Context): Summary {
+        val did = send(context)
+        // Google may let the app into Drive already: a yes on another phone, or a move that was cut off. Then it moves by itself.
+        if (!did.needsDrive && picturesNow(context) && drive.mayMoveQuietly()) move(context)
+        return did
+    }
+
+    /** Right after Google's yes: an old backup moves, and somebody new backs up to Drive from now on. Pictures that wait for Wi-Fi hold the move back until a later backup. */
+    suspend fun afterAllowed(context: Context) {
+        drive.afterAllowed { if (picturesNow(context)) move(context) }
+        SyncWorker.runNow(context, changed = true)
+    }
+
+    private suspend fun send(context: Context): Summary = run {
         val gone = Prefs.pendingDeletes
         val did = when (drive.find()) {
             Place.OLD -> send(context, FirestoreStore(), gone)

@@ -26,6 +26,8 @@ class SyncWorker(context: Context, params: WorkerParameters) : CoroutineWorker(c
         return try {
             val dueAfter = inputData.getLong(KEY_DUE_AFTER, Prefs.backupEveryHours.value * 3_600_000L * 9 / 10)
             if (System.currentTimeMillis() - Prefs.lastBackup.value >= dueAfter) Backup.backUp(applicationContext)
+            // It may have started the move.
+            Backup.drive.awaitMove()
             Result.success()
         } catch (e: CancellationException) {
             throw e

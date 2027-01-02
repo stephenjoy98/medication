@@ -154,7 +154,8 @@ where is decided by `BackupSync`, which only knows `BackupStore`s, so `DriveStor
 - `moved` is app-common's. That and any name it doesn't know are left alone. Two files of one name can happen: the newest counts, the others go when it's next written.
 - **Names and properties never say anything about a medicine**: they're random ids and times. Nothing of it is logged either.
 
-**The move** (`Backup.move`): everything in Firestore that Drive doesn't have as new, then what's newer on the phone, then all of it read back and compared. Only then does `DriveBackup` switch
+**The move** (`Backup.move`) starts from the Backup page, after a yes to Google's question right after signing in (`AskDrive`; not when signing in only to share), or by itself after a
+backup to Firestore when Google lets the app in already (`mayMoveQuietly`): everything in Firestore that Drive doesn't have as new, then what's newer on the phone, then all of it read back and compared. Only then does `DriveBackup` switch
 over. Firestore isn't touched; "Delete the old backup…" (`deleteOld`) empties `packages` and `files`, never the shared list. It can be cut off and started again. Without Wi-Fi it stops if
 pictures have to wait for that. If Google has deleted the folder (access taken away) and the old backup is still there, the next backup puts that back first, as the phone may have less.
 

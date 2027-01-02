@@ -182,6 +182,7 @@ app-common's `docs/ROLLOUT.md`; every app's version is in `python3 -I app-common
   `docs/design/google-drive-backup.png`, after Waypoint 1.24.0. **A draft: the user decides when it's merged**, after switching on the Drive API and the scope in the Firebase project. Only the private
   backup moves; the shared list, usernames and `firestore.rules` stay. Medicines are health information: never a name, barcode or note in a Drive file name, property or log. Mine: a tile says that
   products you checked stay in the shared list, as `DrivePart.shared` says "Shared with friends" and wants a size; a folder that Google emptied is filled from the old backup first.
+  "Can you make this switch automatic without user input?" (user, same day, in Waypoint's chat): app-common b14ff1d. Signing in on Suggest a change is only for sharing, so it doesn't ask for Drive.
 
 ## Gotchas
 

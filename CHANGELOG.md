@@ -8,8 +8,8 @@ Everything that changes in MedicRx, newest first. The format follows
 
 ### Added
 
-- **Your backup in your own Google Drive**: on the Backup page, "Move to Drive" copies your backup to a folder in your Google storage that only MedicRx can open, and checks
-  the copy. MedicRx can't see your other files there. The old backup stays where it is, and keeps working, until you move it and then delete it yourself. New backups go to Drive.
+- **Your backup in your own Google Drive**: a folder in your Google storage that only MedicRx can open. MedicRx can't see your other files there. Google asks you once, right after
+  you sign in or when you tap "Move to Drive" on the Backup page. Then your backup moves by itself, and the copy is checked. The old one stays until you delete it.
 - The Backup page shows how much room you have left at Google, and says so when your storage is full or Drive isn't allowed any more.
 
 ### Changed

@@ -1677,6 +1677,26 @@ suite_drive() {
     drive_has moved 1
     cloud_has packages 0
     shot 152-drive-first 1
+
+    # Somebody on a new phone with an old backup: signing in, and a yes to Google's question, and it moves by itself. Nothing is put on the phone unasked.
+    fake_drive forbid > /dev/null
+    put_doc users/tester/packages/old "{\"j\":{\"stringValue\":\"$old\"},\"u\":{\"integerValue\":\"3\"},\"b\":{\"integerValue\":\"0\"}}"
+    adb shell pm clear "$PKG" > /dev/null
+    adb shell pm grant "$PKG" android.permission.POST_NOTIFICATIONS
+    adb shell am start -W -n "$PKG/.ui.MainActivity" > /dev/null
+    sleep 5
+    adb shell "run-as $PKG sh -c 'mkdir -p files; touch files/test-firebase'"
+    adb shell am force-stop "$PKG"
+    adb shell am start -W -n "$PKG/.ui.MainActivity" --ez sign_in true --ez ask_drive true > /dev/null
+    drive_has moved 1
+    drive_has package 1
+    cloud_has packages 1
+    tap desc "Settings"
+    tap text "Test Person"
+    tap text "Backup"
+    expect "Backing up to your Google Drive"
+    expect "1 package"
+    shot 153-drive-by-itself 1
 }
 
 # Suite shared: the shared product list, in a Firebase of the test's own: found in it, corrected, first to scan, suggesting, agreeing.

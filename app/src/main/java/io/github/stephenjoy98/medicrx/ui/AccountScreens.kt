@@ -16,6 +16,7 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.platform.LocalContext
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
+import io.github.stephenjoy98.common.drive.AskDriveAfterSignIn
 import io.github.stephenjoy98.common.drive.DriveBackup
 import io.github.stephenjoy98.common.haptics.*
 import io.github.stephenjoy98.common.names.*
@@ -39,14 +40,24 @@ import java.io.IOException
 
 internal fun packages(n: Int) = if (n == 1) "1 package" else "$n packages"
 
-/** Signing in with Google, the same row wherever it's offered. */
+/** Signing in with Google, the same row wherever it's offered. [toShare]: only to add to the shared list, so Google isn't asked about Drive; the Backup page does that. */
 @Composable
-fun MedicRxSignIn(snackbar: SnackbarHostState, onSignedIn: () -> Unit = {}) {
+fun MedicRxSignIn(snackbar: SnackbarHostState, toShare: Boolean = false, onSignedIn: () -> Unit = {}) {
     val context = LocalContext.current
-    SignInRow(remember { FirebaseGate.isConfigured(context) }, "Back up, and add to the shared list", snackbar, { Account.signIn(it) }) {
+    SignInRow(remember { FirebaseGate.isConfigured(context) }, if (toShare) "To add to the shared list" else "Back up, and add to the shared list", snackbar, { Account.signIn(it) }) {
+        if (!toShare) Account.user.value?.uid?.let { Backup.drive.signedIn(it) }
         SyncWorker.runNow(context, changed = true)
         onSignedIn()
     }
+}
+
+/** Google's question for Drive, right after signing in. At the activity's root, as the page somebody signed in on may be gone by then. "No" leaves it to the Backup page. */
+@Composable
+fun AskDrive() {
+    val context = LocalContext.current
+    if (!remember { FirebaseGate.isConfigured(context) }) return
+    val scope = rememberCoroutineScope()
+    AskDriveAfterSignIn(Backup.drive, DriveAccess.rememberAsk(onAllowed = { scope.launch { Backup.afterAllowed(context) } }, onError = {}))
 }
 
 /** The account: who's signed in, and all that comes with it. app-common's page, the same in every app. */

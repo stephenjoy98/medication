@@ -39,7 +39,7 @@ It counts packages. It doesn't say what to take, how much or when: for that, rea
 - **Discard** what has expired with one red button, after it asks. What you used of it can stay in My stats.
 - **A picture for each package**: a photo, one found on Google Images, or one of 12 drawn icons in any colour.
 - **Backup** (optional): sign in with Google and your packages, history and pictures are backed up to a folder in your own Google Drive that only
-  MedicRx can open, by hand or by themselves, and can be restored on a new phone. A backup from before 0.11.0 moves there when you say so.
+  MedicRx can open, by hand or by themselves, and can be restored on a new phone. Google asks you once, right after you sign in; a backup from before 0.11.0 then moves there by itself.
 - **Type it in** without the camera, with notes.
 - **Dates your way**: 2028-01-31, or one of five others in Settings → Localization. My other apps on the same phone take over your choice, as
   soon as they can do this too; one switch turns that off.
