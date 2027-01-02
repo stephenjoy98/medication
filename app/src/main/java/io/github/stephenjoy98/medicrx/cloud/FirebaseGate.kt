@@ -14,6 +14,10 @@ object FirebaseGate {
     /** Where the test's made-up usernames service is, with [testApp]. */
     var testNames: String? = null
 
+    /** Where the test's made-up Google Drive is, with [testApp], and what stands in for Google's question whether the app may use it. */
+    var testDrive: String? = null
+    var allowTestDrive: (suspend () -> Unit)? = null
+
     private val app: FirebaseApp get() = testApp ?: FirebaseApp.getInstance()
     val auth: FirebaseAuth get() = FirebaseAuth.getInstance(app)
     val store: FirebaseFirestore get() = FirebaseFirestore.getInstance(app)

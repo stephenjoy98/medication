@@ -4,6 +4,22 @@ Everything that changes in MedicRx, newest first. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and versions follow
 [Semantic Versioning](https://semver.org/).
 
+## [0.11.0] - 2027-01-02
+
+### Added
+
+- **Your backup in your own Google Drive**: on the Backup page, "Move to Drive" copies your backup to a folder in your Google storage that only MedicRx can open, and checks
+  the copy. MedicRx can't see your other files there. The old backup stays where it is, and keeps working, until you move it and then delete it yourself. New backups go to Drive.
+- The Backup page shows how much room you have left at Google, and says so when your storage is full or Drive isn't allowed any more.
+
+### Changed
+
+- Update MedicRx on your other phones too before you delete the old backup: older versions only know that one.
+
+### Fixed
+
+- The clock and the other icons at the top of the screen were black on black with Dark chosen in MedicRx on a phone in light mode.
+
 ## [0.10.0] - 2027-01-02
 
 ### Added

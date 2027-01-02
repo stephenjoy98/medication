@@ -1391,6 +1391,8 @@ suite_backup() {
     adb push tools/smoke/barcode.png /data/local/tmp/picture.jpg > /dev/null
     adb shell am force-stop "$PKG"
     adb shell "run-as $PKG sh -c 'mkdir -p files/pictures; cat /data/local/tmp/picture.jpg > files/pictures/seed1.jpg; touch files/test-firebase'"
+    # One package is in the old backup already, so this is somebody from before 0.11.0, who stays there until they move it (suite drive).
+    put_doc users/tester/packages/seed5 '{"j":{"stringValue":"{}"},"u":{"integerValue":"1"},"b":{"integerValue":"0"}}'
     seed seed1.jpg
     tap desc "Settings"
     expect "Sign in with Google"
@@ -1496,6 +1498,185 @@ doc_has() {
         sleep 2
     done
     note "FAILED: $1 hasn't $2: $(echo "$got" | tr -s ' ' | cut -c1-900)"; FAILED=1
+}
+
+# Asks or tells the stand-in for Google Drive.
+fake_drive() { curl -s "http://127.0.0.1:8093/$1"; }
+
+# Waits until the stand-in for Google Drive holds $2 files whose names start with $1.
+drive_has() {
+    local n try
+    for try in 1 2 3 4 5 6 7 8; do
+        n=$(fake_drive "count?$1")
+        [ "$n" = "$2" ] && break
+        sleep 2
+    done
+    if [ "$n" = "$2" ]; then note "ok: $n $1 in Drive"; else note "FAILED: ${n:-no answer} $1 in Drive, not $2"; FAILED=1; fi
+}
+
+# Scrolls to the top, and then down by $1 swipes.
+scrolled() {
+    adb shell input swipe 540 700 540 1900 200; adb shell input swipe 540 700 540 1900 200
+    for _ in $(seq "$1"); do adb shell input swipe 540 1700 540 700 300; done
+    sleep 1
+}
+
+# Suite drive: the backup moves from Firestore to the person's Google Drive, comes back from there, and what can go wrong there. Both are the test's own.
+suite_drive() {
+    local old leaked
+    curl -s -o /dev/null http://127.0.0.1:8080/ || { note "FAILED: the Firebase emulators aren't running, so the move to Drive wasn't tested"; FAILED=1; return; }
+    curl -s -o /dev/null -X DELETE 'http://127.0.0.1:8080/emulator/v1/projects/demo-medicrx/databases/(default)/documents'
+    python3 -I tools/fake_drive.py 8093 > "$OUT/drive.txt" 2>&1 &
+    FAKE=$!
+    trap 'kill "$FAKE" 2> /dev/null || true' EXIT
+    adb push tools/smoke/barcode.png /data/local/tmp/picture.jpg > /dev/null
+    adb shell am force-stop "$PKG"
+    adb shell "run-as $PKG sh -c 'mkdir -p files/pictures; cat /data/local/tmp/picture.jpg > files/pictures/seed1.jpg; touch files/test-firebase'"
+    # As a version from before database version 4 wrote it, and not on this phone.
+    old='{\"id\":\"old\",\"name\":\"Example Older\",\"ingredients\":[],\"din\":\"\",\"upc\":\"\",\"size\":100,\"left\":40,\"unit\":\"tablets\",\"expiry\":\"2031-05-31\",\"lot\":\"\",\"lowAt\":10,\"notes\":\"\",\"createdAt\":1,\"updatedAt\":3,\"uses\":[{\"amount\":60,\"at\":2}]}'
+    put_doc users/tester/packages/old "{\"j\":{\"stringValue\":\"$old\"},\"u\":{\"integerValue\":\"3\"},\"b\":{\"integerValue\":\"0\"}}"
+    # What everyone shares isn't part of anybody's backup.
+    put_doc products/062600388926 '{"name":{"stringValue":"Maximum Strength Pepcid AC"},"n":{"integerValue":"4"},"s":{"mapValue":{}}}'
+    seed seed1.jpg
+    adb shell am start -n "$PKG/.ui.MainActivity" --ez sign_in true > /dev/null
+    sleep 3
+    tap desc "Settings"
+    tap text "Test Person"
+    tap text "Backup"
+    expect "Move to Drive"
+    shot 140-drive-offer 1
+    tap text "Back up now"
+    cloud_has packages 7
+    drive_has package 0
+
+    # Without a connection to Drive the old backup goes on, and the move says why it didn't happen.
+    fake_drive broken > /dev/null
+    scrolled 0
+    tap text "Move to Drive"
+    expect "It wasn't moved"
+    shot 141-drive-not-moved 1
+    fake_drive allow > /dev/null
+    fake_drive slow > /dev/null
+    tap text "Try again"
+    shot 142-drive-moving 2
+    fake_drive quick > /dev/null
+    expect "Backing up to your Google Drive"
+    drive_has package 7
+    drive_has picture 1
+    drive_has moved 1
+    cloud_has packages 7
+    shot 143-drive-moved 2
+    # Nothing about a medicine may be in a name or a property.
+    leaked=$(fake_drive outside | grep -iE "pepcid|famotidine|ibuprofen|cough|syrup|vitamin|example|tablets|062600388926|02273357|K23A17" || true)
+    if [ -z "$leaked" ]; then note "ok: no medicine in Drive's names and properties"; else note "FAILED: in Drive's names or properties: $leaked"; FAILED=1; fi
+    scrolled 2
+    expect "Delete the old backup…"
+    expect "Products you checked"
+    shot 144-drive-storage 1
+
+    # Everything on the phone goes; the backup must not follow, and brings all of it back.
+    back; back
+    tap text "Your data"
+    tap text "Delete everything…"
+    tap text "Delete"
+    expect "0 packages"
+    tap text "Backup"
+    tap text "Back up now"
+    sleep 2
+    drive_has package 7
+    tap text "Restore…"
+    expect "Your backup has 7 packages"
+    shot 145-drive-restore 1
+    tap text "Restore"
+    expect "Restored 7 packages"
+    adb shell "run-as $PKG sh -c 'cat files/pictures/seed1.jpg'" | cmp -s - tools/smoke/barcode.png && note "ok: the picture is back as it was" || { note "FAILED: the picture isn't as it was"; FAILED=1; }
+    back; back; back
+    expect "All · 7"
+    tap_scrolling text "Example Older"
+    expect "Correct count"
+    expect "Used 60"
+    shot 146-older-restored 1
+    # One deleted here goes from Drive too.
+    tap desc "More"
+    tap text "Delete"
+    tap text "Keep it in My stats"
+    tap text "Delete"
+    expect "All · 6"
+    tap desc "Settings"
+    tap text "Test Person"
+    tap text "Backup"
+    tap text "Back up now"
+    drive_has package 6
+
+    # Google's storage is full, then Drive isn't allowed any more.
+    back; back; back
+    fake_drive full > /dev/null
+    tap_scrolling text "Vitamin D"
+    tap text "I used some"
+    tap text "Save"
+    expect "Correct count"
+    back
+    tap desc "Settings"
+    tap text "Test Person"
+    tap text "Backup"
+    tap text "Back up now"
+    expect "Your Google storage is full"
+    shot 147-drive-full 2
+    fake_drive room > /dev/null
+    tap text "Try again"
+    sleep 3
+    expect "Your Google storage is full" not
+    # Google deletes the folder when somebody takes the access away.
+    fake_drive forbid > /dev/null
+    back
+    tap text "Backup"
+    sleep 2
+    expect "Google Drive isn't allowed any more"
+    shot 148-drive-not-allowed 1
+    back
+    expect "Stopped: Google Drive isn't allowed any more"
+    shot 149-account-stopped 1
+    tap text "Backup"
+    tap text "Allow again"
+    # All six of this phone's, and the one that was only left in the old backup.
+    drive_has package 7
+
+    # The old backup goes only when asked to, and what's shared stays.
+    tap_scrolling text "Delete the old backup…"
+    expect "older versions only know the old backup"
+    shot 150-delete-old 1
+    tap text "Delete"
+    cloud_has packages 0
+    cloud_has files 0
+    cloud_has products 1
+    drive_has package 7
+    tap_scrolling text "Delete the backup…"
+    tap text "Delete"
+    expect "Your backup is deleted"
+    drive_has "" 0
+
+    # Somebody new: nothing anywhere, and Drive not allowed yet.
+    fake_drive forbid > /dev/null
+    adb shell pm clear "$PKG" > /dev/null
+    adb shell pm grant "$PKG" android.permission.POST_NOTIFICATIONS
+    adb shell am start -W -n "$PKG/.ui.MainActivity" > /dev/null
+    sleep 5
+    adb shell "run-as $PKG sh -c 'mkdir -p files; touch files/test-firebase'"
+    seed
+    adb shell am start -n "$PKG/.ui.MainActivity" --ez sign_in true > /dev/null
+    sleep 3
+    tap desc "Settings"
+    tap text "Test Person"
+    expect "Allow Google Drive to back up"
+    tap text "Backup"
+    expect "Allow Google Drive"
+    shot 151-drive-new 1
+    tap text "Continue"
+    expect "Backed up: 6 packages"
+    drive_has package 6
+    drive_has moved 1
+    cloud_has packages 0
+    shot 152-drive-first 1
 }
 
 # Suite shared: the shared product list, in a Firebase of the test's own: found in it, corrected, first to scan, suggesting, agreeing.
@@ -1982,6 +2163,7 @@ case "$SUITE" in
     history) suite_history ;;
     app) suite_app ;;
     backup) suite_backup ;;
+    drive) suite_drive ;;
     shared) suite_shared ;;
     together) suite_together ;;
     all) suite_app; suite_scan; suite_boxes; suite_several; suite_stamps; suite_medicines; suite_stats; suite_history ;;

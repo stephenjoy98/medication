@@ -16,12 +16,14 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.platform.LocalContext
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
+import io.github.stephenjoy98.common.drive.DriveBackup
 import io.github.stephenjoy98.common.haptics.*
 import io.github.stephenjoy98.common.names.*
 import io.github.stephenjoy98.common.settings.*
 import io.github.stephenjoy98.medicrx.R
 import io.github.stephenjoy98.medicrx.cloud.Account
 import io.github.stephenjoy98.medicrx.cloud.Backup
+import io.github.stephenjoy98.medicrx.cloud.DriveAccess
 import io.github.stephenjoy98.medicrx.cloud.FirebaseGate
 import io.github.stephenjoy98.medicrx.cloud.Names
 import io.github.stephenjoy98.medicrx.cloud.SharedList
@@ -65,6 +67,7 @@ fun AccountScreen(onBack: () -> Unit, open: (Page) -> Unit) {
             stays = "Your medicines stay on this phone", onSignOut = { scope.launch { Account.signOut(context) } },
             signIn = { MedicRxSignIn(snackbar) },
             own = { if (user != null) usernameSection(name, new = !seen) { Prefs.setUsernameSeen(); open(if (name == null) Page.UsernameForm else Page.Username) } },
+            drive = if (user != null) Backup.drive else null,
         )
     }
 }
@@ -179,21 +182,33 @@ fun BackupScreen(onBack: () -> Unit) {
         }
     }
 
+    val backUpNow: () -> Unit = {
+        work.start("Backing up…", "Backup failed") {
+            val did = Backup.backUp(context)
+            val what = listOfNotNull(
+                did.packages.takeIf { it > 0 }?.let(::packages),
+                did.pictures.takeIf { it > 0 }?.let { if (it == 1) "1 picture" else "$it pictures" },
+                did.deleted.takeIf { it > 0 }?.let { "$it deleted" },
+            )
+            if (did.needsDrive) "Allow Google Drive first"
+            else (if (did.nothing) "Already up to date" else what.joinToString(", ", prefix = "Backed up: ")) + if (did.picturesWait) ". Pictures wait for Wi-Fi." else ""
+        }
+    }
+    val scope = rememberCoroutineScope()
+    val tell: (String) -> Unit = { message -> scope.launch { snackbar.showSnackbar(message) } }
+    // Google's own question for the app's folder in their Drive; then the move, or the first backup.
+    val askToMove = DriveAccess.rememberAsk(onAllowed = { Backup.move(context) }, onError = tell)
+    val askToAllow = DriveAccess.rememberAsk(onAllowed = { Backup.drive.allowed(); backUpNow() }, onError = tell)
+    val drive = if (user == null) null else remember {
+        DrivePart(Backup.drive, "Your medicines are", onMove = { askToMove() }, onAllow = { askToAllow() }, onDeleteOld = { Backup.deleteOld() }, onDeleted = { Backup.forgotten() })
+    }
+    val where = drive?.backup?.state?.collectAsStateWithLifecycle()?.value
+
     SettingsPage("Backup", onBack, snackbar) {
         BackupPage(
             "MedicRx", work, user != null, user?.email, signIn = { MedicRxSignIn(snackbar) },
             last = last, held = packages(count),
-            onBackUp = {
-                work.start("Backing up…", "Backup failed") {
-                    val did = Backup.backUp(context)
-                    val what = listOfNotNull(
-                        did.packages.takeIf { it > 0 }?.let(::packages),
-                        did.pictures.takeIf { it > 0 }?.let { if (it == 1) "1 picture" else "$it pictures" },
-                        did.deleted.takeIf { it > 0 }?.let { "$it deleted" },
-                    )
-                    (if (did.nothing) "Already up to date" else what.joinToString(", ", prefix = "Backed up: ")) + if (did.picturesWait) ". Pictures wait for Wi-Fi." else ""
-                }
-            },
+            onBackUp = backUpNow,
             onRestore = {
                 work.start("Checking your backup…", "Couldn't read your backup") {
                     val found = Backup.preview()
@@ -208,10 +223,13 @@ fun BackupScreen(onBack: () -> Unit) {
                 BackupSwitch("Only on Wi-Fi", "Pictures wait for Wi-Fi", wifiOnly && pictures, enabled = pictures, onChange = Prefs::setBackupWifiOnly)
             },
             below = {
-                if (user != null) tile {
-                    SettingRow(R.drawable.ic_delete, "Delete the backup…", "Nothing on this phone changes", enabled = work.doing == null, feel = Haptic.WARNING, onClick = { deleting = true })
+                if (user != null) tile { SettingRow(R.drawable.ic_list_alt, "Products you checked", "Stay in the shared list, where everyone can use them. They aren't part of your backup.") }
+                // In Drive, the page brings its own; with no backup there's nothing to delete.
+                if (where?.place == DriveBackup.Place.OLD) tile {
+                    SettingRow(R.drawable.ic_delete, "Delete the backup…", "Nothing on this phone changes", enabled = work.doing == null && where.moving == null, feel = Haptic.WARNING, onClick = { deleting = true })
                 }
             },
+            drive = drive,
         )
     }
 
